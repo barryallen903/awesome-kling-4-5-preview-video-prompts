@@ -9,6 +9,7 @@
 - 226 组文字对应 226 条作品。225 张预览来自公开页面。另有 1 条只有文字入口，暂时未取得可用的预览。
 - 200 组来自作者正文或回复的公开整理，包括 46 组正文、153 组回复、1 组正文加回复。另有 26 组来自社区整理，其中包括给 Astra 分析广告的上游指令和一组十段的转场词。每条案例单独注明作者、原帖与整理页。
 - 按分镜、动作、摄影机、声音等指令的具体程度和预览可用性选取首页案例。没有逐条复现。文字保留来源版本的语言和拼写，中文标题、分类与观看提示由本库重新编排。需提供首尾帧或角色图时，只复制文字不一定能达到原效果。
+- 另有 [8 份手稿与原词节选](originals.md)，含 7 条抖音作品和 1 条 X 作者回复。片尾滚动字幕人工分镜校对，实际指令的省略部分逐项标注。未公开的群文件不随库发行。
 - 另有 [1,048 条待核作品](live.md)，只作检索入口，和[抖音、B 站](chinese.md)均不计入首页的提示词数量。
 
 ## 对照资料
@@ -28,3 +29,33 @@
 视频、图像、提示词和参考素材归各自的创作者或权利人。本库只链接外部预览和作品，不保存原片。W 的原创分类和说明按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，本站调整了分类、排序和中文标题，参见其[数据说明](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/DATA_LICENSE.md)。该许可不覆盖第三方作品。将文字与参考素材用于新项目之前，请检查作者的使用说明。
 
 如需更正署名或移除，提交作品链接与要改的部分即可。请勿发送私信截图、群资料或登录信息。
+
+<a id="kling-mit"></a>
+
+## 可灵官方技能文档
+
+[KLING AI 开源文档](https://github.com/klingai-tech/skills) · [官方指令和样片](official.md#words)
+
+```text
+MIT License
+
+Copyright (c) 2026 KLING AI Pte Ltd
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
