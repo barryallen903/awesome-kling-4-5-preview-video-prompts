@@ -1460,7 +1460,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 [← 画廊](README.md#picks) · [@vastxie](https://x.com/vastxie/status/2133357152974844198) · [▶ 作品](https://x.com/vastxie/status/2133357152974844198) · [原词出处](https://x.com/vastxie/status/2133357705024942120) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133357152974844198)
 
-**作者回复**　水墨 · 多镜头
+**作者回复**　水墨 · 30 秒连续长镜头 · 四段动作
 
 ```text
 A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) animated film, shot with museum-grade Song Dynasty landscape aesthetics. Strictly monochrome jet-black, charcoal, and misty gray sumi ink floating inside an expanse of pristine, crisp, unbleached off-white raw Xuan rice paper negative space (liubai). Strictly ONE isolated color accent in the entire film: a deep cinnabar vermilion red oiled-paper umbrella. Authentic fibrous ink-on-paper texture, dry-brush feibai strokes, and wet ink bleed — strictly NO yellow-sepia filter, NO neon colors, NO glossy 3D CGI plastic rendering, NO Westernized kung-fu clichés.
