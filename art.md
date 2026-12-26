@@ -1,14 +1,12 @@
-# Kling 4.5 Preview · 水墨、手绘和定格
+# Kling 4.5 · 水墨、手绘和定格
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2135379989914951799"></a>
 
-## 竹林水墨刀光
+## 竹林拔刀，真人变水墨
 
-[← 画廊](README.md#ink) · [@TanLuAI](https://x.com/TanLuAI/status/2135379989914951799) · [▶ 21 秒](https://x.com/TanLuAI/status/2135379989914951799) · [原词出处](https://x.com/TanLuAI/status/2135379994952311089) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2135379989914951799)
-
-**正文和回复**　水墨 · 首帧参考 · 对白
+[←](README.md#picks) · [@TanLuAI](https://x.com/TanLuAI/status/2135379989914951799) · [原词](https://x.com/TanLuAI/status/2135379994952311089) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2135379989914951799) · 首尾帧
 
 ```text
 严格采用首尾帧生成模式，第一张真人斗笠女子图片作为绝对首帧，第二张黑白水墨群战图片作为绝对尾帧。
@@ -805,17 +803,13 @@
 全片核心视觉逻辑：以水墨群战开场，踏竹追杀，踏墨而行，一刀斩龙，旋身破界。让最后一刀成为连接水墨世界与现实世界的桥梁。刀锋划过之处，宣纸化天地，浓墨化暴雨，画中人重新成为真人。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2134872249501188405"></a>
 
 ## 幻影刀锋
 
-[← 画廊](README.md#ink) · [@hxhxhx0916](https://x.com/hxhxhx0916/status/2134872249501188405) · [▶ 45 秒](https://x.com/hxhxhx0916/status/2134872249501188405) · [原词出处](https://x.com/hxhxhx0916/status/2134872253871555007) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2134872249501188405)
-
-**作者回复**　水墨 · 对白
+[←](README.md#ink) · [@hxhxhx0916](https://x.com/hxhxhx0916/status/2134872249501188405) · [原词](https://x.com/hxhxhx0916/status/2134872253871555007) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2134872249501188405)
 
 ```text
 【核心制作任务】
@@ -1413,17 +1407,13 @@ ARRI Alexa 35电影摄影光影质感，结合高级数字绘画艺术表现。
 整部影片充满东方哲学意境、电影级视觉冲击力、史诗般的悲壮感与令人难以忘怀的梦幻艺术美感。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133382421525532695"></a>
 
 ## 争抢最后一块饼干
 
-[← 画廊](README.md#ink) · [@caravfxaigc](https://x.com/caravfxaigc/status/2133382421525532695) · [▶ 45 秒](https://x.com/caravfxaigc/status/2133382421525532695) · [原词出处](https://x.com/caravfxaigc/status/2133421633159487687) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133382421525532695)
-
-**作者回复**　铅笔速写 · 首帧参考 · JSON
+[←](README.md#ink) · [@caravfxaigc](https://x.com/caravfxaigc/status/2133382421525532695) · [原词](https://x.com/caravfxaigc/status/2133421633159487687) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133382421525532695) · 首帧
 
 ```text
 {{Image 1}} 为视频第一帧，创作一部45秒、32镜、16:9横屏的纯二维手绘动作喜剧短片《就剩一粒》。家里的阿比西尼亚猫和哈士奇为最后一粒小零食大打出手，从客厅一路扭打出窗，横跨太平洋和北美大陆，打到纽约。正要打出世界末日般的最后一击，忽然听到家门开锁，两只瞬间收手，原路狂飙回家，并排坐得端端正正，等主人开门喂饭。此时，开场被它们弹起来的那一粒零食才刚刚落地。
@@ -1558,17 +1548,13 @@ ARRI Alexa 35电影摄影光影质感，结合高级数字绘画艺术表现。
 保持二维手绘绘本质感，所有城市、海水、尘云和冲击波使用与角色一致的干刷和彩铅笔触。不要三维塑料毛发、写实航拍、发光能量球、地图箭头、地名文字、字幕、分屏、边框、签名或水印。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133834658768929130"></a>
 
 ## 一乘寺之战
 
-[← 画廊](README.md#ink) · [@AIC_Hugo](https://x.com/AIC_Hugo/status/2133834658768929130) · [▶ 30 秒](https://x.com/AIC_Hugo/status/2133834658768929130) · [原词出处](https://x.com/AIC_Hugo/status/2133834661512011941) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133834658768929130)
-
-**作者回复**　铅笔速写 · 首帧参考 · 对白
+[←](README.md#ink) · [@AIC_Hugo](https://x.com/AIC_Hugo/status/2133834658768929130) · [原词](https://x.com/AIC_Hugo/status/2133834661512011941) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133834658768929130) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1623,17 +1609,13 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening attack is already at its peak in the very first frame. Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground of grass, mud or water gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. No magic, no energy effects, no glowing blades. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133118215920464217"></a>
 
 ## 暴风里折断的伞
 
-[← 画廊](README.md#ink) · [@VoxcatAI](https://x.com/VoxcatAI/status/2133118215920464217) · [▶ 45 秒](https://x.com/VoxcatAI/status/2133118215920464217) · [原词出处](https://x.com/VoxcatAI/status/2133118221322526985) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133118215920464217)
-
-**作者回复**　水墨 · 对白 · 多镜头
+[←](README.md#ink) · [@VoxcatAI](https://x.com/VoxcatAI/status/2133118215920464217) · [原词](https://x.com/VoxcatAI/status/2133118221322526985) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133118215920464217)
 
 ```text
 # 《折伞破潮》——45秒纯手绘2D东方志怪作画短片
@@ -1724,17 +1706,13 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 禁文字、字幕、水印、UI、LOGO、拟声字；禁3D CGI、真人实拍、塑料反光、光滑矢量；禁主角换脸、分身、兵器变剑或弓、第18秒撕破或第32秒碎纸后伞面复原；禁墨傀摘面具露人脸或瓷面复原；禁断桥与卡死水车复原；禁站桩对打、光束对顶、无支点漂浮与瞬移；禁除30.0–30.5秒外慢放、卡顿与尾帧冻结；禁血腥断肢。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133147380900102155"></a>
 
 ## 涂鸦墙
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133147380900102155) · [▶ 45 秒](https://x.com/chigua8888ai/status/2133147380900102155) · [原词出处](https://x.com/chigua8888ai/status/2133147519098265992) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133147380900102155)
-
-**作者回复**　手绘插画 · 首帧参考 · 对白
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133147380900102155) · [原词](https://x.com/chigua8888ai/status/2133147519098265992) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133147380900102155) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1808,17 +1786,13 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening blow is already landing in the very first frame. The drawing style described in STYLE is held in every single frame, from the first to the last: the same line, the same paint handling, the same palette, the same face design, the look of one illustrator's hand. Every frame is asymmetric: the subject sits on a third and the action line runs on a diagonal. Attacker and target share the frame on every blow, and both sides land blows. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in English. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133156348649247097"></a>
 
 ## 湖面上的鹅
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) · [▶ 30 秒](https://x.com/chigua8888ai/status/2133156348649247097) · [原词出处](https://x.com/chigua8888ai/status/2133156477305282644) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133156348649247097)
-
-**作者回复**　水墨 · 首帧参考 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) · [原词](https://x.com/chigua8888ai/status/2133156477305282644) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133156348649247097) · 首帧
 
 ```text
 STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one crisp shadow tone. Backgrounds like shan-shui scrolls: jade and teal mountains in soft watercolour, bands of white mist, turquoise water planes edged with gold-ochre rim lines, vermilion maples. Hand-animated elements: water as translucent turquoise with white highlight lines; fire as orange-yellow flame tongues with red-orange outlines curling into spirals; steam as cream puffs with thin brown outlines. Every hit gets black ink speed strokes and ink splatter; the strongest hits get inverted black-and-white impact frames. Sakuga on twos at 12 drawings per second, ones on the fastest strikes, smears, a held pose before each strike. Flowing continuous action: long fluid shots, every cut lands on a movement and carries it into the next shot. Palette: turquoise, jade, gold ochre, cream, vermilion. 16:9, wide compositions with lots of sky.
@@ -1886,17 +1860,13 @@ QUALITY: 4K, crisp lines, stable designs: the goose keeps its vertical scar on t
 POSITIVE CONSTRAINTS: Asymmetric thirds and diagonal lines of action. Natural animal anatomy. The animals speak only through sounds: honks, hisses, roars. The picture holds only the painted scene and the two animals. Cuts land on action.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133113043861348408"></a>
 
 ## 面摊推车
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133113043861348408) · [▶ 45 秒](https://x.com/chigua8888ai/status/2133113043861348408) · [原词出处](https://x.com/chigua8888ai/status/2133113351622517024) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133113043861348408)
-
-**作者回复**　铅笔速写 · 首帧参考 · 对白
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133113043861348408) · [原词](https://x.com/chigua8888ai/status/2133113351622517024) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133113043861348408) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1970,17 +1940,13 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening blow is already landing in the very first frame. The drawing style described in STYLE is held in every single frame, from the first to the last: the same line, the same paint handling, the same palette, the same face design, the look of one illustrator's hand. Every frame is asymmetric: the subject sits on a third and the action line runs on a diagonal. Attacker and target share the frame on every blow, and both sides land blows. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in English. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2134760821158985988"></a>
 
 ## 第 24 帧
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134760821158985988) · [▶ 45 秒](https://x.com/chigua8888ai/status/2134760821158985988) · [原词出处](https://x.com/chigua8888ai/status/2134760944869965920) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2134760821158985988)
-
-**作者回复**　铅笔速写 · 对白 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134760821158985988) · [原词](https://x.com/chigua8888ai/status/2134760944869965920) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2134760821158985988)
 
 ```text
 生成以下原创动画短片：
@@ -2054,17 +2020,13 @@ The first two seconds are a complete hook: the opening blow is already landing i
 不要3D渲染、照片写实、塑料皮肤、光滑矢量卡通、现代商业萌系脸、复杂服装、赛博朋克城市、霓虹灯、彩色光污染、其他高饱和色、渐变能量、激光、魔法粒子、过曝闪光、夸张镜头光晕、无意义镜头抖动、随机镜头跳切、运动糊成一团、角色换脸、发型变化、衣服变色、突然穿鞋、错误蜡笔位置、多余肢体、手指畸形、无关人物、血腥伤口、文字乱码、随机英文标记、品牌标志、自带水印或自动字幕。禁止将白色虚空表现为爆炸、雾气或真实怪兽；禁止为循环段落增添不同动作。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2132751070543925684"></a>
 
 ## 蜡笔画心动瞬间
 
-[← 画廊](README.md#ink) · [@imhealmachine](https://x.com/imhealmachine/status/2132751070543925684) · [▶ 45 秒](https://x.com/imhealmachine/status/2132751070543925684) · [原词 1](https://x.com/imhealmachine/status/2132751088432677201) · [原词 2](https://x.com/imhealmachine/status/2132751093113504137) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132751070543925684)
-
-**分段回复**　手绘插画 · 首帧参考 · 多镜头
+[←](README.md#ink) · [@imhealmachine](https://x.com/imhealmachine/status/2132751070543925684) · [原词 1](https://x.com/imhealmachine/status/2132751088432677201) [原词 2](https://x.com/imhealmachine/status/2132751093113504137) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132751070543925684) · 首帧
 
 ```text
 Create a 45-second exceptionally expressive, visually inventive romantic comedy short animation using the uploaded image as the exact character and artistic style reference.
@@ -2222,17 +2184,13 @@ No subtitles, no typography, no logos, no watermarks, no realistic rendering, no
 The final result should feel like an extraordinarily imaginative handmade animated short about the overwhelming absurdity of having a crush.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133174882724978810"></a>
 
 ## 跳发球
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133174882724978810) · [▶ 9 秒](https://x.com/chigua8888ai/status/2133174882724978810) · [原词出处](https://x.com/chigua8888ai/status/2133175021501833544) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133174882724978810)
-
-**作者回复**　铅笔速写
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133174882724978810) · [原词](https://x.com/chigua8888ai/status/2133175021501833544) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133174882724978810)
 
 ```text
 A highly dynamic hand-drawn volleyball cartoon built around one spectacular jump serve. Exaggerated perspective, expressive faces, elastic movement, carefully staged slow motion and sudden bursts of speed. Every shot belongs to the same continuous play, from the player holding the ball to its impact on the opposite court.
@@ -2340,17 +2298,13 @@ Strong Panavision-style anamorphic rendering in the composite: conspicuous uneve
 No music. No speech.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2134586680753713246"></a>
 
 ## 绿电与橙焰
 
-[← 画廊](README.md#ink) · [@itxabdullaa](https://x.com/itxabdullaa/status/2134586680753713246) · [▶ 45 秒](https://x.com/itxabdullaa/status/2134586680753713246) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134586680753713246)
-
-**原帖文字**　手绘插画 · 首帧参考 · 多镜头
+[←](README.md#ink) · [@itxabdullaa](https://x.com/itxabdullaa/status/2134586680753713246) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134586680753713246) · 首帧
 
 ```text
 45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light, film grain. Muted teal-grey winter with vivid green lightning and orange fire.
@@ -2412,17 +2366,13 @@ No music or dialogue. Winter wind, creaking floorboards, electric crackles, roar
 Consistent faces, hairstyles, proportions, outfits and bar layout. Environmental damage accumulates without resetting. Clear choreography, believable momentum, accurate contact and natural reactions. Pure hand-drawn 2D anime. No 3D, morphing, excessive camera shake, text, logos or watermarks
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133447213359767863"></a>
 
 ## 戴着耳机穿过城市
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133447213359767863) · [▶ 25 秒](https://x.com/chigua8888ai/status/2133447213359767863) · [原词出处](https://x.com/chigua8888ai/status/2133447416464707896) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133447213359767863)
-
-**作者回复**　手绘插画 · 首帧参考 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133447213359767863) · [原词](https://x.com/chigua8888ai/status/2133447416464707896) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133447213359767863) · 首帧
 
 ```text
 25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horizon and extreme wide-angle close-ups.
@@ -2464,17 +2414,13 @@ SOUND. Natural only: running water, one drop, palm on wet glass, soft click of t
 AVOID. Photorealism, 3D look, digital motion blur, looping walk cycle, drone shot, static framing, extra people nearby, changing face, extra fingers on held poses, readable text, subtitles, logos.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2132963372715188392"></a>
 
 ## 火种落地
 
-[← 画廊](README.md#ink) · [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · [▶ 45 秒](https://x.com/itsPixieVerse/status/2132963372715188392) · [原词出处](https://x.com/itsPixieVerse/status/2132963377429524949) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132963372715188392)
-
-**作者回复**　手绘插画 · 首帧参考 · 多镜头
+[←](README.md#ink) · [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · [原词](https://x.com/itsPixieVerse/status/2132963377429524949) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132963372715188392) · 首帧
 
 ```text
 Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
@@ -2495,17 +2441,13 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 [38-45s] Cut to a low wide shot that pushes in slowly and settles on the end frame: smoke drifting through gold shafts of dawn, Ashur held high and bound in twisting trunks, Elowen standing on a root facing him, hair blowing. ACTING: she looks up at him with a small serene smile. Elowen, gently: "Thank you for the fire." SFX: birds returning, a soft breeze, embers fading.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2132877236353278294"></a>
 
 ## 风中肖像
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132877236353278294) · [▶ 16 秒](https://x.com/chigua8888ai/status/2132877236353278294) · [原词出处](https://x.com/chigua8888ai/status/2132877509951922645) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2132877236353278294)
-
-**作者回复**　铅笔速写 · 首帧参考 · 对白
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132877236353278294) · [原词](https://x.com/chigua8888ai/status/2132877509951922645) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2132877236353278294) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -2565,17 +2507,13 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133571254758396269"></a>
 
 ## 青橙配色的冬日对峙
 
-[← 画廊](README.md#ink) · [@jemachristian](https://x.com/jemachristian/status/2133571254758396269) · [▶ 31 秒](https://x.com/jemachristian/status/2133571254758396269) · [原词出处](https://x.com/jemachristian/status/2133571393442766979) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133571254758396269)
-
-**作者回复**　手绘插画 · 首帧参考 · 多镜头
+[←](README.md#ink) · [@jemachristian](https://x.com/jemachristian/status/2133571254758396269) · [原词](https://x.com/jemachristian/status/2133571393442766979) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133571254758396269) · 首帧
 
 ```text
 30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrounds, soft volumetric light, light film grain. Muted teal-grey winter afternoon where only the green lightning and orange fire are vivid. Multi-shot with hard cuts.
@@ -2614,17 +2552,13 @@ No music, no dialogue. Glass rattle, crackling lightning, roaring fire, heavy bo
 Faces, outfits and bar never change. Pure 2D anime, no 3D look. No text, logos or watermark.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2132846705657971043"></a>
 
 ## 水墨龙出场
 
-[← 画廊](README.md#ink) · [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) · [▶ 作品](https://x.com/liyue_ai/status/2132846705657971043) · [原词出处](https://x.com/liyue_ai/status/2132846711341265401) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2132846705657971043)
-
-**作者回复**　水墨 · 对白 · 多镜头
+[←](README.md#ink) · [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) · [原词](https://x.com/liyue_ai/status/2132846711341265401) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2132846705657971043)
 
 ```text
 【核心风格与画风死锁】
@@ -2656,17 +2590,13 @@ Faces, outfits and bar never change. Pure 2D anime, no 3D look. No text, logos o
 严守快慢极度反差的武侠动作节奏：高频快打干脆利落、大招蓄力短暂停顿、撞击瞬间爆发黑白水墨冲击帧与全屏泼墨张力。原生声音极度燃爆且富有东方韵味：急促暴烈的中国大鼓、激昂凌厉的唢呐与电吉他/琵琶国风燃曲配乐，叠加密如骤雨的金铁长枪碰撞声、空气爆鸣、呼啸烈焰轰鸣、刺耳青雷炸响、百米山体崩裂坍塌的沉重低频巨响，以及结尾万籁俱寂时山风吹拂衣袂与火星噼啪轻响，声画完美踩点。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2134805663708860892"></a>
 
 ## 高音哨响
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134805663708860892) · [▶ 45 秒](https://x.com/chigua8888ai/status/2134805663708860892) · [原词出处](https://x.com/chigua8888ai/status/2134806012301619410) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134805663708860892)
-
-**作者回复**　手绘插画 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134805663708860892) · [原词](https://x.com/chigua8888ai/status/2134806012301619410) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134805663708860892)
 
 ```text
 THE HIGH WHISTLE | 45 seconds | 16:9 | Audio on
@@ -2702,17 +2632,13 @@ Exactly the same framing, now filled by the black-eared ewe's face. She gives a 
 Sound follows distance. Close pawbeats, wool brushing wood, sheep bells and Highland wind. Strip the night scene down to breathing and one low bowed drone. Keep the alarm cries and whistle clear. Save the sole slow-motion beat for the flared wings and talon glint. No aftermath shot between the ink frame and the chewing ewe.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2135155442867446131"></a>
 
 ## 水彩手舞
 
-[← 画廊](README.md#ink) · [@N1n3VASthR33H](https://x.com/N1n3VASthR33H/status/2135155442867446131) · [▶ 15 秒](https://x.com/N1n3VASthR33H/status/2135155442867446131) · [原词出处](https://x.com/N1n3VASthR33H/status/2135155884934500586) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135155442867446131)
-
-**作者回复**　手绘插画 · 首帧参考 · 多镜头
+[←](README.md#short) · [@N1n3VASthR33H](https://x.com/N1n3VASthR33H/status/2135155442867446131) · [原词](https://x.com/N1n3VASthR33H/status/2135155884934500586) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135155442867446131) · 首帧
 
 ```text
 Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animation with delicate dark ink outlines, soft textured watercolor and gouache brushwork, cool diffused lighting, crisp glossy highlights, and exquisite hand-drawn animation.
@@ -2732,17 +2658,13 @@ Use the reference image and precisely preserve the character design, facial feat
 ​Fluid snappy choreography, crisp clean finger articulation, expressive eye acting, natural sheer fabric physics, bouncy hair motion, seamless transitions, consistent anatomy and accurate five-finger hand structure. Upbeat dream-pop electronic TikTok dance beat with crisp percussion. No deformed or extra fingers, no dialogue, text, watermarks, CGI, or character duplication.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133122085967024282"></a>
 
 ## 没画完的战士
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133122085967024282) · [▶ 30 秒](https://x.com/chigua8888ai/status/2133122085967024282) · [原词出处](https://x.com/chigua8888ai/status/2133122320944488715) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133122085967024282)
-
-**作者回复**　铅笔速写 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133122085967024282) · [原词](https://x.com/chigua8888ai/status/2133122320944488715) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133122085967024282)
 
 ```text
 Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world and combat choreography.
@@ -2790,17 +2712,13 @@ AUDIO
 Pencil scratches, paper flipping, mechanical animation desk sounds, rhythmic electronic music and overwhelming final impact.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2134752054178648205"></a>
 
 ## 两只篮子
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134752054178648205) · [▶ 45 秒](https://x.com/chigua8888ai/status/2134752054178648205) · [原词出处](https://x.com/chigua8888ai/status/2134752168632791181) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134752054178648205)
-
-**作者回复**　手绘插画 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134752054178648205) · [原词](https://x.com/chigua8888ai/status/2134752168632791181) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134752054178648205)
 
 ```text
 Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.
@@ -2822,17 +2740,13 @@ Japanese illustrated picture scroll brought to life with delicate vermilion cont
 38–45s She shuts the door and lifts the lid. From outside the translucent paper screen, enormous horned demon shadows erupt from the basket and engulf her silhouette. The lamp goes out. Hold on the deserted room and overturned basket in moonlight, her empty check robe on the floor. Imply her demise without graphic imagery.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2132508645753803132"></a>
 
 ## 快攻的镜头衔接
 
-[← 画廊](README.md#ink) · [@TechTalkNAVI](https://x.com/TechTalkNAVI/status/2132508645753803132) · [▶ 50 秒](https://x.com/TechTalkNAVI/status/2132508645753803132) · [原词 1](https://x.com/TechTalkNAVI/status/2132508890059448769) · [原词 2](https://x.com/TechTalkNAVI/status/2132509003674718628) · [原词 3](https://x.com/TechTalkNAVI/status/2132509132888690791) · [原词 4](https://x.com/TechTalkNAVI/status/2132509218091712593) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2132508645753803132)
-
-**分段回复**　铅笔速写
+[←](README.md#ink) · [@TechTalkNAVI](https://x.com/TechTalkNAVI/status/2132508645753803132) · [原词 1](https://x.com/TechTalkNAVI/status/2132508890059448769) [原词 2](https://x.com/TechTalkNAVI/status/2132509003674718628) [原词 3](https://x.com/TechTalkNAVI/status/2132509132888690791) [原词 4](https://x.com/TechTalkNAVI/status/2132509218091712593) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2132508645753803132)
 
 ```text
 A cinematic Japanese high school basketball anime, hand-drawn entirely with graphite pencils and colored pencils on textured white paper. Beautifully imperfect pencil strokes, visible construction lines, delicate cross-hatching, rough graphite shading, expressive hand-drawn anatomy, dynamic manga speed lines and explosive impact frames. Limited color palette: graphite black, pale blue, white, vivid orange basketball and red sneakers. Two rival Japanese high school boys. Black #7: athletic build, black two-block undercut hairstyle, black basketball uniform with white trim, red basketball shoes, black wristband. White #4: athletic build, short spiky silver hair, white basketball uniform with blue trim, white basketball shoes. Maintain identical character designs, hairstyles, jersey numbers and uniforms throughout every shot. Extremely dynamic Japanese 2D sports animation, realistic basketball physics, explosive acceleration, convincing body mechanics, dramatic foreshortening, cinematic camera movement. No 3D rendering, no photorealism, no glossy digital coloring, no subtitles, no titles, no narration.
@@ -2896,17 +2810,13 @@ Perfect swish. The ball passes cleanly through the center of the net.
 End on the violently moving net and scattered graphite pencil strokes.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2134778157484105782"></a>
 
 ## 六尊地藏与五顶帽子
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134778157484105782) · [▶ 45 秒](https://x.com/chigua8888ai/status/2134778157484105782) · [原词出处](https://x.com/chigua8888ai/status/2134778259514761601) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134778157484105782)
-
-**作者回复**　手绘插画 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134778157484105782) · [原词](https://x.com/chigua8888ai/status/2134778259514761601) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134778157484105782)
 
 ```text
 Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.
@@ -2928,17 +2838,13 @@ A Japanese winter folktale in layered woodblock prints, warm amber interiors, sn
 39–45s From their doorway see the six little stone backs recede through falling snow. Five hats and one unmistakable white towel. The elderly couple bow deeply in thanks. Hold in silence except for fading footsteps.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133969427590987921"></a>
 
 ## 画家与蓝鸟
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133969427590987921) · [▶ 10 秒](https://x.com/chigua8888ai/status/2133969427590987921) · [原词出处](https://x.com/chigua8888ai/status/2133969542913437798) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133969427590987921)
-
-**作者回复**　手绘插画 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133969427590987921) · [原词](https://x.com/chigua8888ai/status/2133969542913437798) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133969427590987921)
 
 ```text
 Continue seamlessly from the supplied image.
@@ -3002,17 +2908,13 @@ A single delicate piano note answers it.
 No dialogue. No narration.
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133087312791982447"></a>
 
 ## 小女孩与云
 
-[← 画廊](README.md#ink) · [@Stellakjbk](https://x.com/Stellakjbk/status/2133087312791982447) · [▶ 45 秒](https://x.com/Stellakjbk/status/2133087312791982447) · [原词出处](https://x.com/Stellakjbk/status/2133087610113523961) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133087312791982447)
-
-**作者回复**　手绘插画 · 首帧参考 · 多镜头
+[←](README.md#ink) · [@Stellakjbk](https://x.com/Stellakjbk/status/2133087312791982447) · [原词](https://x.com/Stellakjbk/status/2133087610113523961) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133087312791982447) · 首帧
 
 ```text
 全局设定： 画面风格为细腻日系手绘水彩动画，透明水彩叠色与钢笔线稿，带有柔和纸张纹理与树叶斑驳碎光，空气中漂浮着发光微尘。 角色特征保持一致：少女米娅（深色卷发高髻系朱红发带，面带雀斑，身穿青绿刺绣外套与奶白衣袖）、白猫（戴橙色领巾）、小乌云（靛蓝色棉絮形态，尾部有V形缺口，两枚白色发光圆眼）。 全片无文字、无字幕、无水印，动作与运镜平滑流畅。 
@@ -3026,23 +2928,17 @@ No dialogue. No narration.
 【15-20秒】飞越云海与团聚 广角镜头快速拉远并俯仰升高，形成宏大的黄昏全景。小乌云身后飘曳着朱红飘带，欢快地穿透金色云海，奔向远方迎面而来的两朵巨大浅蓝母云怀抱。夕阳洒下万道金光，在弥散的水雾中折射出一道柔和的彩虹。工坊露台上，少女与白猫背对镜头并肩伫立，花朵在木栏旁静静绽放，定格在宁静治愈的云端晚景之中。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2133978196332933293"></a>
 
 ## 多米诺骨牌之门
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133978196332933293) · [▶ 45 秒](https://x.com/chigua8888ai/status/2133978196332933293) · [原词出处](https://x.com/chigua8888ai/status/2133978493130244370) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133978196332933293)
-
-**作者回复**　手绘插画 · 多镜头
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133978196332933293) · [原词](https://x.com/chigua8888ai/status/2133978493130244370) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133978196332933293)
 
 ```text
 Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual storytelling. 0–3 seconds: A giant wooden domino tile tips sideways and opens a doorway instead of knocking the next tile. 3–34 seconds: In a spacious orange exhibition hall, two adult craftspeople follow a geometric chain of tilting doorways, orbits and overhead shots showing the corridors line up. When the expanding chain reaches a stack of chairs, they rotate just one tile ninety degrees so the wave loops back into the hall. 34–45 seconds: The last tile returns upright and reveals the two craftspeople looking at each other through square doorways across the entire room. Fast purposeful changes of viewpoint, around 26 distinct shots, clearly readable action, pay off with a quiet hold. Native sound effects, no lyrics or recognizable song, no on-screen titles, no brands or other media reference.
 ```
-
-[↑ 返回水墨与手绘](README.md#ink)
 
 ---
 
@@ -3050,15 +2946,11 @@ Create a complete original 45-second widescreen 16:9 hand-painted anime short ca
 
 ## 引水渠上的猎鹰
 
-[← 画廊](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2135527719760965766) · [▶ 9 秒](https://x.com/chigua8888ai/status/2135527719760965766) · [原词出处](https://x.com/chigua8888ai/status/2135527833984536620) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135527719760965766)
-
-**作者回复**　手绘插画
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2135527719760965766) · [原词](https://x.com/chigua8888ai/status/2135527833984536620) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135527719760965766)
 
 ```text
 One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows, hints of oil bristle texture in the steel, wind and street mist, plane changes defined with light not outlines. Warm skin and acting of @图片 5. From a low angle looking UP from the viaduct wall we rise above the parapet. Freckled green cloaked mage @图片 3 in a dead run smashes a flying chunk of stone with a flick of amber lightning. The little brown falcon @图片 2 springs from his RIGHT gauntlet and folds its wings for a steep dive from the bridge. Follow the falcon in tight aerial formation BELOW the arches, past fluttering scrolls to the wooden passenger gondola @图片 4 suspended and STUCK under the bridge. An animated empty suit of heavy plate @图片 6 is climbing through a window. A split-second glimpse of frightened passengers through glass. Bank fast through the air with the falcon's talons RIPPING the last armored glove from the sill. The whole knight falls away into the abyss. The bird wheels up with a powerful wingbeat and we rocket past the hanging cables toward the rooftop again. Plunging parallax, legible action, crisp silhouettes, no dialogue or captions.
 ```
-
-[↑ 返回水墨与手绘](README.md#ink)
 
 ---
 
@@ -3066,9 +2958,7 @@ One breathless sweeping crane shot, kinetic painterly animated feature. Twilit a
 
 ## 泼墨武打
 
-[← 画廊](README.md#ink) · [@samdychan](https://x.com/samdychan/status/2133001613572964843) · [▶ 作品](https://x.com/samdychan/status/2133001613572964843) · [原词出处](https://x.com/samdychan/status/2133002010723246380) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133001613572964843)
-
-**作者回复**　水墨 · 首帧参考
+[←](README.md#ink) · [@samdychan](https://x.com/samdychan/status/2133001613572964843) · [原词](https://x.com/samdychan/status/2133002010723246380) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133001613572964843) · 首帧
 
 ```text
 【视频规格与全局视觉风格】
@@ -3084,17 +2974,13 @@ One breathless sweeping crane shot, kinetic painterly animated feature. Twilit a
 画面极具色彩冲击力，颜色鲜艳、通透、明亮、浓郁，冷暖色相互碰撞，始终保留黑白人物轮廓与宣纸留白。每一帧都具有艺术画作般的构图和美感。
 ```
 
-[↑ 返回水墨与手绘](README.md#ink)
-
 ---
 
 <a id="p-2134273613725667623"></a>
 
 ## 积木街头追逐
 
-[← 画廊](README.md#motion) · [@abulu8](https://x.com/abulu8/status/2134273613725667623) · [▶ 45 秒](https://x.com/abulu8/status/2134273613725667623) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134273613725667623)
-
-**原帖文字**　定格与木偶 · 对白 · 多镜头
+[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2134273613725667623) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134273613725667623)
 
 ```text
 BRICKSTREET BURN
@@ -3193,17 +3079,13 @@ Battered consumer camcorder with a clip-on macro lens, held by a running operato
 No music. Ambience: roaring fire, crumbling brick, distant sirens that never arrive, wind through smoke. Effects: plastic clack and clatter, glass tinkle, metal scrape, engine growl, shotgun blasts, explosion. Drifter sounds close, breathing rough; the Sheriff and deputies sound closer when in frame, muffled when not.
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2132817039484235870"></a>
 
 ## 坠落的瞬间
 
-[← 画廊](README.md#motion) · [@abulu8](https://x.com/abulu8/status/2132817039484235870) · [▶ 45 秒](https://x.com/abulu8/status/2132817039484235870) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132817039484235870)
-
-**原帖文字**　定格与木偶 · 首帧参考 · 多镜头
+[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2132817039484235870) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132817039484235870) · 首帧
 
 ```text
 Title: THE HOLLOW DROP
@@ -3313,17 +3195,13 @@ SFX: roar of collapse fading into wind.
  No music, no score. Ambience: dripping water, distant waterfall roar, cavern echo, wind through gaps. Effects: brick clatter, plate crumble, chain whip cracks, claw scrapes, ragged breathing, rock cracking, a final collapse thunder. No dialogue. Stalker roars are close and wet; the waterfall stays distant and constant.
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2132520055258902958"></a>
 
 ## 被偷走的披萨
 
-[← 画廊](README.md#motion) · [@Diplomeme](https://x.com/Diplomeme/status/2132520055258902958) · [▶ 作品](https://x.com/Diplomeme/status/2132520055258902958) · [原词出处](https://x.com/Diplomeme/status/2132520058505380157) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132520055258902958)
-
-**作者回复**　定格与木偶 · 对白 · 多镜头
+[←](README.md#manga) · [@Diplomeme](https://x.com/Diplomeme/status/2132520055258902958) · [原词](https://x.com/Diplomeme/status/2132520058505380157) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132520055258902958)
 
 ```text
 Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thriller atmosphere of Breaking Bad. Vertical 9:16 composition, designed for viral YouTube Shorts, TikTok and Instagram Reels.
@@ -3374,17 +3252,13 @@ NEGATIVE PROMPT: Generic CGI, smooth computer animation, glossy plastic characte
 OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion quality, fast-paced visual storytelling, strong opening hook, escalating absurdity and a seamless replay loop.
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2133277732591264110"></a>
 
 ## 现实程序
 
-[← 画廊](README.md#motion) · [@Gdgtify](https://x.com/Gdgtify/status/2133277732591264110) · [▶ 15 秒](https://x.com/Gdgtify/status/2133277732591264110) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/motion-graphics.md#p-2133277732591264110)
-
-**原帖文字**　动态图形 · 对白
+[←](README.md#short) · [@Gdgtify](https://x.com/Gdgtify/status/2133277732591264110) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/motion-graphics.md#p-2133277732591264110)
 
 ```text
 REALITY.EXE — 15s experimental motion design film.
@@ -3578,17 +3452,13 @@ camera drift, interpolation artifacts, temporal flickering,
 inconsistent perspective or premature ending.
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2133142088019566858"></a>
 
 ## 毛毡和黄铜的材质
 
-[← 画廊](README.md#motion) · [@liyue_ai](https://x.com/liyue_ai/status/2133142088019566858) · [▶ 45 秒](https://x.com/liyue_ai/status/2133142088019566858) · [原词出处](https://x.com/liyue_ai/status/2133142089332400511) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2133142088019566858)
-
-**作者回复**　定格与木偶 · 对白 · 多镜头
+[←](README.md#manga) · [@liyue_ai](https://x.com/liyue_ai/status/2133142088019566858) · [原词](https://x.com/liyue_ai/status/2133142089332400511) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2133142088019566858)
 
 ```text
 【核心设定与规格】
@@ -3615,17 +3485,13 @@ inconsistent perspective or premature ending.
 全程严守手工定格羊毛毡与旧金属材质质感，绝不漂移为光滑CG。音乐随四幕情绪自然推进：第一幕轻快俏皮的手工八音盒与木琴拨弦；第二幕节奏加快的滑稽弦乐；第三幕跌落瞬间的紧绷停顿与灯光熄灭后的轻微低落寂静；第四幕胖飞蛾点亮瞬间缓缓升起的温暖治愈钢琴与大提琴旋律。搭配发条轻微滴答声、木梯吱呀声、翅膀扑棱声、木头断裂声、落叶沙沙声与灯泡轻滋熄灭声，无任何水印或无关文字。
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2133027400565039483"></a>
 
 ## 暗夜与光明骑士
 
-[← 画廊](README.md#motion) · [@tanabe_fragm](https://x.com/tanabe_fragm/status/2133027400565039483) · [▶ 30 秒](https://x.com/tanabe_fragm/status/2133027400565039483) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pixel-voxel.md#p-2133027400565039483)
-
-**原帖文字**　像素与体素 · 多镜头
+[←](README.md#manga) · [@tanabe_fragm](https://x.com/tanabe_fragm/status/2133027400565039483) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pixel-voxel.md#p-2133027400565039483)
 
 ```text
 A single continuous 30-second shot, widescreen 16:9, original 3D voxel animation: a world built entirely of cube blocks, chunky stylized cube characters, clean cinematic lighting. An epic duel between a towering Dark King and a Knight of Light, ending at sunrise.
@@ -3641,17 +3507,13 @@ Characters (keep identical for the whole video):
 Overall: one unbroken take, no cuts; the camera moves smoothly to follow the action. Everything in the world is made of cube blocks, including terrain, clouds, sparks and particles. Original character designs only. Color story: black and purple night → purple vs gold clash → white light → golden sunrise and green grass. Dark King always clearly larger than the knight. No text, no subtitles, no logos, no UI, no watermark.
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2132856256323076269"></a>
 
 ## 码头搬运工
 
-[← 画廊](README.md#motion) · [@Adam38363368936](https://x.com/Adam38363368936/status/2132856256323076269) · [▶ 作品](https://x.com/Adam38363368936/status/2132856256323076269) · [原词出处](https://x.com/Adam38363368936/status/2132856261251399920) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132856256323076269)
-
-**作者回复**　定格与木偶 · 首帧参考 · 对白
+[←](README.md#manga) · [@Adam38363368936](https://x.com/Adam38363368936/status/2132856256323076269) · [原词](https://x.com/Adam38363368936/status/2132856261251399920) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132856256323076269) · 首帧
 
 ```text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -3667,17 +3529,13 @@ Overall: one unbroken take, no cuts; the camera moves smoothly to follow the act
 原创低音管配乐，每次他恢复体面时奏同一小句。最后铜币轻响之后完全安静，只听见手帕摩擦。
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2133677263569007074"></a>
 
 ## 六秒切换六种风格
 
-[← 画廊](README.md#motion) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133677263569007074) · [▶ 6 秒](https://x.com/chigua8888ai/status/2133677263569007074) · [原词出处](https://x.com/chigua8888ai/status/2133677385056964872) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/motion-graphics.md#p-2133677263569007074)
-
-**作者回复**　动态图形 · 首帧参考
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133677263569007074) · [原词](https://x.com/chigua8888ai/status/2133677385056964872) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/motion-graphics.md#p-2133677263569007074) · 首帧
 
 ```text
 FORMAT
@@ -3713,23 +3571,17 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 6 seconds / 1 shot / 16:9
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
 ---
 
 <a id="p-2134768782078091641"></a>
 
 ## 锦鲤变纸鸟
 
-[← 画廊](README.md#motion) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134768782078091641) · [▶ 4 秒](https://x.com/chigua8888ai/status/2134768782078091641) · [原词出处](https://x.com/chigua8888ai/status/2134768872851223025) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/motion-graphics.md#p-2134768782078091641)
-
-**作者回复**　动态图形
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134768782078091641) · [原词](https://x.com/chigua8888ai/status/2134768872851223025) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/motion-graphics.md#p-2134768782078091641)
 
 ```text
 Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsmanship. Strong black, vermilion, warm ivory paper, and saturated ultramarine blue only. No people, no text, no borders. One fluid graphic metamorphosis. 0 to 1 second, an ivory origami crane darts along a scarlet calligraphy ribbon over an intense blue sky. The ribbon folds into an impossibly tall wave of black Japanese city towers with hundreds of ivory window cutouts. 1 to 2.2 seconds, a giant elegant red koi fish with luxuriant white flowing fins leaps out of a perfect circular pool of ink, twisting in the air as the camera travels through a tunnel of those inverted skyscrapers overhead. The fish swims right across lens. 2.2 to 3 seconds, its tail becomes a dramatic fan of red sun rays, then vanishes into a black disc. 3 to 4 seconds overhead view, rotating black eclipse with vermilion concentric orbit lines, dozens of delicate white origami birds peel from its edge in a spiral on vermilion paper. Sophisticated, daring graphic negative space, razor sharp silhouette changes, exquisite analog ink and fine halftone print texture. Continuous lively transitions, major changes every half second, no photography, no CGI, no letters, no symbols or logos.
 ```
-
-[↑ 返回定格与动效](README.md#motion)
 
 ---
 
@@ -3737,15 +3589,11 @@ Inventive graphic animation for the opening credits of an original Japanese anim
 
 ## 方块人与对手
 
-[← 画廊](README.md#motion) · [@solyatic](https://x.com/solyatic/status/2134636938007285801) · [▶ 44 秒](https://x.com/solyatic/status/2134636938007285801) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pixel-voxel.md#p-2134636938007285801)
-
-**原帖文字**　像素与体素
+[←](README.md#manga) · [@solyatic](https://x.com/solyatic/status/2134636938007285801) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pixel-voxel.md#p-2134636938007285801)
 
 ```text
 Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers Madara using fire, explosions, and blue energy effects. Madara’s Rinnegan is shown in a close-up looking defeated. Ends with Steve floating high in the sky above a dusty battlefield. Anime-style animation mixed with Minecraft aesthetics, dramatic and meme-like.
 ```
-
-[↑ 返回定格与动效](README.md#motion)
 
 ---
 
@@ -3753,16 +3601,10 @@ Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using 
 
 ## 积木堡垒攻防
 
-[← 画廊](README.md#motion) · [@hairytinkl2929](https://x.com/hairytinkl2929/status/2133715266555003382) · [▶ 15 秒](https://x.com/hairytinkl2929/status/2133715266555003382) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pixel-voxel.md#p-2133715266555003382)
-
-**原帖文字**　像素与体素
+[←](README.md#short) · [@hairytinkl2929](https://x.com/hairytinkl2929/status/2133715266555003382) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pixel-voxel.md#p-2133715266555003382)
 
 ```text
 Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle player ever, Hairytinkle2929
 ```
 
-[↑ 返回定格与动效](README.md#motion)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

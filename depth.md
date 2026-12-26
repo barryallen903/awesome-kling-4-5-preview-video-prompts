@@ -1,14 +1,12 @@
-# Kling 4.5 Preview · 立体与写实
+# Kling 4.5 · 立体与写实
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2134562368688734439"></a>
 
 ## 族长与扇子
 
-[← 画廊](README.md#volume) · [@Nicuks_](https://x.com/Nicuks_/status/2134562368688734439) · [▶ 45 秒](https://x.com/Nicuks_/status/2134562368688734439) · [原词 1](https://x.com/Nicuks_/status/2134562374241898852) · [原词 2](https://x.com/Nicuks_/status/2134562378683695298) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2134562368688734439)
-
-**分段回复**　2.5D · 首帧参考 · 多镜头
+[←](README.md#volume) · [@Nicuks_](https://x.com/Nicuks_/status/2134562368688734439) · [原词 1](https://x.com/Nicuks_/status/2134562374241898852) [原词 2](https://x.com/Nicuks_/status/2134562378683695298) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2134562368688734439) · 首帧
 
 ```text
 A 45-second 2.5D Japanese anime martial-arts story: 36 shots joined by hard cuts. An adult woman, the head of an old and powerful clan, is alone in her office at night when a rival clan's men break in; she outfights them all with a black iron war fan and wins. Clean, stylized action, like a martial-arts dance.
@@ -240,17 +238,13 @@ MOVE: continuous pull-back through the smoke she blows at the lens, revealing he
 0:44-0:45 | ACT: the smoke thins around her silhouette in the middle of the wrecked room > the fallen Men lie around her feet > the ember glows at her side > smoke keeps drifting across the frame | FACE: her eyes glint through the haze > lips close > the smirk settles into calm > a slow blink | BODY: she turns away toward her desk > ponytail swings > the fan's red tassel swings at her side > she walks into the haze
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133457171400540623"></a>
 
 ## 巨石前的速度感
 
-[← 画廊](README.md#volume) · [@iamzvai](https://x.com/iamzvai/status/2133457171400540623) · [▶ 15 秒](https://x.com/iamzvai/status/2133457171400540623) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133457171400540623)
-
-**原帖文字**　风格化三维 · 多镜头
+[←](README.md#short) · [@iamzvai](https://x.com/iamzvai/status/2133457171400540623) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133457171400540623)
 
 ```text
 Strictly use the provided image as Frame 1 of the video and as the sole reference for character designs, cold-weapon forms, art style, futuristic metropolitan environment, lighting and color palette, and high-end 3D semi-realistic CG materiality. Launch directly into motion from 00.01s on Frame 1—strictly NEVER hard-cut to unrelated imagery.
@@ -269,17 +263,13 @@ Shot 10 (13.6–15.0s | Recoil Braking Through Glass Rain · Storm-Diversion Tow
 Strictly NO subtitles generated on screen.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133161774132101134"></a>
 
 ## 追着日出跑
 
-[← 画廊](README.md#volume) · [@maxescu](https://x.com/maxescu/status/2133161774132101134) · [▶ 45 秒](https://x.com/maxescu/status/2133161774132101134) · [原词出处](https://x.com/maxescu/status/2133161779114959141) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133161774132101134)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@maxescu](https://x.com/maxescu/status/2133161774132101134) · [原词](https://x.com/maxescu/status/2133161779114959141) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133161774132101134) · 首帧
 
 ```text
 [Generation Goal]
@@ -352,17 +342,13 @@ Hard cuts only, on the exact times given. Lines are spoken in the scene in Engli
 One Duchess Fang, one footman, two beetles. In side views she always travels from right to left, and the sun line always comes from behind her, from the right of frame, and is nearer in every shot until the doors shut in shot 42. Her wings are folded down her back like a cape in every shot except shots 36 to 39, where they are open. She wears two shoes until shot 31, one shoe from shot 31 to shot 47, two again from shot 48; the footman carries the missing shoe from shot 33. Her gown, collar, brooch and bow are the same in every shot. The ink print happens once, in shot 39 only; every other shot is full 3D. Nobody is hurt: sunlight on her makes smoke and a hiss and nothing more. The picture is never fully dark: the hall is deep blue, then candlelit. Scene sound and the spoken lines only. Do not add narration, subtitles, on-screen text, lettering, crests with symbols or extra characters.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2134120762781085945"></a>
 
 ## 竹海机甲
 
-[← 画廊](README.md#volume) · [@HongLei9204](https://x.com/HongLei9204/status/2134120762781085945) · [▶ 40 秒](https://x.com/HongLei9204/status/2134120762781085945) · [原词出处](https://x.com/HongLei9204/status/2134121007875342805) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134120762781085945)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@HongLei9204](https://x.com/HongLei9204/status/2134120762781085945) · [原词](https://x.com/HongLei9204/status/2134121007875342805) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134120762781085945) · 首帧
 
 ```text
 UE5写实光追3D游戏CG动作大片质感，暴雨阴冷翠绿深幽竹林，高对比湿面PBR金属与泥水动态镜面反射，45度窄快门逐帧锐利，面部、躯干与高耸竹干、湿岩壁全程清晰不融化，仅高速刃锋带极短定向拉丝，全程1.5倍实速爆发推进与零死气高强对抗。全片严格仅有首帧中的三方角色，绝无任何路人或第四单位入镜：黑袍长发剑客（黑色战袍披风、高髻长发、右手紧握古铜护手冷钢古剑）、白色机甲（9米冷白敏捷科幻机甲、橙色独眼传感器、持炽焰机械巨刀）、黑金巨型武士机甲（18米暗黑鎏金双角大铠武士巨甲、持15米暗金熔火野太刀与肩部导弹巢）。全程保留高耸竹海树冠与远方雾中山脊作空间尺度参照物锁定巨甲庞大体量。严格双主色阵营光效编码（严禁彩虹杂色）：黑袍长发剑客全技能为苍青同色系三层光效（纯白电芯+高饱和苍青雷光+深黑闪电锁边）；双机甲全武器与炮火为熔橙猩红同色系三层光效（白橘灼核+炽橙猩红焰光+浓黑硝烟锁边）；单镜仅设1个核心主特效配最多2个物理辅效，光效沿武器轨迹与碰撞点奔涌照亮湿甲与积水，严禁光雾遮挡剑客面部与躯干核心发力线，高速挥斩以苍青半透明环形剑光遮护手腕。
@@ -415,17 +401,13 @@ UE5写实光追3D游戏CG动作大片质感，暴雨阴冷翠绿深幽竹林，�
 精准负面约束：严禁任何背景音乐或旋律声轨、严禁2D手绘赛璐璐画风、严禁人物变脸或多余第四角色入镜、严禁360度连续大环绕运镜、严禁武器变弯融化或自持剑尖指向自己面部、严禁超过0.6秒的纯无接触呆滞跑路、严禁红黄蓝绿紫彩虹杂色光效与大面积全屏白光过曝糊脸、严禁无故慢动作拖沓、严禁人物口型张合。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2134278855183790531"></a>
 
 ## 黑色电影动作片头
 
-[← 画廊](README.md#volume) · [@um_moo_](https://x.com/um_moo_/status/2134278855183790531) · [▶ 30 秒](https://x.com/um_moo_/status/2134278855183790531) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/semi-realistic.md#p-2134278855183790531)
-
-**原帖文字**　半写实 · 首帧参考 · 多镜头
+[←](README.md#volume) · [@um_moo_](https://x.com/um_moo_/status/2134278855183790531) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/semi-realistic.md#p-2134278855183790531) · 首帧
 
 ```text
 Create a complete 30-second vertical cinematic neo-noir action anime opening with extremely fast, relentless close-quarters gun-fu combat, aggressive rhythmic editing, original orchestral music, Latin choral vocals and powerful synchronized gunfire.
@@ -730,23 +712,17 @@ FINAL PRIORITIES
 No subtitles, lyrics on screen, logos, credits or title cards.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133079685571715335"></a>
 
 ## 跨出真实空间
 
-[← 画廊](README.md#volume) · [@Stellakjbk](https://x.com/Stellakjbk/status/2133079685571715335) · [▶ 45 秒](https://x.com/Stellakjbk/status/2133079685571715335) · [原词出处](https://x.com/Stellakjbk/status/2133079820691251586) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/semi-realistic.md#p-2133079685571715335)
-
-**作者回复**　半写实 · 首帧参考 · 对白
+[←](README.md#volume) · [@Stellakjbk](https://x.com/Stellakjbk/status/2133079685571715335) · [原词](https://x.com/Stellakjbk/status/2133079820691251586) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/semi-realistic.md#p-2133079685571715335) · 首帧
 
 ```text
 影片名称】《现实之外 / Beyond Reality》 【基础设定】 视频时长：严格45秒。 横屏，电影级画质，完整叙事，自然音画同步。 使用上传的第一张图片作为首帧，第二张图片作为尾帧。 整体风格：高精度半写实电影动画、清冷日系美学、 诗意现实主义、极简未来科幻、细腻电影摄影质感。 整体氛围：慵懒、闲适、唯美、清冷、通透、神秘。 严格保持参考图片原有的艺术风格，严格去除AI生成感。 画面精致但不过度修饰，人物漂亮但不刻意摆拍， 科幻元素高级但不浮夸，情节自然且具有吸引力。 ━━━━━━━━━━━━━━━━━━━━ 一、人物与视觉风格锁定 ━━━━━━━━━━━━━━━━━━━━ 严格保持参考图片中女孩的原始容貌、脸型、五官比例、 眼睛、鼻梁、嘴唇、黑色凌乱碎发、松散束起的头发、 银色细金属框眼镜以及灰色宽松针织毛衣。 整部影片保持同一个人物、同一个房间、同一扇窗户， 保持人物年龄感、身体比例、发型、眼镜及服装一致。 严格保留原图介于真实摄影与高精度半写实艺术之间 的独特视觉质感，不强行真人化，不转换为其他画风。 保留细腻柔和的肌肤质感、清澈而略带疏离感的眼睛、 自然精致的嘴唇、层次丰富的黑色发丝、 真实通透的眼镜镜片和柔软细密的针织毛衣纹理。 画面始终采用参考图片中的低饱和冷灰绿色调， 具有自然肤色、丰富暗部层次、柔和高光、 细腻光影过渡与真实光学景深。 柔和的阴雨天自然光从画面左侧窗户进入， 照亮女孩的侧脸、鼻梁、银色眼镜与黑色碎发。 发丝边缘具有细腻通透的自然逆光， 室内背景略暗、柔和、朦胧，具有真实空间纵深。 人物始终是影片的视觉主体。 不改变原有审美，不增加浓妆，不使用网红滤镜， 不进行过度磨皮，不产生塑料皮肤或蜡像质感。 ━━━━━━━━━━━━━━━━━━━━ 二、完整45秒电影分镜 ━━━━━━━━━━━━━━━━━━━━ 【00—08秒｜慵懒的雨天午后】 以第一张参考图片的原始构图作为开场。 一个安静的下雨天午后。 女孩独自坐在窗边，单手托着脸颊， 身体自然放松，慵懒闲适地望着窗外。 她漫无目的地凝视雨景，仿佛正在享受 一个没有任何人打扰的安静午后。 窗外细雨绵绵，雨滴轻轻敲击玻璃， 透明水珠沿着玻璃表面自然汇聚、缓缓滑落。 远处湿润的街道与树木笼罩在柔和的雨雾中。 窗外朦胧的雨景自然倒映在女孩的银色眼镜上。 她偶尔轻轻眨眼，保持自然细微的呼吸， 肩膀只有几乎不可察觉的起伏。 手掌与脸颊之间具有真实的接触与轻微挤压感。 几缕黑色碎发自然垂落在脸颊旁， 宽松的灰色针织毛衣柔软地包裹着手腕。 摄影机以极其缓慢、稳定的速度， 从右向左沿窗边进行单向横移。 保持唯美的人像近景、自然光影和柔和的浅景深。 不看镜头，不刻意摆拍，不做多余动作。 整个画面如同摄影机无意间记录下来的生活片刻， 安静、舒适、自然，具有真实的呼吸感。 【08—14秒｜时间突然静止】 摄影机延续此前的移动方向。 焦点从女孩的眼睛缓缓转移至窗外。 一颗晶莹透明的雨滴正在自然坠落， 柔和的窗边光线在雨滴表面形成细腻的折射。 第10秒左右，毫无预兆地， 这颗雨滴突然静止在半空中。 同一瞬间，窗外所有雨滴停止下落。 玻璃上正在滑动的水珠停住， 远处轻轻摇曳的树叶、行人与飞鸟全部静止。 原本连绵不断的雨声戛然而止。 整个世界突然陷入寂静。 没有闪光，没有震动，没有能量波， 没有时空裂缝，没有任何解释性的科幻特效。 画面的色调、曝光、光线与空间环境完全不变。 摄影机依然缓慢向左移动， 通过自然空间视差展现悬停在不同距离的雨滴。 雨滴固定在各自原本的三维空间位置， 不会跟随摄影机移动，不会缓慢坠落或旋转。 女孩依然能够自然呼吸与活动。 她原本漫不经心的视线， 逐渐聚焦在一颗悬停的雨滴上。 眼神发生极其细微的变化。 【14—20秒｜她发现整个世界停止了】 女孩保持托腮姿势，短暂停顿。 她似乎正在确认自己眼前发生的事情。 她轻轻眨了一次眼睛，眉心略微收紧。 随后，她缓缓抬起头， 原本托着脸颊的手自然离开面部。 几缕黑色碎发随着头部动作轻轻滑落， 眼镜上的反射随着视角产生自然变化。 她先抬眼观察悬停的雨滴， 随后缓缓转动头部，环顾房间与窗外。 眼睛先移动，头部随后跟随， 肩颈与身体自然协调。 通过短暂的视线匹配镜头， 展现窗外被时间遗忘的世界： 一只飞鸟停留在展开翅膀的瞬间。 撑伞的行人静止在迈步的姿态。 湿润的树叶停留在原本的位置。 地面刚刚溅起的细小水花凝固在半空中。 整个世界保持时间停止前的自然状态。 没有任何夸张的超现实景象， 仿佛只是一个普通的雨天被突然按下暂停键。 女孩没有尖叫，没有惊慌， 也没有夸张地睁大眼睛。 她只是带着安静、真实而细腻的疑惑， 重新看向面前的玻璃。 【20—27秒｜玻璃上隐现神秘屏幕】 镜头自然回到女孩与窗户共同存在的构图。 人物位于画面右侧，窗户位于画面左侧。 就在女孩重新望向玻璃时， 玻璃表面悄然出现一条极淡的银白色细线。 起初若隐若现， 像玻璃上一抹不经意间产生的微弱反光。 女孩的视线被它吸引。 细线缓缓延伸，形成透明的界面边框。 精致的几何线条、细密轨道、微型数据图表、 半透明球形模型及圆形触摸按钮依次显现。 一个未知的透明虚拟屏幕逐渐完整呈现。 虚拟屏幕严格遵循尾帧参考图片中的设计风格。 采用低亮度银白色、淡青灰色， 以及极少量柔和的暖白色高光。 整个界面高度透明、精致、轻盈， 仿佛隐藏在普通玻璃内部的一层现实操作系统。 透过虚拟屏幕，仍然能够看到 窗外悬停的雨滴与朦胧街景。 屏幕的微弱光线自然倒映在女孩的银色眼镜上， 但不会改变室内光线、人物肤色和整体色调。 女孩安静地观察这个陌生界面。 目光缓缓扫过半透明球形模型、 细密的数据线条与圆形交互按钮。 她微微皱眉，神情由疑惑逐渐转为好奇。 她并不知道这个屏幕是什么， 也不知道触碰它会发生什么。 【27—33秒｜第一次触摸，微风扬起发丝】 这是整部影片最重要、最唯美的视觉段落。 采用连续的人像近景， 完整呈现指尖触摸、发丝扬起、 人物微表情与雨滴恢复坠落的过程。 摄影机继续从右向左缓慢横移。 女孩凝视着玻璃上的圆形按钮， 缓缓抬起一只手。 宽松的灰色针织毛衣袖口自然移动， 产生细腻真实的织物褶皱。 手腕自然放松，其余手指微微弯曲， 食指缓缓伸向玻璃上的圆形按钮。 在即将触碰按钮时，她稍微停顿一下。 眼神中带着犹豫、疑惑与试探。 随后，她轻轻点击屏幕。 第31秒左右，食指与玻璃真实接触。 圆形按钮中心出现一抹极其柔和的暖白色亮光， 内部细小圆环轻轻收缩一次。 紧接着，一阵短暂而轻柔的气流 从窗边方向掠过女孩的面庞。 她额前原本自然垂落的黑色刘海被轻轻吹起， 脸颊两侧的细碎发丝随风向后扬起。 几缕发丝轻轻掠过银色眼镜边缘， 在柔和的窗边逆光下呈现细腻、通透的轮廓。 发丝运动具有真实的重量、惯性与柔软度。 不同位置的发丝具有自然的运动幅度与层次， 不是整个头发作为一个整体僵硬摆动。 女孩因突如其来的微风轻轻眨眼， 下意识微微抬起头。 眼神中浮现出一丝猝不及防的惊讶。 她的表情依然自然、清冷而克制。 在发丝轻柔扬起之后， 世界保持极其短暂的寂静。 紧接着，第32.5秒左右， 悬停在半空中的雨滴重新开始坠落。 近处一颗晶莹雨滴从原本的位置自然落下， 整个雨景在同一瞬间恢复流动。 真实的雨声重新响起。 玻璃上的水珠继续向下滑动， 远处树叶重新开始轻微摇曳。 女孩被吹起的刘海与细碎发丝， 随着短暂微风的消失，自然柔和地回落。 整个过程不切镜、不跳帧、不改变光线。 通过指尖触碰、微风掠过、发丝扬起、 短暂寂静、雨滴坠落与雨声恢复， 形成自然、清晰且富有感染力的因果关系。 这一瞬间唯美、空灵、通透， 具有细腻而高级的电影视觉美感。 不出现任何可见冲击波、魔法粒子、 能量释放或夸张科幻特效。 【33—39秒｜世界恢复，屏幕却依然存在】 女孩轻轻收回食指。 刚刚被吹起的黑色碎发逐渐回落， 自然恢复至原本的发型。 窗外细雨重新落下。 远处飞鸟继续扇动翅膀， 撑伞的行人继续此前尚未完成的动作， 湿润的树叶恢复摇曳， 凝固的水花重新落入地面积水。 所有事物从时间停止前的状态自然延续。 没有场景重置，没有物体瞬移。 真实的雨声重新充满整个空间。 女孩缓缓抬眼，望向窗外重新落下的雨滴。 她短暂地愣了一下， 眼神中流露出真实而克制的惊讶。 随后，她的目光重新回到玻璃上。 然而，那个神秘的透明虚拟屏幕依然存在。 半透明球形模型、细密轨道线、 数据图表及圆形按钮仍然稳定显示。 球形模型进行极其缓慢的旋转， 界面产生细微而有规律的状态变化。 屏幕没有消失，没有闪烁，没有发生位置漂移。 窗外的一切已经恢复正常， 但这个不属于日常世界的界面仍然留在那里。 女孩安静地凝视屏幕。 她逐渐意识到，刚才发生的一切并不是幻觉。 她的疑惑渐渐被更深的好奇心取代。 【39—45秒｜再次触摸，未知的开始】 摄影机保持此前一致的运动方向， 缓慢过渡至尾帧参考图片中的电影构图。 窗外细雨持续落下， 透明虚拟屏幕依然若隐若现。 细腻的界面线条映在女孩的银色眼镜上。 柔和自然光描绘出她精致的侧脸、 鼻梁、嘴唇与层次丰富的黑色碎发。 她凝视屏幕中央的半透明球形模型， 眼神清澈、专注，充满对未知事物的好奇。 嘴唇自然放松，嘴角出现极其细微、 几乎无法察觉的情绪变化。 不刻意微笑，不夸张表演。 她忍不住再次缓缓抬起手。 与第一次触摸不同， 这一次更加主动，犹豫感更少。 手腕自然放松，食指缓慢伸出， 再次靠近此前触摸过的圆形按钮。 她的眼睛始终凝视着指尖即将触碰的位置。 摄影机缓慢减速，逐渐形成唯美的最终构图： 左侧是雨中的半透明虚拟屏幕， 细腻的球形模型与精致环形轨道。 右侧是女孩清冷而专注的侧脸， 柔和的眼神、银色眼镜与自然黑色碎发。 中间是她即将触碰玻璃的食指。 第44.5秒，女孩的指尖第二次轻轻触碰屏幕。 按钮中心出现极其微弱的交互亮光。 最后一帧严格匹配尾帧参考图片的人物形象、 面部表情、手指动作、虚拟界面、光影与构图。 窗外的雨依然自然下落。 不再次吹起头发，不再次停止时间。 不展示第二次触摸之后发生的事情。 不突然切黑，不淡出，不出现字幕。 影片自然结束在这个唯美、安静、 神秘而令人充满想象的瞬间。 ━━━━━━━━━━━━━━━━━━━━ 三、虚拟屏幕专项设计 ━━━━━━━━━━━━━━━━━━━━ 严格保持尾帧参考图片中的虚拟屏幕样式。 采用高级、精致、低亮度、高透明度的玻璃交互界面。 包含半透明球形模型、细密环形轨道、 精致数据面板、几何线条与圆形触摸按钮。 界面固定在玻璃平面上， 与玻璃保持准确的透视关系。 摄影机移动时，界面产生正确的空间透视变化。 不跟随人物或摄影机漂移， 不遮挡女孩面部，不悬浮在房间中央。 界面出现后始终保持结构稳定。 第一次触摸恢复时间，但屏幕不会消失。 两次触摸使用同一个圆形按钮。 交互反馈仅表现为局部亮度变化、 细微圆环收缩及少量数据状态更新。 避免高饱和蓝色全息投影、强烈霓虹光效、 复杂乱码、廉价赛博朋克风格和装饰性粒子。 让科技感悄无声息地融入日常生活。 ━━━━━━━━━━━━━━━━━━━━ 四、统一摄影与运镜 ━━━━━━━━━━━━━━━━━━━━ 整部影片采用真实电影摄影逻辑。 摄影机始终从右向左进行缓慢、稳定的单向横移。 统一运动方向，不反向、不折返、不环绕。 保持统一摄影轴线与空间结构。 窗户始终位于画面左侧， 女孩主要位于画面右侧。 以细腻的人像近景为主体， 辅以必要的雨滴特写和视线匹配镜头。 第一次触屏、微风拂面、发丝扬起、 雨滴恢复坠落必须在同一个连续镜头中表现。 保持自然电影人像透视、真实光学景深、 柔和的焦点转移与合理的空间视差。 摄影机具有真实设备的重量感、稳定性与自然惯性。 镜头语言舒缓、克制、细腻、具有呼吸感。 禁止突然推拉、快速变焦、机械式漂浮、 360度环绕、穿模运镜及画面融化转场。 每一个镜头都具有明确的叙事目的与电影构图美感。 ━━━━━━━━━━━━━━━━━━━━ 五、声音与音乐设计 ━━━━━━━━━━━━━━━━━━━━ 00—10秒： 真实细腻的窗外雨声、雨滴敲击玻璃的声音、 远处朦胧的街道环境声及女孩轻微的呼吸声。 不提前加入悬疑音乐。 第10秒： 时间停止，雨声与外界环境声瞬间消失。 突然出现的寂静形成自然的情绪转折。 10—20秒： 近乎完全安静，仅保留女孩的呼吸声、 衣物摩擦声和细微动作声。 20—31秒： 虚拟屏幕逐渐显现时， 加入极其轻微、空灵、富有空间感的环境音色。 第31—32.5秒： 第一次触屏产生一次轻柔、短促的交互反馈音。 随后响起一阵轻柔而短暂的微风声， 与女孩发丝扬起的动作严格同步。 保留极短的声音留白。 第32.5秒： 雨滴重新坠落，真实雨声自然恢复。 33—45秒： 持续自然雨声， 缓缓加入稀疏、柔和的钢琴单音与空灵环境音乐。 音乐清冷、温柔、神秘、克制， 具有电影余韵与未完待续的感觉。 第二次触屏时只出现一次微弱的交互反馈音。 无对白，无旁白，无歌词，无人声演唱，无字幕。 ━━━━━━━━━━━━━━━━━━━━ 六、严格去除AI感与负面约束 ━━━━━━━━━━━━━━━━━━━━ 人物一致性、视觉风格一致性、 时间连续性、空间连续性为最高优先级。 人物必须具有真实生命感、自然呼吸、 明确的视线目标、细腻微表情与合理的运动惯性。 人物情绪自然递进： 慵懒闲适、察觉异常、疑惑、谨慎试探、 短暂惊讶、好奇、主动探索。 允许自然静止与情绪留白， 不让人物为了表现动态而持续机械运动。 严格禁止： 人物换脸、五官漂移、脸型变化、 眼睛变形、瞳孔漂移、视线错误、 眼镜变形、镜片消失、镜框穿模、 发型变化、头发异常生长、服装变化、 塑料皮肤、蜡像感、过度磨皮、 网红滤镜、过度美颜、强行真人化、 机械眨眼、僵硬表情、夸张惊讶、 身体无意义晃动、重复动作、动作抽搐、 多余手指、手指畸形、关节扭曲、 手指穿透玻璃、指尖与按钮位置错位、 头发整体漂浮、发丝僵硬摆动、 发丝闪烁、发丝穿透眼镜、夸张强风、 雨滴异常放大、雨滴规则排列、 雨滴变成玻璃珠或冰晶、 雨滴跟随摄影机移动、 慢动作代替时间静止、 时间停止后背景继续运动、 发丝尚未扬起雨滴就开始下落、 时间恢复时物体位置跳跃、 第一次点击后虚拟屏幕消失、 虚拟屏幕漂移、变形、闪烁、 廉价全息投影、强烈霓虹光效、 魔法粒子、能量波、时空裂缝、 背景重构、空间扭曲、物体瞬移、 过度HDR、过度锐化、虚假景深、 曝光闪烁、色温突变、画面跳帧、 机械式漂浮运镜、生成式融化转场、 廉价CG质感、游戏过场动画感、 水印、文字乱码、字幕、标志。 严格保持两张参考图片原有的半写实艺术质感。 除时间静止、短暂气流与透明虚拟屏幕等剧情设定之外， 所有人物动作、发丝运动、雨滴、光影、材质、 玻璃反射及摄影机运动均自然可信。 最终呈现一部极其唯美、细腻、自然、清冷、神秘， 具有成熟电影审美与诗意科幻氛围的45秒短片。 让观众相信这个世界原本就真实存在， 而女孩只是无意间发现了现实世界隐藏的另一面。
 ```
-
-[↑ 返回立体与写实](README.md#volume)
 
 ---
 
@@ -754,9 +730,7 @@ No subtitles, lyrics on screen, logos, credits or title cards.
 
 ## 光剑与火拳
 
-[← 画廊](README.md#volume) · [@HongLei9204](https://x.com/HongLei9204/status/2134123391477264676) · [▶ 42 秒](https://x.com/HongLei9204/status/2134123391477264676) · [原词出处](https://x.com/HongLei9204/status/2134123607471411418) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134123391477264676)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@HongLei9204](https://x.com/HongLei9204/status/2134123391477264676) · [原词](https://x.com/HongLei9204/status/2134123607471411418) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134123391477264676) · 首帧
 
 ```text
 3D虚幻引擎顶级写实暗黑东方动作游戏CG大片质感，45度窄快门逐帧锐利，1.5倍实拍极速电光石火节奏，零死气零慢镜拖沓。全程严格1v1双人对决，全片无路人无观众。锁定唯一角色锚点：左侧为银发黑衣剑客（银白短发、黑色立领皮甲风衣、黑皮手套、右手握超长细身银白唐横刀），右侧为白发红衣拳女（极长飘逸银白长发、绯红金纹战裙、金臂环、双拳裸手格斗）。全片执行双主色阵营编码（严禁彩虹杂色）：银发黑衣剑客专属苍蓝高压冰雷系（刺目纯白电芯+高饱和冰青苍蓝锯齿雷弧与刀气+暗蓝寒烟锁边）；白发红衣拳女专属烈焰赤金熔火系（炽白鎏金火芯+高饱和赤红橙金烈焰火浪+焦黑滚烟与重力抛物线火星锁边）。每镜严控1个视觉主特效与最多2个物理辅效，人物面部与躯干发力线保留30%净空区绝不被光雾遮挡，所有动态蓝金光效实时在湿雪石阶、拉丝黑皮甲、红绸与残瓦上投射清晰PBR镜面反光。
@@ -810,17 +784,13 @@ No subtitles, lyrics on screen, logos, credits or title cards.
 负面约束：严禁慢动作拖沓与匀速滑行，严禁任何超过0.6秒的无接触纯跑路追逐，严禁360度连续环绕运镜，严禁彩虹杂色光污染或全屏泛白糊死人物面部与动作线条，严禁武器穿模折断变形、多指畸变、角色越轴瞬移或无关路人乱入，严禁出现字幕水印与2D扁平化漂移。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2135802226702463153"></a>
 
 ## 仰卧起坐挑战
 
-[← 画廊](README.md#volume) · [@SerJArt7trp](https://x.com/SerJArt7trp/status/2135802226702463153) · [▶ 30 秒](https://x.com/SerJArt7trp/status/2135802226702463153) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2135802226702463153)
-
-**原帖文字**　风格化三维 · 首帧参考
+[←](README.md#volume) · [@SerJArt7trp](https://x.com/SerJArt7trp/status/2135802226702463153) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2135802226702463153) · 首帧
 
 ```text
 Create a playful romantic sports comedy for Instagram Reels in expressive Pixar-style 3D feature animation. Use the same original adult couple as in the previous sports shorts. The title is for production only. Start in motion. No dialogue, narration, captions, logos, score overlays or end card. The whole joke must work with the sound off.
@@ -928,17 +898,13 @@ CONTINUITY AND EXCLUSIONS
 Preserve realistic joint movement, stable proportions, correct finger placement and clean physical contact. Sit-ups hinge through the hips and spine. During push-ups her shoulders, hips and ankles move together. His body remains still beneath her. Her palms never press on his chest. No pressure on his face, no intersecting limbs. Lips meet briefly with a slight head tilt. Noses and faces remain distinct. Avoid rubbery torsos, detached limbs, extra fingers, sliding palms, floating feet, distorted mouths, shifting clothes, duplicated props, random digits, mirrored numbers, sudden position changes, time reversal, split screens, subtitles, watermarks and graphics.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133156069723541762"></a>
 
 ## 五种武侠风格
 
-[← 画廊](README.md#volume) · [@yanchuanlab](https://x.com/yanchuanlab/status/2133156069723541762) · [▶ 45 秒](https://x.com/yanchuanlab/status/2133156069723541762) · [原词出处](https://x.com/yanchuanlab/status/2133156072739217441) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133156069723541762)
-
-**作者回复**　2.5D · 首帧参考 · 对白
+[←](README.md#volume) · [@yanchuanlab](https://x.com/yanchuanlab/status/2133156069723541762) · [原词](https://x.com/yanchuanlab/status/2133156072739217441) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133156069723541762) · 首帧
 
 ```text
 一、全局提示词（每段生成时都带上）
@@ -1266,17 +1232,13 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 无歌词，无台词，电影级音效设计，极强的动态对比，支持无缝循环。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2134119701265662123"></a>
 
 ## 机甲出击
 
-[← 画廊](README.md#volume) · [@HongLei9204](https://x.com/HongLei9204/status/2134119701265662123) · [▶ 45 秒](https://x.com/HongLei9204/status/2134119701265662123) · [原词出处](https://x.com/HongLei9204/status/2134119947358048514) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134119701265662123)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@HongLei9204](https://x.com/HongLei9204/status/2134119701265662123) · [原词](https://x.com/HongLei9204/status/2134119947358048514) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134119701265662123) · 首帧
 
 ```text
 顶级 UE5 写实 3D 游戏过场 CG 科幻机甲动作大片，19 镜 1.5 倍实拍极速高压快剪。严格延续首帧的暗青冷调废墟火海、PBR 湿润焦黑金属战甲质感、暖橙火光与高纯度翡翠绿光刃的三色高反差打光，以及主角战损机甲武士（蓝白红战损重甲、暗金面罩、破损猩红披风、背负喷气推进背包）。战损机甲武士全程右臂专属翡翠色高频光刃、左手专属腰侧战术重型手枪，所有武器刃尖与枪口永远背离自身指向敌人。采用 45 度窄快门逐帧锐利成像，装甲划痕与刚性混凝土废墟建筑全程清晰不融化，仅允许高速光刃尖端与蓝色喷气尾焰产生极短定向动态拉丝。全程 1.5 倍实速暴走推进，零呆滞站桩、零多余慢动作、严禁 360 度连续大环绕；所有能量特效严格遵守暗场孤立光源与锋利几何边界，实时在战甲与巨兽湿焦黑钢表面投射动态 PBR 镜面反射，绝不白屏泛光糊脸。
@@ -1323,17 +1285,13 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 约束：严格延续首帧写实 3D PBR 暗青废墟火海画质与战损机甲武士外观（蓝白红战甲、暗金面罩、猩红披风、右臂翡翠光刃、左手战术手枪），武器尖端与枪口永远背离持械者指向敌人，巨兽保持庞大体量不缩水，翡翠雷域与主炮光束保持锋利几何边界与暗场对比绝不白屏糊脸，严禁 360 度连续大环绕，无路人，全程无背景音乐、无配乐、无对白、无字幕、无水印。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133103559634026663"></a>
 
 ## 从漫画格进入球场
 
-[← 画廊](README.md#volume) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133103559634026663) · [▶ 15 秒](https://x.com/chigua8888ai/status/2133103559634026663) · [原词出处](https://x.com/chigua8888ai/status/2133103792300445947) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133103559634026663)
-
-**作者回复**　2.5D · 首帧参考 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133103559634026663) · [原词](https://x.com/chigua8888ai/status/2133103792300445947) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133103559634026663) · 首帧
 
 ```text
 15-second continuous 2D anime sports action sequence, 16:9, 24 fps. A one-on-one street football duel that never stops while the world is destroyed around it, switching between HYPER-SATURATED colour anime and a LIVING BLACK-AND-WHITE MANGA PAGE. In colour, the city collapses around the court: buildings fall, cars and a bus drop from the sky, the ground splits. On the manga page, a giant ink monster tears through the panels, chasing the players and flooding the page with black. The two players ignore it all and keep playing; every strike of the ball makes the destruction bigger. It opens cold on a flash-forward hook of the climax. Every switch between colour and manga is a seamless camera transition: pulling back until the colour frame becomes a manga panel, diving into a panel until it floods with colour, a page turn, or a push through the ball. Never a plain cut. Something epic is happening in every single shot. GEOGRAPHY LOCK: the striker always attacks LEFT TO RIGHT, the goal is always on the right, the ink monster always comes from the left.
@@ -1371,17 +1329,13 @@ TIMELINE
 AUDIO: opens instantly with a massive sonic boom on the hook, then a sharp pen-scratch as the page draws itself. In the manga: paper tearing and snapping, wet ink splashes, the monster's distorted roar; in colour: buildings groaning and crashing, glass shattering, metal slamming, ball thuds on concrete. Every transition is a deep reverse-whoosh or a page-turn rustle. Fast taiko, strings and trap drums building nonstop, a hard silence on the slow-motion wind-up, a huge bass drop on the bicycle kick, then the net's rattle as the final hit. No dialogue, no narration, no crowd.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133210165436621275"></a>
 
 ## 最后零点一秒
 
-[← 画廊](README.md#volume) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133210165436621275) · [▶ 45 秒](https://x.com/chigua8888ai/status/2133210165436621275) · [原词出处](https://x.com/chigua8888ai/status/2133210314879689109) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133210165436621275)
-
-**作者回复**　风格化三维 · 多镜头
+[←](README.md#picks) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133210165436621275) · [原词](https://x.com/chigua8888ai/status/2133210314879689109) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133210165436621275)
 
 ```text
 STYLE: Photorealistic high-end 3D CGI sports action animation, path-traced wet court reflections, Houdini rigid-body tempered glass backboard shattering, finite-element steel stanchion bending, realistic rubber sneaker deformation, sweat and rain fluid simulation, cloth physics.
@@ -1415,17 +1369,13 @@ Colour: about three quarters of the frame is deep blue-grey wet concrete, dark s
 0:41–0:45, rainy night skyscraper rooftop basketball cage, camera low at 0.35 m above wet concrete, 84° diagonal FOV, the dented plastic water bottle flipping once and landing upright on the lower left third. The 2.25 m defender rises and chest-passes a fresh spare basketball diagonally to the grinning playmaker on the right third, who slaps the wet leather and says, "Check ball."
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133220695408812157"></a>
 
 ## 海角的末日
 
-[← 画廊](README.md#volume) · [@sairin_hamumu](https://x.com/sairin_hamumu/status/2133220695408812157) · [▶ 45 秒](https://x.com/sairin_hamumu/status/2133220695408812157) · [原词出处](https://x.com/sairin_hamumu/status/2133221562845405226) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133220695408812157)
-
-**作者回复**　风格化三维 · 多镜头
+[←](README.md#volume) · [@sairin_hamumu](https://x.com/sairin_hamumu/status/2133220695408812157) · [原词](https://x.com/sairin_hamumu/status/2133221562845405226) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133220695408812157)
 
 ```text
 Photoreal cinematic 3D imagery with the scale of full-size industrial machinery. Define edges through narrow bevel highlights, recessed seams and contact shadows. Broad satin-painted panels carry subtle roughness variation and sparse edge wear. Exposed dark metal catches small sharp reflections. Keep large surfaces quiet and concentrate fine detail at joints. Use deep, cool neutral shadows, localized warm reflections and a luminous white core for intense light. Let that light tint nearby surfaces, with a soft halo in suspended haze. Preserve crisp detail at the focal plane, softer foreground occlusion and progressively lower contrast with distance. Full-frame widescreen composition without captions or overlays.
@@ -1456,17 +1406,13 @@ Camera language for the whole film: a real camera operator inside the battle. Ha
 Sound: no music, no BGM, no score. Only the battle itself: impacts, wings, roars, spells, explosions and wind.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2134283196586168785"></a>
 
 ## 救错了人
 
-[← 画廊](README.md#volume) · [@hxhxhx0916](https://x.com/hxhxhx0916/status/2134283196586168785) · [▶ 31 秒](https://x.com/hxhxhx0916/status/2134283196586168785) · [原词出处](https://x.com/hxhxhx0916/status/2134283201807815078) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134283196586168785)
-
-**作者回复**　风格化三维 · 多镜头
+[←](README.md#volume) · [@hxhxhx0916](https://x.com/hxhxhx0916/status/2134283196586168785) · [原词](https://x.com/hxhxhx0916/status/2134283201807815078) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134283196586168785)
 
 ```text
 【核心制作要求】
@@ -1671,23 +1617,17 @@ SHOT 13｜00:27至00:30｜英雄彻底怀疑人生
 画面切黑，伴随简短的爵士铜管喜剧尾奏结束。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2134624236287492391"></a>
 
 ## 丢失的风铃
 
-[← 画廊](README.md#volume) · [@HeyAbhishek](https://x.com/HeyAbhishek/status/2134624236287492391) · [▶ 15 秒](https://x.com/HeyAbhishek/status/2134624236287492391) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134624236287492391)
-
-**原帖文字**　风格化三维 · 首帧参考 · 多镜头
+[←](README.md#short) · [@HeyAbhishek](https://x.com/HeyAbhishek/status/2134624236287492391) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2134624236287492391) · 首帧
 
 ```text
 Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. REFERENCE: Begin directly from the uploaded first frame and preserve its exact visual identity throughout the entire sequence. Maintain consistent character designs, facial features, body proportions, clothing, kitten markings, wind chime design, architectural details and environmental geography across every shot. Create a continuous emotional story using multiple cinematic camera angles and natural cuts. SUBJECTS: The Girl: A cheerful 10-year-old girl with warm brown eyes, soft rounded cheeks, subtle freckles and black hair tied into a messy ponytail. She wears a pastel yellow summer dress, a small brown crossbody satchel, white ankle socks, brown shoes and a sunflower hair clip. Her facial expressions should feel spontaneous and believable. Include subtle eye movements, natural blinking, gentle breathing, small changes in posture and expressive eyebrows. The Kitten: A tiny fluffy gray-and-white kitten with expressive green eyes, a small pink nose, delicate whiskers, white paws and a gray tail with a white tip. Its movements should accurately capture natural kitten behavior. Include independent ear movements, subtle tail flicks, curious head tilts, cautious little steps and realistic paw movements. The kitten gradually becomes comfortable around the girl. The Wind Chime: A transparent Japanese glass wind chime with painted blue flowers, an internal clapper and a pale blue paper strip hanging underneath. The paper strip responds naturally to wind and physical contact. The glass produces delicate reflections and realistic refraction. ENVIRONMENT: A peaceful Japanese countryside during summer. An old wooden porch overlooking green fields, distant hills, sunflowers, tall grass and a clear blue sky. A gentle breeze moves the grass, flowers, loose strands of hair, fabric and the hanging paper strip. VISUAL STYLE: Premium cinematic 3D animated feature film quality. Beautifully stylized characters with believable physical movement. Detailed skin shading, soft subsurface scattering, individually groomed fur, realistic fabric simulation, physically accurate glass materials, detailed wooden surfaces and subtle environmental imperfections. Warm global illumination, soft contact shadows, golden rim lighting, volumetric sunlight, natural color grading and cinematic depth of field. Expressive character animation with realistic weight, balance, anticipation and follow-through. Every movement should feel intentionally animated. CAMERA: Professional cinematic animation cinematography. Natural lens perspective. Smooth camera tracking. Gentle dolly movements. Controlled focus transitions. Intimate close-ups. Low-angle shots from the kitten's perspective. One emotional wide ending shot. AUDIO: No background music. No dialogue or narration. Only natural environmental sounds, soft character sounds and synchronized sound effects. TIMELINE: 0:00-0:02 Opening discovery. Begin directly from the uploaded first frame. A warm summer breeze moves through the countryside. The glass wind chime sways gently as the camera slowly pushes toward the girl. Sunlight passing through the glass creates small moving patterns across her cheeks. She looks up and smiles. Sound: Summer breeze, distant cicadas and delicate glass ringing. 0:02-0:04 The unexpected visitor. Cut to a low-angle close-up through the sunflowers. A tiny fluffy kitten pushes its head through the leaves. Its ears twitch toward the ringing sound. It tilts its head and takes a cautious step forward. The girl notices it. Sound: Rustling leaves, a tiny meow and soft footsteps. 0:04-0:06 The magical detail. Extreme close-up of the glass wind chime. The camera follows the pale blue paper strip as it swings gently through warm sunlight. Shift focus from the glass to the kitten's curious eyes in the background. Its pupils follow the moving strip. Sound: A delicate glass chime and soft wind. 0:06-0:08 The first interaction. Medium side shot. The girl carefully lifts the wind chime from its hook and kneels beside the kitten. She lowers the hanging paper strip within its reach. The kitten leans forward, hesitates briefly and slowly raises its right paw. Sound: Soft fabric movement, wooden floor creaking and faint ringing. 0:08-0:10 The playful moment. Cut to an intimate low-angle close-up. The kitten taps the paper strip with its paw. The strip swings away and returns naturally. The kitten attempts to catch it again, loses its balance slightly and settles onto its hind legs. The girl breaks into a genuine little laugh. The kitten looks up at her. Sound: Paper flutter, delicate glass ringing, playful kitten sounds and natural laughter. 0:10-0:12 The emotional connection. Close-up of the kitten climbing into the girl's lap. She gently supports it with both hands. The kitten presses its forehead against her fingers, slowly closes its eyes and begins purring. The girl's expression changes from excitement to a quiet, affectionate smile. Warm sunlight illuminates the fine edges of the kitten's fur. Sound: Soft purring, gentle breathing and distant birds. 0:12-0:14 A quiet summer memory. A gentle cinematic cut to later in the afternoon. The wind chime is hanging from the porch again. The girl sits with her legs resting over the wooden edge while the kitten sleeps peacefully in her lap. She gently strokes its fur and looks toward the countryside. Sound: Soft wind, quiet purring and distant cicadas. 0:14-0:15 The final shot. Cut to a beautifully composed wide shot. The glass wind chime hangs in the foreground while the girl and sleeping kitten sit together overlooking glowing countryside hills. Golden sunlight fills the sky. The paper strip moves gently, producing one final delicate ring. Hold the final composition long enough for the emotional moment to register. FINAL REQUIREMENTS: Maintain consistent character identity throughout. Natural animal anatomy and believable physical contact. Smooth facial animation and subtle emotional acting. Realistic hair, fur, fabric and wind simulation. Clean cinematic transitions. Preserve the original 3D art direction from the first frame. No extra characters, subtitles, logos, watermarks or text overlays. The final animation should feel like a small childhood memory brought to life.
 ```
-
-[↑ 返回立体与写实](README.md#volume)
 
 ---
 
@@ -1695,9 +1635,7 @@ Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. 
 
 ## 仙人之战
 
-[← 画廊](README.md#volume) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · [▶ 作品](https://x.com/MANISH1027512/status/2132774632201847127) · [原词出处](https://x.com/MANISH1027512/status/2132774636039405734) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132774632201847127)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132774632201847127) · [原词](https://x.com/MANISH1027512/status/2132774636039405734) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132774632201847127) · 首帧
 
 ```text
 45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。
@@ -1726,17 +1664,13 @@ Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. 
 声音只保留极具爆发力和空间感的现场非音乐音效：鞭梢破音障锐响、古篆法阵高频电鸣、太极星阵低频重压轰鸣、高速瞬移切风、通天石柱与瀑布山脊延迟崩裂、麒麟清越长啸、远古应龙震天咆哮、39.2至40.0秒绝对真空静默与一声脆响、终极雷火对撞惊天爆响。全程零背景音乐、无人声对白。Diegetic sound effects only. No background music, no soundtrack, no dialogue.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133295176286101537"></a>
 
 ## 卡纳克神庙决战
 
-[← 画廊](README.md#volume) · [@BasetaTube](https://x.com/BasetaTube/status/2133295176286101537) · [▶ 45 秒](https://x.com/BasetaTube/status/2133295176286101537) · [原词出处](https://x.com/BasetaTube/status/2133295179037614171) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133295176286101537)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@BasetaTube](https://x.com/BasetaTube/status/2133295176286101537) · [原词](https://x.com/BasetaTube/status/2133295179037614171) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133295176286101537) · 首帧
 
 ```text
 45-second blistering, ultra-high-budget modern Pixar 3D CGI animated action boss battle (The Incredibles 2 and Coco cinematic animation quality) set in the sunlit Great Hypostyle Hall of Karnak Temple in Luxor, Egypt. Lush stylized 3D character animation, tactile sandstone and fabric textures, vivid midday blue sky with glowing volumetric clouds, hyper-dynamic 3D camera tracking, explosive 3D rubble and shattering hieroglyphic column physics, billowing golden desert dust, radiant volumetric cyan-blue and crimson-red energy VFX, crisp cinematic motion blur, zero gore. Dynamic multi-shot cuts with exact timecodes, native stereo sound and precise Egyptian Arabic lip-synced dialogue.
@@ -1765,8 +1699,6 @@ Keep the elderly Egyptian man's exact Pixar 3D face, bald crown, grey side hair,
 
 AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple columns, heavy snapping granite armor clanks, crackling high-voltage red lightning, roaring sand tornado wind, supersonic whooshes, and a deafening volumetric shockwave boom. Speak ONLY the four scripted Egyptian Arabic lines exactly as written with natural Egyptian voices and tight lip-sync; no other voices, no background music, no subtitles or on-screen text.
 ```
-
-[↑ 返回立体与写实](README.md#volume)
 
 ---
 
@@ -1807,9 +1739,7 @@ A delicate crystalline chime as her fingertip touches the snowflake exploding in
 
 ## 会飞的校车
 
-[← 画廊](README.md#volume) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132935891509493864) · [▶ 15 秒](https://x.com/chigua8888ai/status/2132935891509493864) · [原词出处](https://x.com/chigua8888ai/status/2132936132111577579) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132935891509493864)
-
-**作者回复**　风格化三维 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132935891509493864) · [原词](https://x.com/chigua8888ai/status/2132936132111577579) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132935891509493864)
 
 ```text
 15-second continuous cinematic action sequence, 16:9, 24 fps. A teenage girl with telekinetic powers duels a rival telekinetic boy in the middle of a sunny small-town American street, tearing the whole street apart. Every cut is hidden by an object passing the lens or a hard impact frame. GEOGRAPHY LOCK: the girl always screen-left facing right, the boy always screen-right facing left.
@@ -1841,17 +1771,13 @@ TIMELINE
 AUDIO: deep sub-bass rumble, grinding metal, car alarms, shattering glass, creaking power lines, whooshes on every transition, heavy orchestral hits with hybrid trailer percussion, a sudden vacuum silence before the clash, then a huge boom. No dialogue, no narration.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2132962137832321255"></a>
 
 ## 指挥家出场
 
-[← 画廊](README.md#volume) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132962137832321255) · [▶ 15 秒](https://x.com/chigua8888ai/status/2132962137832321255) · [原词出处](https://x.com/chigua8888ai/status/2132962300692930947) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2132962137832321255)
-
-**作者回复**　2.5D · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132962137832321255) · [原词](https://x.com/chigua8888ai/status/2132962300692930947) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2132962137832321255)
 
 ```text
 STYLE: painterly hybrid 2D/3D animation. 3D characters with realistic proportions and heavy physical motion, rendered as flat hand-painted colour shapes with no outlines. Light falls in hard-edged brush patches instead of smooth gradients, shadows are solid graphic shapes, faces are simplified into a few painted planes. Characters move on twos, 12 poses per second, while the camera moves smoothly at 24 frames per second. Painted bokeh discs, fine film grain, a thin colour fringe on bright edges. Night, strong rim light.
@@ -1887,17 +1813,13 @@ BLOOD: all blood is glossy ink-black liquid with a thin white highlight.
 0:14–0:15, PLATFORM, now a crater open to the night sky, camera locked 0.3 m above the floor, tilted up, 84° diagonal field of view, slow and steady, the untouched moss-green bench blurred in the foreground. Toma stands small on the left third and crushes the empty can. One whistle blast, violet light rises behind him. He sighs: "Overtime."
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2134287326411161969"></a>
 
 ## 画出来的近身交锋
 
-[← 画廊](README.md#volume) · [@Andikur_x](https://x.com/Andikur_x/status/2134287326411161969) · [▶ 15 秒](https://x.com/Andikur_x/status/2134287326411161969) · [原词出处](https://x.com/Andikur_x/status/2134287696222982178) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2134287326411161969)
-
-**作者回复**　2.5D · 多镜头
+[←](README.md#short) · [@Andikur_x](https://x.com/Andikur_x/status/2134287326411161969) · [原词](https://x.com/Andikur_x/status/2134287696222982178) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2134287326411161969)
 
 ```text
 15-second intense, gritty close-quarters knife fight animation in a stylized 2.5D lineless digital painting aesthetic inspired by unfinished concept art: cartoon-stylized anatomy with angular planes, rough visible brushstrokes for shading, 2.5D cel-shaded lighting, and zero dark outlines along the edges. Raw, grounded physical martial arts action only—no supernatural powers, no glowing effects, no magic sparks.
@@ -1919,17 +1841,13 @@ ACTION PACING (15s):
 - 13–15s: A breathless, explosive exchange of three rapid slashes and a sweeping leg feint. Both fighters lock blades inches from each other's chests, panting, eyes locked, while the handheld camera keeps circling tightly through drifting dust.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133537108744901109"></a>
 
 ## 一片面包
 
-[← 画廊](README.md#volume) · [@HeyAbhishek](https://x.com/HeyAbhishek/status/2133537108744901109) · [▶ 30 秒](https://x.com/HeyAbhishek/status/2133537108744901109) · [原词出处](https://x.com/HeyAbhishek/status/2133537120941949322) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133537108744901109)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@HeyAbhishek](https://x.com/HeyAbhishek/status/2133537108744901109) · [原词](https://x.com/HeyAbhishek/status/2133537120941949322) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133537108744901109) · 首帧
 
 ```text
 Create a 30-second horizontal 16:9 cinematic 3D animated short film titled “The Piece of Bread”.
@@ -1959,17 +1877,13 @@ No music, dialogue, narration, text, logos, extra characters, distorted anatomy,
 Keep the storytelling tender, restrained and deeply emotional.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133180615801590269"></a>
 
 ## 平流层交锋
 
-[← 画廊](README.md#volume) · [@liyue_ai](https://x.com/liyue_ai/status/2133180615801590269) · [▶ 45 秒](https://x.com/liyue_ai/status/2133180615801590269) · [原词出处](https://x.com/liyue_ai/status/2133180619647828010) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133180615801590269)
-
-**作者回复**　风格化三维 · 对白 · 多镜头
+[←](README.md#volume) · [@liyue_ai](https://x.com/liyue_ai/status/2133180615801590269) · [原词](https://x.com/liyue_ai/status/2133180619647828010) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133180615801590269)
 
 ```text
 【核心风格与画质规格】
@@ -1998,17 +1912,13 @@ Keep the storytelling tender, restrained and deeply emotional.
 极致展现超音速飞行速度感、百米巨物透视反差与机械飞刃合体的精密酷炫感。原生声音对标顶级科幻院线大片：低频次声波般的巨兽震啸、等离子护盾剧烈过载嗡鸣、合金飞刃高频破空的凌厉金属尖啸、飞刃半空合体清脆精密的机械锁扣声、超音速突破音障的沉重“轰——！”音爆巨响、核心洞穿瞬间的震撼真空停顿与能量爆发轰鸣，搭配史诗级电子合成器铜管、重型低音贝斯与激昂弦乐配乐，高燃踩点。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2132531508749746358"></a>
 
 ## 停车场追逐
 
-[← 画廊](README.md#volume) · [@Aygramm_](https://x.com/Aygramm_/status/2132531508749746358) · [▶ 27 秒](https://x.com/Aygramm_/status/2132531508749746358) · [原词出处](https://x.com/Aygramm_/status/2132531628798877981) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132531508749746358)
-
-**作者回复**　风格化三维 · 多镜头
+[←](README.md#volume) · [@Aygramm_](https://x.com/Aygramm_/status/2132531508749746358) · [原词](https://x.com/Aygramm_/status/2132531628798877981) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132531508749746358)
 
 ```text
 One continuous 30-second stylized 3D animated creature chase, feature-film animation quality. Chunky, slightly exaggerated character proportions, soft sculpted shapes, painterly textures, expressive faces, rich cinematic lighting. Night, heavy rain, an empty multi-storey car park lit by flickering warm orange lights and cold blue shadows. Glossy wet concrete, puddles, parked cars with rounded stylized shapes, a spiral exit ramp.
@@ -2029,17 +1939,13 @@ CAMERA: dynamic animated-film camera. Fast tracking, whip pans, low angles, a li
 SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, the creature's deep rumble and wet jaw snaps, crunching metal, an alarm, punchy impact hits. No music, no speech, no subtitles.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2132907645254426916"></a>
 
 ## 滑板疾行
 
-[← 画廊](README.md#volume) · [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132907645254426916) · [▶ 45 秒](https://x.com/Goodmanprotocol/status/2132907645254426916) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132907645254426916)
-
-**原帖文字**　风格化三维 · 多镜头
+[←](README.md#volume) · [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132907645254426916) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2132907645254426916)
 
 ```text
 Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.
@@ -2065,17 +1971,13 @@ AUDIO: Energetic upbeat hip-hop music, realistic skateboard wheels, pavement sou
 FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels like a scene from a premium animated movie.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133241992637288671"></a>
 
 ## 纸飞机飞越开罗
 
-[← 画廊](README.md#volume) · [@BasetaTube](https://x.com/BasetaTube/status/2133241992637288671) · [▶ 45 秒](https://x.com/BasetaTube/status/2133241992637288671) · [原词出处](https://x.com/BasetaTube/status/2133242001097191796) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133241992637288671)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#volume) · [@BasetaTube](https://x.com/BasetaTube/status/2133241992637288671) · [原词](https://x.com/BasetaTube/status/2133242001097191796) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133241992637288671) · 首帧
 
 ```text
 45-second seamless, unbroken single-take continuous floating tracking shot in modern Pixar 3D CGI animation style (Luca and Soul visual quality), following a crisp white folded paper airplane gliding effortlessly on a magical journey across Cairo, Egypt in warm golden afternoon sunlight. Ultra-detailed 3D stylized textures, lush global illumination, volumetric sunbeams, sparkling water reflections, rich cinematic depth of field, playful aerodynamic motion, strictly zero cuts, zero dialogue, zero on-screen text.
@@ -2088,17 +1990,13 @@ Keep the exact white folded paper airplane with subtle paper texture locked to t
 AUDIO & MUSIC: Heartwarming, uplifting Pixar-style cinematic orchestral score—soaring lush strings, delicate twinkling piano, and gentle warm Egyptian acoustic oud and ney flute melodies swelling naturally with the paper airplane's flight. Layered with soft, crisp ambient Foley: the gentle flutter and whoosh of the gliding paper airplane, soft fluttering pigeon wings, cheerful distant Khan el-Khalili chimes and warm bazaar ambience, soft Nile water ripples, and a gentle warm breeze. Strictly NO dialogue, NO spoken words, NO voices, NO subtitles or on-screen text.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2132944486389133557"></a>
 
 ## 走廊里的画风切换
 
-[← 画廊](README.md#volume) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132944486389133557) · [▶ 14 秒](https://x.com/chigua8888ai/status/2132944486389133557) · [原词出处](https://x.com/chigua8888ai/status/2132944637082169435) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2132944486389133557)
-
-**作者回复**　2.5D
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132944486389133557) · [原词](https://x.com/chigua8888ai/status/2132944637082169435) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2132944486389133557)
 
 ```text
 Hyper-kinetic Spider-Verse drum-montage style animation in 2.39:1 widescreen starting from @图片 1, driven by raw energetic handheld camera work following the slim East Asian teenage boy with messy black hair striding left along an infinite bustling school hallway. Aggressive live handheld camera shake, heavy footsteps bounce, whip-tilts, sudden Dutch-angle rolls, and punchy snap-zooms on every comedic beat. Extreme rapid-fire stroboscopic multiverse style cycling—flashing through three distinct animation styles, lighting moods, color palettes, and outfits on every single stride in rapid multi-frame bursts without ever breaking his forward momentum.
@@ -2116,17 +2014,13 @@ Violent handheld camera shake and speed-ramped whip-tracking as styles strobe re
 High-tempo rhythmic snare-and-cymbal drum-roll foley driving every rapid frame-flash, layered with lively hallway chatter, sneaker screeches, fluttering paper, slapstick kick thud, kiss pop, roaring football stampede, and skateboard clatter.
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2135194109706994092"></a>
 
 ## 兰若寺月色
 
-[← 画廊](README.md#volume) · [@Jackie1101081](https://x.com/Jackie1101081/status/2135194109706994092) · [▶ 45 秒](https://x.com/Jackie1101081/status/2135194109706994092) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2135194109706994092)
-
-**原帖文字**　2.5D · 对白 · 多镜头
+[←](README.md#volume) · [@Jackie1101081](https://x.com/Jackie1101081/status/2135194109706994092) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2135194109706994092)
 
 ```text
 【全局画风与音频基调】
@@ -2142,17 +2036,13 @@ High-tempo rhythmic snare-and-cymbal drum-roll foley driving every rapid frame-f
 镜头缓缓拉远并环绕两人。一阵阴风突然吹过，亭中白色纱幔剧烈飞舞，几片枯叶卷入空中，树影化作张牙舞爪的鬼魅轮廓在月光下晃动。聂小倩神色微变，抬袖轻挥挡住扑面而来的落叶，发丝随风飘散，目光深邃地望向书生。音效：古琴弦音骤然紧绷，阴风呼啸声渐起，画面在纱幔遮挡中渐暗。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2133277641755205638"></a>
 
 ## 温室打斗
 
-[← 画廊](README.md#volume) · [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2133277641755205638) · [▶ 45 秒](https://x.com/Goodmanprotocol/status/2133277641755205638) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133277641755205638)
-
-**原帖文字**　风格化三维 · 多镜头
+[←](README.md#volume) · [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2133277641755205638) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2133277641755205638)
 
 ```text
 Create a spectacular 3D anime-inspired action sequence inside a breathtaking abandoned greenhouse, filled with towering tropical plants, hanging vines, glass ceilings, and sunlight reflecting across a water-covered metal walkway.
@@ -2174,17 +2064,13 @@ Camera Direction: Seamless tracking shots, dramatic low angles, rotating camera 
 Make the entire sequence feel like a high-budget animated action film.**
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2135025358126866864"></a>
 
 ## 白衣剑修
 
-[← 画廊](README.md#volume) · [@TheMeng123](https://x.com/TheMeng123/status/2135025358126866864) · [▶ 15 秒](https://x.com/TheMeng123/status/2135025358126866864) · [原词出处](https://x.com/TheMeng123/status/2135025565250081094) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2135025358126866864)
-
-**作者回复**　风格化三维 · 首帧参考 · 对白
+[←](README.md#short) · [@TheMeng123](https://x.com/TheMeng123/status/2135025358126866864) · [原词](https://x.com/TheMeng123/status/2135025565250081094) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2135025358126866864) · 首帧
 
 ```text
 首帧为角色、兵器及场景参考图，立即硬切进入正片。
@@ -2213,24 +2099,16 @@ Make the entire sequence feel like a high-budget animated action film.**
 动作快慢交替，发力前有蓄势，击中后有明确的受力反馈。保留兵器碰撞、衣袍破风、碎石落地和雨声。无对白，无字幕，无背景音乐。
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
 ---
 
 <a id="p-2131312225348723151"></a>
 
 ## 梨树下的奇迹
 
-[← 画廊](README.md#volume) · [@derek_wall90176](https://x.com/derek_wall90176/status/2131312225348723151) · [▶ 45 秒](https://x.com/derek_wall90176/status/2131312225348723151) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2131312225348723151)
-
-**原帖文字**　风格化三维
+[←](README.md#volume) · [@derek_wall90176](https://x.com/derek_wall90176/status/2131312225348723151) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stylized-3d-cgi.md#p-2131312225348723151)
 
 ```text
 用富有特色的中式梦核3D动画风格，根据你的创意演绎这个故事：“卖梨人不肯施舍。一位路人买梨送给道士，道士吃完把核种下，一浇水，街心就长出一棵挂满梨的大树。他把梨分给围观的人。卖梨人回头一看，自己那车梨一颗不剩。”
 ```
 
-[↑ 返回立体与写实](README.md#volume)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

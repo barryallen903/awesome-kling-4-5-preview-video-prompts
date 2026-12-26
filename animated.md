@@ -1,14 +1,12 @@
-# Kling 4.5 Preview · 日常与运动
+# Kling 4.5 · 日常与运动
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2132732393937125448"></a>
 
 ## 同一参考板里的四位主角
 
-[← 画廊](README.md#sport) · [@yzr_koba](https://x.com/yzr_koba/status/2132732393937125448) · [▶ 30 秒](https://x.com/yzr_koba/status/2132732393937125448) · [原词出处](https://x.com/yzr_koba/status/2132732400354386158) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132732393937125448)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@yzr_koba](https://x.com/yzr_koba/status/2132732393937125448) · [原词](https://x.com/yzr_koba/status/2132732400354386158) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132732393937125448) · 首帧
 
 ```text
 @ image_1 is a reference board for this film, not a scene of it. It is on screen for the first frame only. On the very next frame there is a hard cut straight into Shot 1 below. Reproduce the finished film that the board's materials describe — do not animate the board itself. After the first frame the board, its white ground, its panel edges and its captions are gone for good.
@@ -78,17 +76,13 @@ KEEP CONSISTENT
 Exactly four heroes and one golem. Each is a single continuous instance for the whole film: never duplicated, never split, never merged with another. Costumes, props and relative heights stay as on the board in every shot. Sugar's eyes are mint-green and Spell's eyes are pale violet in every shot. The golem is the same colossus in every shot, the houses reaching only to its knees. The chocolate greatsword is a broad solid chocolate-bar blade as wide as Cacao's chest at all times. Screen-left and screen-right stay as stated; the framing is never mirrored. The time of day is the same low sun from the first frame to the last.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135341067650343118"></a>
 
 ## 月光卧室摔跤
 
-[← 画廊](README.md#sport) · [@ai_am_furufuru](https://x.com/ai_am_furufuru/status/2135341067650343118) · [▶ 42 秒](https://x.com/ai_am_furufuru/status/2135341067650343118) · [原词出处](https://x.com/ai_am_furufuru/status/2135342040275697790) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135341067650343118)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@ai_am_furufuru](https://x.com/ai_am_furufuru/status/2135341067650343118) · [原词](https://x.com/ai_am_furufuru/status/2135342040275697790) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135341067650343118) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -293,17 +287,13 @@ Extreme perspective foreshortening, multiple afterimages, white crescent slash t
 Animated primarily on twos at 12 unique drawings per second, switching to ones at 24 unique drawings per second during the first punch, the transformation, the slashes, the wrestling moves and critical impacts.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2134426199623717084"></a>
 
 ## 穹顶下的五人舞台
 
-[← 画廊](README.md#sport) · [@Ukiyo_il](https://x.com/Ukiyo_il/status/2134426199623717084) · [▶ 42 秒](https://x.com/Ukiyo_il/status/2134426199623717084) · [原词出处](https://x.com/Ukiyo_il/status/2134426203830567022) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2134426199623717084)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@Ukiyo_il](https://x.com/Ukiyo_il/status/2134426199623717084) · [原词](https://x.com/Ukiyo_il/status/2134426203830567022) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2134426199623717084) · 首帧
 
 ```text
 REFERENCE SHEET. The first frame is not part of the film: it is a reference sheet. The sheet is silent and is not shown: the film begins on the very next frame with a hard cut to shot 1, full frame, and never shows the sheet or its panels again. The panels are design reference only. People and places look exactly like their panels. Poses, framing and action come only from the text. All timings count from the cut.
@@ -335,17 +325,13 @@ REFERENCE SHEET. The first frame is not part of the film: it is a reference shee
 【不出现】舞台上只有五位成员，没有伴舞、乐队、乐器、立式麦克风或主持人。五人全程只穿参考板上的制服，不换衣服，不出现新的衣服或武器。变身中的剪影没有裸露的身体，只是穿着制服轮廓的光。画面里没有任何文字、字幕、标志、歌词或数字。不出现第六个长相相似的女孩，不把任何观众画成和成员相似的样子。成员的角不会脱落或改变颜色，尾巴不会多出一条，眼镜只属于蓝发成员，耳机麦克风只属于金发成员。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135401229341564928"></a>
 
 ## 圣诞老人反击
 
-[← 画廊](README.md#sport) · [@AIReelofficial](https://x.com/AIReelofficial/status/2135401229341564928) · [▶ 45 秒](https://x.com/AIReelofficial/status/2135401229341564928) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135401229341564928)
-
-**原帖文字**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@AIReelofficial](https://x.com/AIReelofficial/status/2135401229341564928) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135401229341564928)
 
 ```text
 High-quality, 2D, action-packed, "shonen" (youth-oriented) anime-style animation, reminiscent of a Japanese theatrical feature. Features intricate character designs, fluid and dynamic hand-drawn action lines, a blend of cel-shaded flat coloring and multi-layered shadows, crisp black outlines, and vivid, saturated colors. Characters possess natural, fluid proportions, expressive facial features, and dynamic poses that—while exaggerated—adhere to the principles of animation and motion.
@@ -629,17 +615,13 @@ Sound effects: The sound of a soda tab being pulled, the sound of someone taking
 11. At the 45-second mark, the sequence must freeze on the image of Santa flying away in his sleigh; there should be no fade to black, no dissolves, and no text or watermarks of any kind.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135022518264369295"></a>
 
 ## 银发近景
 
-[← 画廊](README.md#sport) · [@johnAGI168](https://x.com/johnAGI168/status/2135022518264369295) · [▶ 30 秒](https://x.com/johnAGI168/status/2135022518264369295) · [原词出处](https://x.com/johnAGI168/status/2135022617161523278) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135022518264369295)
-
-**作者回复**　赛璐璐动画 · 对白
+[←](README.md#sport) · [@johnAGI168](https://x.com/johnAGI168/status/2135022518264369295) · [原词](https://x.com/johnAGI168/status/2135022617161523278) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135022518264369295)
 
 ```text
 Duration: 30秒
@@ -906,17 +888,13 @@ Negative:
 字幕，屏幕文字，水印，品牌标志，解说旁白，额外对白
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2134181464866435359"></a>
 
 ## 追赶火花
 
-[← 画廊](README.md#sport) · [@kaizenbuild](https://x.com/kaizenbuild/status/2134181464866435359) · [▶ 35 秒](https://x.com/kaizenbuild/status/2134181464866435359) · [原词出处](https://x.com/kaizenbuild/status/2134181545631998344) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134181464866435359)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · JSON
+[←](README.md#sport) · [@kaizenbuild](https://x.com/kaizenbuild/status/2134181464866435359) · [原词](https://x.com/kaizenbuild/status/2134181545631998344) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134181464866435359) · 首帧
 
 ```text
 {
@@ -1056,23 +1034,17 @@ Negative:
 }
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133533201582678520"></a>
 
 ## 蚊子突袭
 
-[← 画廊](README.md#sport) · [@alice_showmore](https://x.com/alice_showmore/status/2133533201582678520) · [▶ 45 秒](https://x.com/alice_showmore/status/2133533201582678520) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133533201582678520)
-
-**原帖文字**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@alice_showmore](https://x.com/alice_showmore/status/2133533201582678520) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133533201582678520) · 首帧
 
 ```text
 严格以提供的图片作为视频第一帧以及唯一角色造型、美术画风、光影色彩、线条质感与场景参考。创作一段45秒、32个分镜的高预算日本剧场版纯2D手绘动漫微观史诗喜剧动画短片——《蚊子终极突袭战》。 【全局画风与动漫作画总律】 100%继承首帧原有的角色设计与手绘动漫质感。画面中的微小蚊子主角与夏夜房间内熟睡/暴躁的年轻主人翁为全片唯一核心角色，严格保持首帧蚊子的纤细肢体、半透明振翅、锐利口器与极富戏谑张力的卡通化微表情，以及主人翁的发型、居家白T恤、五官与庞大巨人般的体型压迫感，所有角度均以首帧为造型依据。 高预算日本剧场版纯2D逐帧手绘极限作画，全手绘背景旋转动画（Haikei Douga）、高弹性手绘赛璐璐动画、极具生命力的原画笔触与自然线条抖动。全程锁定首帧的夏日暮色橘金逆光、透白纱帘、深木色日式卧室地板、复古天蓝电风扇、幽蓝电蚊拍电弧与沉重暗蓝阴影的色彩关系。 精准继承首帧细腻而富有变化的轮廓墨线、二阶刀切硬边赛璐璐着色、受光侧暖金彩色描线（Iro-trace）、手绘干笔飞白速度笔触、水粉厚绘黄昏窗景、逆光毛发与翅翼边缘溢光、二次元摄影柔光漫射（Anime Satsuei para-glow）、高亮四角十字星芒、画面边缘棱镜色散与局部微光折射。 帧率采用极致反差调度：起手蓄势使用一拍三硬朗抽帧卡点，正常高速闪避使用一拍二，出招与绝杀瞬间全量切入一拍一24fps满帧作画！精准融入橡皮筋极限挤压拉伸、12mm鱼眼贴脸夸张颜艺、鬼影涂抹帧、无影平涂流体闪避、极端近大远小微缩透视、手绘放射集中线、硬折角锯齿电弧、手绘团块气流与喷雾、0.3秒静默负片蓄力帧与原画铅笔草稿、黑白反转、霓虹纯色三合一冲击帧。 蚊子的突袭力量以猩红与银白交织的极速锐利折线轨迹、高频白色音波环、口器十字星芒表现；主人翁与房间险境的力量以遮天蔽日的巨掌风压白环、电风扇青白色狂风风刃、电蚊拍暴烈紫蓝色锯齿雷电与苍白厚重杀虫剂气浪表现。所有动作具有清晰的起势、逼近、形变、回弹与环境破坏反馈。 【第一幕 00s–09s｜首帧微距突袭 · 巨掌与被浪（7镜）】 * 镜头01（00.0–01.2s｜12mm超广角擦帘倾斜全景）：完全承接首帧画面，首帧即动！画面前景微小蚊子从飘动的白色纱帘边缘猛然振翅起飞，如战斗机般朝远处床上熟睡主人翁裸露的脸颊俯冲。空气中无数金色浮尘被翅风撕开，床铺与人体在微缩视角下宛如绵延山脉，镜头沿首帧对角线贴背狂飙推进，双方距离瞬间缩短！ * 镜头02（01.2–2.5s｜高速旋身闪掌特写·3帧顿帧）：蚊子口器闪过一道银白星芒即将扎下，熟睡的主人翁巨掌突然条件反射般轰然拍向枕面！蚊子在触掌前毫秒间极限扭身，在极度夸张的扇形涂抹帧中划出弧线贴掌擦过，巨掌砸中枕头冻结3帧，接着爆闪2帧带红蓝辅助线的原画铅笔草稿，环形白色气浪将枕边几根白羽毛与尘埃轰然吹飞！ * 镜头03（02.5–03.5s｜12mm曲面鱼眼贴脸颜艺大反转）：镜头突然贴近蚊子脸部，它的两根细触角被扑面掌风吹向后方，原本惊恐瞪圆的复眼瞬间一拧，露出极其嚣张欠揍的顽皮冷笑，细长口器闪过一道猩红十字星芒，六条细腿猛然收紧，双翅爆出耀眼银白高频残影！ * 镜头04（03.5–04.2s｜主人翁睁眼微表演极特写）：阴影笼罩的床铺上，主人翁紧闭的眼皮突然剧烈一抽，猛然睁开一只布满起床气的黑亮眼睛，瞳孔瞬间缩成针尖大小并死死锁定半空，额角隐约透出压迫感十足的暗红阴影。 * 镜头05（04.2–05.5s｜掀被海啸与弹射全景硬切）：主人翁怒气冲冲一把掀飞夏凉被，整张白色棉被在蚊子眼中化作遮天蔽日的恐怖布料海啸横扫而来！蚊子在半空极限缩身蓄势，一拍三短暂停顿，下一帧直接抽掉过渡弹射拉成一道猩红银白流光贴着被浪边缘极限穿出，身后炸开两圈手绘白色音爆小环。 * 镜头06（05.5–07.5s｜巨掌多重残影连拍近景）：主人翁坐起身挥舞双臂发动狂风骤雨般的胡乱连拍，同一画面同时画出八道半透明巨掌扇形速度重影，每次挥动都伴随空气扭曲与尖锐白色风切线。蚊子化作数道猩红色Z字折线光轨在密集掌影间连续闪现，最后一次仰身滑翔时腹部距离对方掌心仅剩一粒灰尘的距离！ * 镜头07（07.5–09.0s｜卷书横扫与前景擦镜暗切）：主人翁顺手抄起床头一卷厚漫画杂志，腰部极限扭转后如挥巨棒般猛然横扫！蚊子细足轻点呼啸而来的书脊借力高跃，杂志因巨大离心力产生满弓般的夸张弹性弯曲，大面积深色书页贴着镜头高速扫过全屏，完成实体黑影擦镜转场！ 【第二幕 09s–19s｜电扇飓风与杀虫剂毒雾追逐战（7镜）】 * 镜头08（09.0–10.5s｜全手绘背景旋转高速追逐长镜）：画面从杂志后方冲出，蚊子化作一道迅捷银红流光钻入杂物堆积的书桌峡谷（高耸的书堆、水杯、台灯柱阵）。镜头贴着书脊高速穿行，整座卧室墙壁、书架与橘金黄昏窗框随全手绘背景旋转动画360度狂野倾斜翻转，夕阳穿过窗格产生高速跳动的明暗色块。 * 镜头09（10.5–12.0s｜贴风刃第一人称追击硬切）：角落里那台复古天蓝色落地电风扇恰好摇头对准书桌，高速旋转的扇叶瞬间卷出一连串肉眼可见的青白色几何弧形风刃！镜头紧贴其中一道高速旋转的青白风涡正后方，顶着满屏放射速度线穿过水杯与笔筒缝隙，迎面绞杀向逃窜的蚊子。 * 镜头10（12.0–13.5s｜无影平涂流体闪避中全景）：瞬间切入极具弹性的无影平涂流体作画，蚊子暂时简化全部阴影层次，化作一团深黑带红边的流体橡皮筋微影，在漫天被吹飞的草稿纸与铅笔阵之间连续高速折返弹射，身体被拉成细长的弧线涂抹色块，身后散落纸张被电扇狂风卷成巨大的白色旋涡。 * 镜头11（13.5–14.5s｜音波穿纸拦截特写）：一张被风吹来的白纸如高墙般迎面拍向蚊子，蚊子在半空倒悬翻身，双翅高频狂振爆出一圈璀璨银白几何音波环，顺着纸页折缝极限切过，纸角在逆光中如雪白花瓣般向两侧翻飞绽开。 * 镜头12（14.5–16.0s｜电扇强风皮肉涟漪爆笑特写）：一道擦边而过的强风猛然灌在蚊子正脸，夸张风压让它小小的脸颊、口器与触角像水波一样向后产生剧烈涟漪震颤（Cheek Distortion），六条细长腿被风吹得齐刷刷朝正后方拉成笔直的丝带！它愣住半拍，随即恼怒地疯狂振翅甩头，瞬间稳住飞行姿态。 * 镜头13（16.0–17.5s｜杀虫剂毒雾压境远景）：主人翁面色阴沉地举起一瓶金属杀虫喷雾罐，拇指狠狠按下喷头——一团融合刺眼纯白与荧光毒绿色的巨大手绘赛璐璐团块气浪如巨龙喷息般轰然涌出，沿途桌面文具被气浪掀翻，毒雾以摧枯拉朽之势吞没半个书桌！ * 镜头14（17.5–19.0s｜离地10cm擦地板仰拍硬切）：镜头贴着深色木地板以60度极低仰角望向高处床沿，蚊子在毒雾追至身后的千钧一发俯身压低，周身炸出裹挟全身的耀眼银红高速流光，蹬离地板的瞬间浮尘向后呈扇形爆开。在漫天飘浮的橘金色逆光尘埃散景中，蚊子化作一颗贴地狂飙的猩红彗星正面冲向主人翁！ 【第三幕 19s–29s｜电蚊拍雷霆电网 · 0.2倍慢放与黑白冲击帧（7镜）】 * 镜头15（19.0–20.5s｜电蚊拍与蚊子对冲大全景）：主人翁顺手从床头抄起一把亮起刺眼红灯的深蓝色电蚊拍，金属电网瞬间爆出滋滋作响的紫蓝色锯齿电弧！高举的雷霆电网与高速俯冲的猩红蚊子流光在房间中央狂飙对冲，气浪在地面卷起翻飞的书页与飘扬的白纱帘！镜头向后疯狂拉远，前景飘浮的纸角以极端放大透视连续擦过画面。 * 镜头16（20.5–22.0s｜连续变速微距特写）：闪烁紫蓝电弧的巨大金属网格距离蚊子触角仅剩5厘米时，同镜时间骤降至0.2倍极微慢放。主人翁额角甩出的晶莹汗珠与跳动的冰蓝电火花悬停半空如珍珠般高频微颤，每一颗汗珠中都倒映着蚊子惊魂未定的微距身影与步步逼近的铁网，接触边缘亮起八角十字纯白星芒，0.6秒后瞬间恢复全速！ * 镜头17（22.0–23.0s｜3帧黑白与霓虹冲击帧硬切）：蚊子毫秒极限下潜躲过致命一击，电蚊拍狠狠砸在床头木柜边缘！画面连续爆闪三帧纯黑白粗墨正反剪影与电光紫、猩红霓虹纯色反转冲击画，伴随画面边缘彩色通道分离。猛烈撞击爆出一大团紫蓝电火花，强劲冲击波瞬间把整扇窗边的白纱帘冲得高高扬起！ * 镜头18（23.0–24.5s｜巨型枕头投掷中景）：被彻底惹毛的主人翁丢开冒烟的电蚊拍，双手死死抓起床上一只硕大的纯白羽绒枕头，腰马合一原地旋转一圈，将枕头如巨型陨石般向半空全力抛出。 * 镜头19（24.5–26.0s｜踩羽绒折角凌空跳跟拍）：枕头擦过吊灯炸开漫天飘浮的洁白羽毛与纸片，蚊子竟将漫天悬浮的巨大羽毛当作空中踏板连续高速蹬踏借力！每一次凌空折向都摆出极具几何折角张力的定格剪影，双翅与长腿随次级惯性拉出凛冽金红轮廓边，每蹬过一根羽毛，羽毛便向反方向高速旋转弹飞。 * 镜头20（26.0–27.5s｜360度光轴滚转俯视追击）：镜头绕画面中心光轴做360度流畅滚转，天花板、木地板与夕阳窗户逐帧翻转，倒悬正上方的蚊子双翅红光暴走宛如俯冲轰炸机，口器笔直瞄准下方站在榻榻米上严阵以待的主人翁额头。人蚊目光在高速转动画面中始终精准锁定。 * 镜头21（27.5–29.0s｜全局压暗曝光蓄力全景）：大战来到最终临界点，橘金夕阳与暖色卧室的曝光骤然压暗两档，化为深沉靛蓝色负空间，唯一刺亮全屏的只剩天花板下蚊子燃烧般的猩红银白冲刺核心，以及下方主人翁骤然睁圆的双眼与缓缓抬起的双掌光辉，满屋飘散的尘埃与羽毛齐齐向天空反重力升起！ 【第四幕 29s–39s｜终极绝杀对撞 · 负片静默与神级一掌（7镜）】 * 镜头22（29.0–30.5s｜主人翁双掌蓄能近景）：主人翁双脚微沉踩稳木地板，刘海被无形气场向后吹起，双臂向身体左右两侧大幅张开，双掌掌心肉眼可见地汇聚起两圈凝练的炽白与暖金色空气压缩环。冷峻专注的瞳孔中清晰映出急速放大俯冲而来的蚊子身影，脚边散落的纸张一张接一张向上漂浮。 * 镜头23（30.5–32.0s｜蚊子超音速俯冲特写）：高空之中蚊子振翅频率突破极限，十余道尖锐的白色超音速圆锥气环在它身周疯狂套叠旋转，形成一道微型雷霆风柱。它突然向着下方主人翁额头垂直俯冲，身后拖拽一道贯穿昏暗卧室的巨大猩红银白光柱！ * 镜头24（32.0–33.5s｜卧室对称极广角终极合掌）：苍穹贯下的细长猩红冲刺光柱一头扎进画面正中，主人翁左右两只裹挟着炽白气浪的庞大巨掌同时向正中猛然合拢拍击，画面形成极致震撼的左右对称三方交汇构图！房间空气瞬间向中心剧烈坍缩，玻璃推拉门被气压震得嗡嗡作响。 * 镜头25（33.5–34.5s｜0.3秒静默负片蓄力定格）：蚊子冲入两掌合拢前的最后毫厘间隙，画面极速交替切入蚊子疯狂自得的大特写与主人翁面无表情的冷酷发力特写。下一瞬画面骤然切入0.3秒反色负片静默定格帧，漫天浮羽、尘埃、合拢的掌纹与声浪一起瞬间凝固！ * 镜头26（34.5–35.5s｜4帧原画草稿＋黑白＋霓虹连环冲击帧）：静默之后双掌轰然拍实，瞬间引爆四帧最高规格动画冲击画——第一帧带红蓝辅助线的原画铅笔合掌草稿，第二帧白底黑墨狂草爆发掌风剪影，第三帧黑底纯白放射裂纹，第四帧冰蓝与猩红霓虹反转冲击剪影。整个画框猛烈震颤，边缘棱镜色散达到顶点！ * 镜头27（35.5–37.5s｜多色手绘气浪大远景）：主人翁合拢的双掌中心轰然绽放一朵融合暖橘金、浅粉与雪白的巨大分层手绘赛璐璐团块冲击云环，环形压缩气浪横扫整个卧室，将白纱帘吹成水平直线，书桌上所有纸张与满屋白羽毛如暴雪般冲向四壁！ * 镜头28（37.5–39.0s｜慢速丁达尔余波前景散景）：狂风骤然平息，房间重新恢复首帧温柔慵懒的夏日黄昏暖橘色调，柔和二次元摄影漫射溢光与斜射金色夕阳穿透浮尘。贴近镜头缓缓飘过几颗大粒虚焦半透明金色微尘与一根孤零零打着旋下坠的洁白羽毛。 【第五幕 39s–44s｜尘埃落定 · 荒诞拍死与安稳补觉（4镜收束）】 * 镜头29（39.0–40.5s｜掌心揭示爆笑特写）：死寂的卧室里，主人翁在镜头前极其缓慢、谨慎地缓缓摊开紧合的双手——只见宽大掌心正中央，赫然印着一只被彻底拍成二维扁平剪影的小黑蚊子（纯卡通喜剧化剪影，零血腥），扁平的小身影上方正极其滑稽地缓缓飘起一缕细如发丝的白色小青烟。 * 镜头30（40.5–41.5s｜主人翁冷面反打近景）：主人翁低头凝视掌心半秒，原本充满杀气的双眼瞬间退回困倦的死鱼眼，嘴角极轻地勾起一丝大仇得报的满足弧度，随即像西部牛仔吹枪口一样，对着掌心轻轻“呼——”吹散那缕细微白烟。 * 镜头31（41.5–43.0s｜抽纸擦手与秒睡中景）：主人翁淡定地从床头抽出一张雪白纸巾，极其自然顺手地一抹擦净掌心，随手将纸团精准抛进角落垃圾桶，随即整个人大字型仰面“噗通”倒回凌乱柔软的夏凉被与枕头堆里，秒速拉起被角盖住肚子。 * 镜头32（43.0–44.0s｜黄昏卧室大远景定格）：温柔绚丽的暮色橘金阳光洒满一片狼藉、飘满纸张与白羽毛的日式卧室。床上的主人翁已经彻底陷入安稳熟睡，角落里的复古天蓝电风扇依然波澜不惊地缓缓摇头，白纱帘随夏夜晚风轻轻鼓动，一缕极其微小的暖金色浮尘缓缓升向窗外暮空。 44s–45s：保持最后一幅温馨又荒诞的手绘定格画面，白纱帘随晚风轻轻拂动一次，随后画面硬切结束。 【声音与画面纯净度要求】 仅生成高燃史诗感与日常荒诞反差拉满的剧场版动画级环境音与拟音。夏日傍晚远处若有若无的蝉鸣与复古电风扇低沉嗡鸣铺底，叠加蚊子极具侵略性的高频“嗡嗡嗡—”俯冲引擎尖啸、巨掌挥空的呼啸气爆、棉被掀起的沉重布料浪声、漫画卷挥舞的破空声、电风扇风刃呼啸、杀虫喷雾罐“嗤——”高压喷射声、电蚊拍“滋啦—噼啪”高频电弧爆鸣与撞击木柜的沉闷震响。 第16镜0.2倍慢放时汗珠与电火花如水晶风铃般叮咚清响，第25至26镜0.3秒完全抽空静音，随后接黑白冲击帧一声惊天动地、带超重低音震撼回响的清脆合掌巨响“啪——！！！”与满屋纸张纷飞的哗啦声。结尾收于绝对寂静的房间里主人翁轻轻吹烟的“呼—”声、抽纸揉团抛进垃圾桶的轻响、一头倒回床铺的柔软闷响，以及回归宁静的夏日蝉鸣与电风扇匀速微嗡。 不配BGM，无人声台词，画面纯净无任何文字、无招式字幕、无分屏边框、无血条UI、无水印Logo。全程保持首帧原有纯2D手绘动漫作画质感、角色身份稳定、身体结构稳定、五官与配色稳定、动作连续自然。
 ```
-
-[↑ 返回日常与运动](README.md#sport)
 
 ---
 
@@ -1080,9 +1052,7 @@ Negative:
 
 ## 运动线条
 
-[← 画廊](README.md#sport) · [@KEETY2591756](https://x.com/KEETY2591756/status/2132500884760486032) · [▶ 45 秒](https://x.com/KEETY2591756/status/2132500884760486032) · [原词出处](https://x.com/KEETY2591756/status/2132500889726505082) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132500884760486032)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@KEETY2591756](https://x.com/KEETY2591756/status/2132500884760486032) · [原词](https://x.com/KEETY2591756/status/2132500889726505082) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132500884760486032) · 首帧
 
 ```text
 添付画像から2Dアニメスタイルで動画化。内容は下記で絵のスタイルは手書き風で荒々しく。輪郭線が走り出すような印象に。カメラアングルは下記の他に、極端なローアングル、極端なハイアングルを繰り返して飽きさせないように。
@@ -1333,17 +1303,13 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 每一秒都具有令人惊讶的视觉变化，每一个关键动作都可以成为一张具有艺术表现力的动画原画。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132223767879569417"></a>
 
 ## 寺院流萤
 
-[← 画廊](README.md#sport) · [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · [▶ 45 秒](https://x.com/IamEmily2050/status/2132223767879569417) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132223767879569417)
-
-**原帖文字**　赛璐璐动画 · JSON · 对白
+[←](README.md#sport) · [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132223767879569417)
 
 ```text
 {
@@ -1496,17 +1462,13 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 }
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135012307361202675"></a>
 
 ## 披萨和汉堡对决
 
-[← 画廊](README.md#sport) · [@Just_sharon7](https://x.com/Just_sharon7/status/2135012307361202675) · [▶ 45 秒](https://x.com/Just_sharon7/status/2135012307361202675) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135012307361202675)
-
-**原帖文字**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@Just_sharon7](https://x.com/Just_sharon7/status/2135012307361202675) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135012307361202675) · 首帧
 
 ```text
 Style: High-budget Japanese action anime, hand-drawn 2D animation, 24fps, cinematic combat choreography.
@@ -1552,17 +1514,13 @@ High-energy Japanese anime battle soundtrack with aggressive orchestral percussi
 No spoken dialogue, no narration, no subtitles, no watermarks, no real brand logos, no photorealism, no 3D rendering, no character inconsistency, no blood or gore.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2134904277844050351"></a>
 
 ## 绳圈边的相扑
 
-[← 画廊](README.md#sport) · [@atorias_5Y_ai](https://x.com/atorias_5Y_ai/status/2134904277844050351) · [▶ 45 秒](https://x.com/atorias_5Y_ai/status/2134904277844050351) · [原词出处](https://x.com/atorias_5Y_ai/status/2134904281279135847) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134904277844050351)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@atorias_5Y_ai](https://x.com/atorias_5Y_ai/status/2134904277844050351) · [原词](https://x.com/atorias_5Y_ai/status/2134904281279135847) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134904277844050351) · 首帧
 
 ```text
 Hot-blooded hand-drawn Japanese sports anime, one sumo match told in a single 45-second film, a sakuga showcase. Detailed 2D anime film look, thin clean dark linework, soft natural cel shading, richly painted background, overcast rainy light, muted gray-green and blue-gray palette with small warm amber lanterns, wet reflections, fine rain streaks, misty depth. Keep this exact art style, both character designs, belt colors and lighting from the first frame for the whole video; never switch to 3D or photoreal. No on-screen text.
@@ -1597,17 +1555,13 @@ DRAWING EFFECTS: smear frames on the fast palms, speed lines, rings of dust, swe
 SOUND AND MUSIC: no dialogue, no narration, only breathing, grunts and roars. 0-3s only steady rain and one slow wooden clapper. From 3s pounding taiko with driving electric guitar and shamisen, speeding up with the palm thrusts. Everything cuts out at 15s, even the rain: only one heartbeat and a low tone. From 19s heavy, grinding low strings and taiko, in time with the giant's steps. At 33s the music thins to a heartbeat; at 37s full taiko, guitar and brass explode for the throw; silence after the landing at 42s, then the roar of the crowd and one final taiko hit. Effects: sharp skin slaps of open palms, deep body impacts, feet grinding on clay, cloth creaking, straw crunching, steady rain on wood and concrete, one enormous crash of water.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133328822951170546"></a>
 
 ## 特工出动
 
-[← 画廊](README.md#sport) · [@eggkyunio](https://x.com/eggkyunio/status/2133328822951170546) · [▶ 45 秒](https://x.com/eggkyunio/status/2133328822951170546) · [原词出处](https://x.com/eggkyunio/status/2133328824255570007) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133328822951170546)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@eggkyunio](https://x.com/eggkyunio/status/2133328822951170546) · [原词](https://x.com/eggkyunio/status/2133328824255570007) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133328822951170546)
 
 ```text
 【映像形式・品質】
@@ -1885,17 +1839,13 @@ SOUND AND MUSIC: no dialogue, no narration, only breathing, grunts and roars. 0-
 実写風、3DCG風、ゲーム映像風、低予算アニメ風、紙芝居のような動き、単調なアクションの繰り返し、敵の棒立ち、長時間の静止ポーズ、キャラクターの顔や衣装の変化、不自然な身体の変形、スカート内の露出、流血、グロテスクな描写、字幕、テロップ、ロゴ、透かしを禁止する。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132621923624362454"></a>
 
 ## 山谷里的两位伙伴
 
-[← 画廊](README.md#sport) · [@zioaxie](https://x.com/zioaxie/status/2132621923624362454) · [▶ 27 秒](https://x.com/zioaxie/status/2132621923624362454) · [原词出处](https://x.com/zioaxie/status/2132621931052405081) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132621923624362454)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@zioaxie](https://x.com/zioaxie/status/2132621923624362454) · [原词](https://x.com/zioaxie/status/2132621931052405081) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132621923624362454) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1958,17 +1908,13 @@ POSITIVE CONSTRAINTS
 Exactly two fighters, consistent identities and screen positions. Asymmetric rule-of-thirds framing, diagonal action lines and occasional foreground depth. Hard cuts at the specified times. All hamsters remain safe and unharmed. After the kawaii moment, cut directly to BARNEY's descent and final stare. Preserve the hand-drawn aesthetic throughout. No ground punch, shockwave, animal harm, 3D rendering, duplicates, subtitles, logos or camera-facing gazes.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132887676441247800"></a>
 
 ## 狮鹫与旅伴
 
-[← 画廊](README.md#sport) · [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC/status/2132887676441247800) · [▶ 45 秒](https://x.com/NigelWatsonTFTC/status/2132887676441247800) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132887676441247800)
-
-**原帖文字**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#sport) · [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC/status/2132887676441247800) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132887676441247800)
 
 ```text
 LOOK, identical in every shot: 2D anime at theatrical-film quality. Thin precise line art, deep cel shadows, strong rim light, heavy bloom on every light source, fine film grain. Drifting ash and embers streak every shot. The whole picture lives in one hue, deep crimson-rust to black, and all light is pale rose-white. Skin, stone, steel, smoke and feathers are tinted crimson. Only cyan breaks it: her eyes, the griffin's eyes, and her arcane fire.
@@ -1983,17 +1929,13 @@ Audio: Voice: a young woman, cool and breathy, very close. Whispers in Japanese.
 Leave out: subtitles, on-screen text, slow motion, fades other than the last cut to black, blood, any colour outside crimson and cyan.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133085384133521698"></a>
 
 ## 泳池水汽
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133085384133521698) · [▶ 30 秒](https://x.com/chigua8888ai/status/2133085384133521698) · [原词出处](https://x.com/chigua8888ai/status/2133085552169865577) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133085384133521698)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133085384133521698) · [原词](https://x.com/chigua8888ai/status/2133085552169865577) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133085384133521698) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -2065,17 +2007,13 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133129661739839793"></a>
 
 ## 胶片格之间的自行车
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133129661739839793) · [▶ 24 秒](https://x.com/chigua8888ai/status/2133129661739839793) · [原词出处](https://x.com/chigua8888ai/status/2133129855457972487) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133129661739839793)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133129661739839793) · [原词](https://x.com/chigua8888ai/status/2133129855457972487) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133129661739839793) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -2137,17 +2075,13 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132979881151705440"></a>
 
 ## 桌上足球
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132979881151705440) · [▶ 45 秒](https://x.com/chigua8888ai/status/2132979881151705440) · [原词出处](https://x.com/chigua8888ai/status/2132980092209086727) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132979881151705440)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132979881151705440) · [原词](https://x.com/chigua8888ai/status/2132980092209086727) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132979881151705440)
 
 ```text
 STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette: bottle-green table felt, cream-white pitch lines, chrome-grey rods, worn dark wood cabinet, tomato-red and cobalt-blue plastic figures, warm amber lamp light, deep brown shadows. Animated on twos and threes, bursts on ones. Extreme fisheye foreshortening, smear frames, squash and stretch, 2-frame black-and-white ink impact frames. 16:9. No text, no logos.
@@ -2207,17 +2141,13 @@ PART 3 (30-45s) — the goal
 AUDIO: no music, no dialogue. Rod slams, bushing squeaks, sharp ball clacks, breathing, lamp hum, the hollow knock of the goal.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133094227668242902"></a>
 
 ## 洞里的金色轨迹
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133094227668242902) · [▶ 20 秒](https://x.com/chigua8888ai/status/2133094227668242902) · [原词出处](https://x.com/chigua8888ai/status/2133094627544871020) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133094227668242902)
-
-**作者回复**　赛璐璐动画
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133094227668242902) · [原词](https://x.com/chigua8888ai/status/2133094627544871020) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133094227668242902)
 
 ```text
 STYLE: mid-2010s digital 2D fantasy action anime (webgen sakuga PV aesthetic), hand-drawn 2D key animation with crisp digital compositing, thin clean uniform dark-charcoal pencil lines, flat cel-shaded characters with sharp two-tone hard-edge shadows, no soft gradients on skin or clothing, no 3D CGI models. Dimly lit painted rocky cavern backgrounds kept low-contrast and muted to make additive glow VFX pop intensely. Signature 2D VFX & compositing: tight continuous golden-amber outer-glow bloom aura hugging Fighter A's entire silhouette; thin translucent white air-slipstream ribbons; fan-shaped golden multi-punch smear arcs; flat-shaded matte-obsidian prehensile cloak tendrils; expanding translucent golden-white spherical shockwave domes; jagged neon-yellow 2D lightning arcs; stark pure-white flat geometric cross-slash planes; chunky flat-shaded angular brown rock debris and soft dust puffs. Dynamic spatial 2D camera: sweeping wall-bounce tracking shots, over-the-shoulder depth framing, abrupt high-angle cuts, parallel horizontal knockback tracking, steep vertical ceiling tilts, and visceral facial-impact close-ups with subtle screen shake. Palette: cool striated slate-grey cave walls, dusty umber stone ledges, deep plum and matte-black robes, ivory and slate-teal cloth, radiant golden-amber aura, blood-crimson magic glow, electric-yellow lightning. 16:9. No text, no subtitles.
@@ -2251,17 +2181,13 @@ GEOGRAPHY: A ricochets across the upper-left cave walls and pillars to rush B on
 AUDIO: no music. Rapid boot-on-stone ricochets, heavy whip-cracks of thick cloth tendrils, crumbling boulders, rapid fist whooshes, one heavy jaw-impact boom, crisp electric lightning crackle, sharp blade-slice snaps, a deafening stone-shattering blast, and fierce short battle yells.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132926915896045761"></a>
 
 ## 网球最后一拍
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132926915896045761) · [▶ 45 秒](https://x.com/chigua8888ai/status/2132926915896045761) · [原词出处](https://x.com/chigua8888ai/status/2132927063283904728) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132926915896045761)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132926915896045761) · [原词](https://x.com/chigua8888ai/status/2132927063283904728) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132926915896045761)
 
 ```text
 STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette: terracotta clay court, chalk-white lines, pale cream sky, dark green windscreen fence, mustard-yellow and navy shirts, acid-yellow ball. Animated on twos and threes, bursts on ones. Extreme fisheye foreshortening, smear frames, squash and stretch, 2-frame black-and-white ink impact frames. 16:9. No text, no logos.
@@ -2319,17 +2245,13 @@ PART 3 (30-45s) — the point
 AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cicadas, one long silence before the last bounce.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132891576611545104"></a>
 
 ## 猫眼视角
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132891576611545104) · [▶ 25 秒](https://x.com/chigua8888ai/status/2132891576611545104) · [原词出处](https://x.com/chigua8888ai/status/2132891823865844081) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132891576611545104)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132891576611545104) · [原词](https://x.com/chigua8888ai/status/2132891823865844081) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132891576611545104) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -2393,17 +2315,13 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2134182809262829827"></a>
 
 ## 广播室里的故障
 
-[← 画廊](README.md#sport) · [@MrDasCreates](https://x.com/MrDasCreates/status/2134182809262829827) · [▶ 30 秒](https://x.com/MrDasCreates/status/2134182809262829827) · [原词出处](https://x.com/MrDasCreates/status/2134183269675807145) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2134182809262829827)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@MrDasCreates](https://x.com/MrDasCreates/status/2134182809262829827) · [原词](https://x.com/MrDasCreates/status/2134183269675807145) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2134182809262829827) · 首帧
 
 ```text
 30-second hand-drawn 2D anime sequence set in a rainy neon megacity at night. A tired late-night radio host trapped in her high-rise studio must fight a swarm of living static entities that are trying to erase the city through radio waves. The sequence shifts from grounded tension, into chaotic glitch sakuga, then into soft analog-film beauty. Tone: lonely, electric, and strangely intimate.
@@ -2446,23 +2364,17 @@ Low radio hum and distant city rain at the start. Sharp electronic distortion an
 Exactly one human character. Static swarm remains faceless and non-human. Studio remains the primary space. No dialogue subtitles. End on her reflection in the window. Preserve hand-drawn aesthetic with intentional glitch only during the fight. No logos or camera-facing stares.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133458685871759796"></a>
 
 ## 树杈里的避难所
 
-[← 画廊](README.md#sport) · [@araimonokaiy](https://x.com/araimonokaiy/status/2133458685871759796) · [▶ 45 秒](https://x.com/araimonokaiy/status/2133458685871759796) · [原词出处](https://x.com/araimonokaiy/status/2133460208328519754) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133458685871759796)
-
-**作者回复**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#sport) · [@araimonokaiy](https://x.com/araimonokaiy/status/2133458685871759796) · [原词](https://x.com/araimonokaiy/status/2133460208328519754) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133458685871759796)
 
 ```text
 オリジナルの日本の手描き2Dファンタジーアニメ。横16:9、45秒。分割のない一枚の画面を使う。細く強弱のある輪郭、影は明快な二段のセル塗り、奥は絵具で描いた美術。静止と加速に差をつけ、予備動作、速い一筆の動き、結果が読める決めの姿勢をつなぐ。顔と身体の比率、衣装、線幅を保つ。カットごとに画角をはっきり切り替える。 舞台は朝の巨木の森。苔、湿った根、青緑の奥行き、右上から金の木漏れ日。エルフは長い尖り耳。ミオは6歳、蜂蜜色のボブと緑の目、黄のケープ、生成りのズボン、赤茶の靴。母セラは金髪の長い一本三つ編み、青緑の外套、金の葉留め。脇役には青の外套の母と幼児、緑のマントに青銅色の鎧の屈強な戦士たちがいる。 旅の途中で駆けつける人間の勇者ナギは16歳。あどけない輪郭と鋭い琥珀の瞳、丸い耳、顎までの濃紺ボブ、本人の左こめかみに金の四芒星の髪留め一つ。生成りの短い上着、濃紺の長ズボン、革手袋、茶のブーツ、小さな斜め掛け鞄、長い朱赤のマフラー。魔法は青白く、空の足場は細い環と四芒星。輪は触れた時だけ沈み、蹴った後に消える。 追っ手は緑の小柄なゴブリン、牙のある赤褐色のオークたち、苔を肩に載せた巨岩のような灰色のトロル。逃走は左から右へ。救出時の魔法は母娘を避けて左の怪物にのみ作用する。 竜は一頭。夜紺の巨体、後ろに反る白角二本、四肢、橙の翼膜の両翼、一本の長い尾。勇者は竜よりずっと小さい。雲海の上は群青の空に金縁の白雲。墜落地点は避難した巨木から尾根を隔てた無人の森。 順番を守る。前半は逃走と追っ手の交互編集。9秒台で救いの光が先に走り、11秒で初めて勇者の姿を見せる。竜の全身は21秒以降。最後の5秒は着地、母娘の手、勇者の笑顔、空を仰ぐ横顔のために残す。時間は映像の進行指定で、画面に表示しない。 [00–04s] 地面すれすれ、ミオの赤茶の靴が水たまりの金の葉を跳ね上げる。マッチカット。同じ葉がまだ浮いているうちに緑のゴブリンの足が同じ水面を踏む。走るミオの顔、目が左をうかがう。横の大引きで右へ走る隊列。戦士たち、幼児を抱く母、子供の手を引く女性たち。セラはミオと手をつないで走る。 [04–08.25s] 追っ手の挿入。低く走るゴブリン、枝を弾くオーク、その上にトロルの苔の肩。靴のアップに切り、木の根に爪先が掛かる。手がすっぽ抜け、ミオは苔に両手をつく。セラだけが右から引き返し、膝をついて娘を支える。 [08.25–11s] 左手前からオークの太い手。右の母娘まであと一掌。触れる前に時間が緩み、息が止まる。9.25秒、画面右上から青白い魔法。隙間で左へ折れ、先頭のオークだけを炎が包んで火の粉に焼き消す。 [11–15.25s] 火の粉が散ると、中央に赤いマフラーの少女ナギ。右後ろの母娘をかばい、左をにらむ低い構え。短く止めて琥珀の目に寄る。視線が枝に跳ぶ。右の幹にブーツを押し当て膝を畳み、左上へ鋭く蹴り出す。 [15.25–21s] 俯瞰。ナギが木立を縫い、地面を走る蒼い弧がゴブリンを光にほどく。前景の幹で一度遮り、別のオークとすれ違うと背後で炎の環が閉じて敵が消える。あおりでトロルの肩を越し、掌から衝撃の輪を落として巨体を倒す。枝に着地。巨大な影に木漏れ日が消え、顔を上げる。 [21–24s] 樹冠の裂け目を真下から。白い二本角の夜紺の巨大竜が橙の両翼を広げる。横の大引きに切って一度の羽ばたきで巨体が浮き、梢が風圧で外へ倒れる。 [24–29s] 枝の先でナギが掌から空中に四芒星の魔法陣を水平に置く。茶のブーツが踏み込むアップ。輪が沈んで弾き返す瞬間に極端な引きへ。赤いマフラーの小さなナギが巨竜を追って樹冠を抜ける。二者が順番に雲の穴へ突入。 [29–32.75s] 雲海をＶ字に切り裂いて竜が右上へ。左下のナギが二枚目の環を蹴る。竜が急旋回し橙の翼が頭上をかすめる。気流に弾かれたナギが背中から急降下。下からの引き。マフラーは上、竜は遠い上空。 [32.75–36s] 落ちながら掌で斜めの環を置く。ブーツが触れてぴたりと止まる。一気に反転し竜の横を下から上へ追い越す。二者が見える引き。ナギが掌を閉じ四芒星の光が片翼の風を奪う。橙の翼は内へ折り畳まれて揚力を失う。 [36–40s] 水平線を静止させ、竜だけが頭から落ちる。追い俯瞰で雲の下を抜け、遠い無人の谷の森に墜落。対岸からの大遠景で巨大な金橙の爆発が一度、丸い煙が膨らむ。手前に金の葉が舞う。 [40–45s] 二股の巨木に避難した一団。左にナギが静かに降り、右でミオが母の手を握り直す。42.25秒、ナギは右下の子供と目を合わせ、眉がほどけ、ふっと息を吐いてにこっと笑う。43.5秒、金の葉を追い、目から先に左上の青空を仰ぐ。微笑む横顔を最後まで残し、終わりの半秒は毛先と葉だけが動く。 撮影と音。手前の幹は速く、遠景はゆっくり動かす。顔の芝居ではカメラを止める。音は足、衣擦れ、風、環の澄んだ二音。台詞、歌、ナレーション、字幕、文字、ロゴは入れない。流血や接触による負傷、実写調、立体CG調への変化、全画面の明滅、分割画面は避ける。 音楽はオリジナル。冒頭は低弦の短い刻み。母が戻ると引き、救出で高い一音。枝上で低音を止め、雲上で弦を広げる。ナギの落下で一度無伴奏。反転で戻し、遠い爆発の後は自然音と魔法の二音だけ。
 ```
-
-[↑ 返回日常与运动](README.md#sport)
 
 ---
 
@@ -2470,9 +2382,7 @@ Exactly one human character. Static swarm remains faceless and non-human. Studio
 
 ## 屋顶赛跑
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132917980594164050) · [▶ 15 秒](https://x.com/chigua8888ai/status/2132917980594164050) · [原词出处](https://x.com/chigua8888ai/status/2132918143920353380) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132917980594164050)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132917980594164050) · [原词](https://x.com/chigua8888ai/status/2132918143920353380) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132917980594164050)
 
 ```text
 15-second experimental hand-drawn Japanese urban anime sequence inspired by the visual language of Taiyo Matsumoto and early-2000s independent Japanese animated cinema.
@@ -2564,17 +2474,13 @@ Summer cicadas, distant trains, rattling metal rooftops, children's laughter and
 No dialogue, no subtitles, no glossy modern anime aesthetic, no CGI, no photorealism, no existing anime characters.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133155560715637228"></a>
 
 ## 古堡降雪
 
-[← 画廊](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2133155560715637228) · [▶ 42 秒](https://x.com/Mayz1169/status/2133155560715637228) · [原词出处](https://x.com/Mayz1169/status/2133155826454216833) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133155560715637228)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2133155560715637228) · [原词](https://x.com/Mayz1169/status/2133155826454216833) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133155560715637228) · 首帧
 
 ```text
 Japanese TV anime, clean cel shading, crisp thin lineart, night, heavy snowfall, gothic castle courtyard with stone arches, wall lanterns and a frozen fountain, navy and ice-blue palette. Start exactly from the first frame: the red-haired woman on the left and the blonde witch girl on the right, side by side. Two characters only: the red-haired woman (single red braid over her shoulder, golden ringed eyes, white shirt, black tie, long black coat) and the blonde witch girl (golden-blonde very long straight hair, silver-grey eyes, Slytherin uniform: black robe with green lining, grey vest, green-silver striped tie, grey pleated skirt). Keep both designs identical in every shot. No blood, no gore, no injuries shown. Dialogue in English, calm and short. Hard cuts, no white flash, no whip pans.
@@ -2594,17 +2500,13 @@ Japanese TV anime, clean cel shading, crisp thin lineart, night, heavy snowfall,
 [41-45s] Wide shot: the kitten sits proudly on top of the red-haired woman's head in the snow, tail flicking. The woman, deadpan: "...I prefer dogs." Kitten: "Mew." Snow keeps falling.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132909073549115633"></a>
 
 ## 萨克斯的黄色飘带
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132909073549115633) · [▶ 15 秒](https://x.com/chigua8888ai/status/2132909073549115633) · [原词出处](https://x.com/chigua8888ai/status/2132909419298250772) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132909073549115633)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132909073549115633) · [原词](https://x.com/chigua8888ai/status/2132909419298250772) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132909073549115633)
 
 ```text
 15-second wildly imaginative experimental Japanese anime musical sequence in the visual language of Masaaki Yuasa.
@@ -2712,17 +2614,13 @@ Energetic bebop jazz soundtrack with expressive saxophone improvisation, walking
 No dialogue, no subtitles, no realistic physics restrictions during surreal transformations, no photorealism, no CGI.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135254015067758775"></a>
 
 ## 红色婚宴
 
-[← 画廊](README.md#sport) · [@techhalla](https://x.com/techhalla/status/2135254015067758775) · [▶ 39 秒](https://x.com/techhalla/status/2135254015067758775) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135254015067758775)
-
-**原帖文字**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@techhalla](https://x.com/techhalla/status/2135254015067758775) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135254015067758775) · 首帧
 
 ```text
 intense high-end Japanese anime sequence of the Red Wedding, perfectly matching the provided reference image style: warm candlelit feast hall with cool blue moonlight through tall gothic windows, Stark direwolf banners and Frey twin-tower banners hanging, long wooden tables loaded with roasted meats, bread, goblets and dozens of thick dripping candles, chandeliers, armored soldiers in blue, highly detailed anime faces with large expressive eyes, sharp linework, cinematic lighting and polished finishes. 
@@ -2735,17 +2633,13 @@ Starts with an exact wide cinematic establishing shot matching the reference ima
 31-40 seconds: Final dramatic sequence of tight shots. Close-up on Robb’s face (crown slightly tilted on his head) as he collapses to the floor looking at Catelyn. Cut to Catelyn’s devastated expression, tears and rage. Slow zoom out to the wide hall now silent except for distant screams and the sound of rain starting outside the blue windows. Fade to near-black with only a few remaining candle flames. Very intense, highly detailed, cinematic, polished anime finishes, no comedy, pure dark tension and emotional impact.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2131687577413714171"></a>
 
 ## 神社与水中金鱼
 
-[← 画廊](README.md#sport) · [@neco1751662](https://x.com/neco1751662/status/2131687577413714171) · [▶ 45 秒](https://x.com/neco1751662/status/2131687577413714171) · [原词出处](https://x.com/neco1751662/status/2131687580085444699) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2131687577413714171)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@neco1751662](https://x.com/neco1751662/status/2131687577413714171) · [原词](https://x.com/neco1751662/status/2131687580085444699) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2131687577413714171)
 
 ```text
 劇場版ハイクオリティ日本アニメーション。2D手描き作画、繊細でシャープな輪郭線、セルルック、圧倒的な作画枚数による滑らかな高速アクション。大胆なパース、ダイナミックなカメラワーク、緩急のある映画的なカット割り。16:9。
@@ -2808,17 +2702,13 @@ Starts with an exact wide cinematic establishing shot matching the reference ima
 セリフ、ナレーションなし。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135239384270266829"></a>
 
 ## 两个人的未来
 
-[← 画廊](README.md#sport) · [@saniaspeaks_](https://x.com/saniaspeaks_/status/2135239384270266829) · [▶ 45 秒](https://x.com/saniaspeaks_/status/2135239384270266829) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135239384270266829)
-
-**原帖文字**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@saniaspeaks_](https://x.com/saniaspeaks_/status/2135239384270266829) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135239384270266829)
 
 ```text
 Create an exactly 45-second cinematic 2D anime romantic short film titled “Building Our Forever” in 16:9 format.
@@ -2854,17 +2744,13 @@ MUSIC & SOUND DESIGN: Original acoustic guitar, playful rhythmic percussion, emo
 The film should feel like a premium romantic anime celebrating love, teamwork, happiness, and building a beautiful future together.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133397462413201561"></a>
 
 ## 冰淇淋融化
 
-[← 画廊](README.md#sport) · [@MariaHayesAI](https://x.com/MariaHayesAI/status/2133397462413201561) · [▶ 10 秒](https://x.com/MariaHayesAI/status/2133397462413201561) · [原词出处](https://x.com/MariaHayesAI/status/2133397714671169569) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133397462413201561)
-
-**作者回复**　赛璐璐动画
+[←](README.md#short) · [@MariaHayesAI](https://x.com/MariaHayesAI/status/2133397462413201561) · [原词](https://x.com/MariaHayesAI/status/2133397714671169569) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133397462413201561)
 
 ```text
 10秒間、縦画面9:16、24fps。最高峰の日本劇場版バトルアニメーションを制作する。
@@ -3028,17 +2914,13 @@ The film should feel like a premium romantic anime celebrating love, teamwork, h
 セリフは最後の「……アイス、溶けちゃった。」の一言のみ。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133161628590133659"></a>
 
 ## 第十二名队员
 
-[← 画廊](README.md#sport) · [@sereinworld](https://x.com/sereinworld/status/2133161628590133659) · [▶ 45 秒](https://x.com/sereinworld/status/2133161628590133659) · [原词出处](https://x.com/sereinworld/status/2133161634243981716) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133161628590133659)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@sereinworld](https://x.com/sereinworld/status/2133161628590133659) · [原词](https://x.com/sereinworld/status/2133161634243981716) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133161628590133659) · 首帧
 
 ```text
 45秒，16:9横屏，全彩日系足球动画电影，手绘赛璐璐、干净墨线、蓝天金云、翠绿草场、夕阳逆光。始终保持首帧成年女球员的脸、雀斑、白绒发箍、飘动黑长发、深蓝红边白条纹07号球衣、红短裤、白长袜、黑白球鞋。全片一颗足球，同一球场，进攻方向从左向右。人物真实跑动、转髋、触球、重心转移，前后景有明显视差。仅两次短暂全彩斜切三格，其余全屏动态动画。绝不切黑白。第一人称搭档只露球鞋和手。
@@ -3060,17 +2942,13 @@ The film should feel like a premium romantic anime celebrating love, teamwork, h
 只有上述四句自然美式英语女声，口型同步。保留风声、呼吸、脚步、球鞋擦草、击球、破纸、球网与看台声。无旁白、配乐、字幕、对白框、片名、标志、水印。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135962294442172746"></a>
 
 ## 与你同游
 
-[← 画廊](README.md#sport) · [@saniaspeaks_](https://x.com/saniaspeaks_/status/2135962294442172746) · [▶ 45 秒](https://x.com/saniaspeaks_/status/2135962294442172746) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135962294442172746)
-
-**原帖文字**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@saniaspeaks_](https://x.com/saniaspeaks_/status/2135962294442172746) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135962294442172746)
 
 ```text
 Create an extraordinary 45-second cinematic 2D anime romantic short film titled “Somewhere With You.”
@@ -3106,17 +2984,13 @@ Quality Requirements: Maintain exact character appearances, outfits, and motorcy
 End with the feeling that the destination doesn't matter when you're traveling with someone you love.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133226514930102705"></a>
 
 ## 从踢腿切到烘干机
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133226514930102705) · [▶ 15 秒](https://x.com/chigua8888ai/status/2133226514930102705) · [原词出处](https://x.com/chigua8888ai/status/2133226681574068571) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133226514930102705)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133226514930102705) · [原词](https://x.com/chigua8888ai/status/2133226681574068571) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133226514930102705)
 
 ```text
 15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. Left: older woman, swept silver hair, dark sunglasses, lavender tracksuit, long pearls. Right: big man, blue pompadour, green-white checks, blue sneakers, ONE lidded white coffee cup. Preserve both designs, weight and proportions in every shot.
@@ -3138,17 +3012,13 @@ End with the feeling that the destination doesn't matter when you're traveling w
 Fast physical comedy. Crisp contacts and recovery, elastic cloth, grounded feet. Shoe squeaks, rattling drums, one slurp. No words, music, captions, duplicate cups, slow motion or 3D.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133935162119561501"></a>
 
 ## 围栏旁接球
 
-[← 画廊](README.md#sport) · [@itsPolloAI](https://x.com/itsPolloAI/status/2133935162119561501) · [▶ 18 秒](https://x.com/itsPolloAI/status/2133935162119561501) · [原词出处](https://x.com/itsPolloAI/status/2133935165944775088) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133935162119561501)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#sport) · [@itsPolloAI](https://x.com/itsPolloAI/status/2133935162119561501) · [原词](https://x.com/itsPolloAI/status/2133935165944775088) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133935162119561501) · 首帧
 
 ```text
 Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocking. Animate from frame one. No opening establishing shot, no titles or dialogue. Use extreme wide-angle foreshortening, brief hand-drawn smear poses at peak speed and crisp readable silhouettes. Hard cuts on movement. No 3D rendering, text, logos or slow intro.
@@ -3168,17 +3038,13 @@ Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, f
 15–18s: He tumbles back onto the field in a cloud of red dirt, rolls onto his back and thrusts his closed glove up. Reveal the ball nestled inside. Crowd explodes. One continuous play, one baseball.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133934063111283042"></a>
 
 ## 武士猫与浣熊忍者
 
-[← 画廊](README.md#sport) · [@awesome_visuals](https://x.com/awesome_visuals/status/2133934063111283042) · [▶ 30 秒](https://x.com/awesome_visuals/status/2133934063111283042) · [原词出处](https://x.com/awesome_visuals/status/2133934133424398752) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133934063111283042)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@awesome_visuals](https://x.com/awesome_visuals/status/2133934063111283042) · [原词](https://x.com/awesome_visuals/status/2133934133424398752) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133934063111283042)
 
 ```text
 30 seconds, 16:9. Hand-drawn 2D anime action with sakuga timing, smear frames, speed lines and impact frames on big hits.
@@ -3198,17 +3064,13 @@ Setting: a moonlit Japanese rooftop village with curved tile roofs, paper lanter
 Lighting: cool blue moonlight with warm orange lantern accents. Sound: sword clacks, shuriken whistles, tile cracks, wind, Japanese drums.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2134027236022108249"></a>
 
 ## 一扇窗里的五十年
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134027236022108249) · [▶ 45 秒](https://x.com/chigua8888ai/status/2134027236022108249) · [原词出处](https://x.com/chigua8888ai/status/2134027379207282915) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134027236022108249)
-
-**作者回复**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134027236022108249) · [原词](https://x.com/chigua8888ai/status/2134027379207282915) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134027236022108249)
 
 ```text
 全編、日本語音声のみ。台詞は下記の「」内のみ。字幕なし、文字なし、ロゴなし。オリジナルのダークファンタジーTVアニメ第１話。最後まで同じ作画監督の統一した手描き２Dセルアニメ。細い輪郭線、影は一段、落ち着いた紫がかった夕暮れ、マットな背景美術。人の動きは自然で滑らか。未来の場面も全く同じ街角、同じ画風、同じ色調。ネオン街、CG、実写、光沢、過剰な発光は禁止。若い女性ミカの静かなモノローグ。自然な日本語の演技。繊細なピアノと低い弦、臨場感のある効果音。声を明瞭に。
@@ -3226,17 +3088,13 @@ Lighting: cool blue moonlight with warm orange lantern accents. Sound: sword cla
 39–45秒 横からミカを追う。歩みを緩めてコートの襟を握り、ふと青い目を上げる。まばたき、風になびく髪。瞳は常に青。口は閉じたまま、心の声「私には関係ない。……そう言い聞かせてた。」最後は雨音だけ。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2132826368547451054"></a>
 
 ## 逃走的鱼
 
-[← 画廊](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2132826368547451054) · [▶ 28 秒](https://x.com/Mayz1169/status/2132826368547451054) · [原词出处](https://x.com/Mayz1169/status/2132826611779096858) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132826368547451054)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2132826368547451054) · [原词](https://x.com/Mayz1169/status/2132826611779096858) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132826368547451054)
 
 ```text
 2D hand-drawn Japanese TV-anime cel animation, flat cel shading with one hard shadow tone, clean thin linework, painted watercolor-gouache backgrounds with paper texture. Late-morning Mediterranean light after rain: whitewashed walls, cobalt-blue doors and shutters, wet glossy stone steps reflecting the sky, terracotta pots, bougainvillea pink, turquoise sea. Ultra-wide fisheye lens with strong barrel distortion, paws and whiskers foreshortened into the lens. Smooth full animation.
@@ -3253,17 +3111,13 @@ A chubby ginger tabby cat with a white chest and a bent left ear. A small silver
 Same cat design in every shot. No humans' faces. No text, no subtitles, no logo, no watermark.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133033394015506567"></a>
 
 ## 排球的关键一分
 
-[← 画廊](README.md#sport) · [@moelabs_dev](https://x.com/moelabs_dev/status/2133033394015506567) · [▶ 作品](https://x.com/moelabs_dev/status/2133033394015506567) · [原词出处](https://x.com/moelabs_dev/status/2133033781493715096) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133033394015506567)
-
-**作者回复**　赛璐璐动画
+[←](README.md#sport) · [@moelabs_dev](https://x.com/moelabs_dev/status/2133033394015506567) · [原词](https://x.com/moelabs_dev/status/2133033781493715096) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133033394015506567)
 
 ```text
 Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid sakuga action, sharp tapered ink, expressive faces with sweat, rich cel shadows, warm sun shafts in dusty air, sparkling varnished maple, teal court perimeter. Original adult male athletes. Petrol teal team with cream diagonal shoulder stripe attacks from LEFT toward RIGHT, opponents in deep wine red beyond the net on RIGHT. One blue and yellow volleyball throughout. No titles, text, logos or overlays.
@@ -3277,17 +3131,13 @@ Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor 
 7.6–10 seconds: Follow the single streaking ball down inside far sideline beyond a diving wine defender. Ball hits wood hard and rebounds. Cut to hitter landing on bent knees and clenching fist as crowd erupts. Realistic ball arcs between touches, readable silhouettes, net fixed. Audio of gym reverb, squeaking sneakers, distinct ball impacts, momentary hush before spike then roar, no music or dialogue.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2135862737435795870"></a>
 
 ## 隐士和灯笼
 
-[← 画廊](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2135862737435795870) · [▶ 45 秒](https://x.com/chigua8888ai/status/2135862737435795870) · [原词出处](https://x.com/chigua8888ai/status/2135862838392750544) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135862737435795870)
-
-**作者回复**　赛璐璐动画
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2135862737435795870) · [原词](https://x.com/chigua8888ai/status/2135862838392750544) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135862737435795870)
 
 ```text
 Modern anime, but slow and meditative this time: long held shots, a camera that barely moves, soft painterly backgrounds. Blue night, falling snow, a single warm point of lantern light in an endless dark. Almost no words. The only sounds are wind, crunching snow and breathing.
@@ -3317,23 +3167,17 @@ The action freezes into the painted card. At the top, IX. At the bottom, "THE HE
 In the Tarot, the Hermit is solitude, reflection and inner light. Some answers can only be found when you stop and look within.
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133707275110142288"></a>
 
 ## 拉面摊对决
 
-[← 画廊](README.md#sport) · [@PixelDojoAI](https://x.com/PixelDojoAI/status/2133707275110142288) · [▶ 16 秒](https://x.com/PixelDojoAI/status/2133707275110142288) · [原词出处](https://x.com/PixelDojoAI/status/2133707370937393372) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133707275110142288)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#sport) · [@PixelDojoAI](https://x.com/PixelDojoAI/status/2133707275110142288) · [原词](https://x.com/PixelDojoAI/status/2133707370937393372) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133707275110142288) · 首帧
 
 ```text
 An original 2D anime action scene, hand-drawn cel animation look like a high-budget Japanese action anime, starting exactly from the provided first frame. Night, heavy snow, a tiny ramen stand glowing under red paper lanterns in an empty mountain village. A short young woman ramen chef with a white headband, black hair tied back, rolled-up white sleeves, navy apron and a long wooden ladle stands behind the counter while a towering horned snow demon made of jagged blue ice and storm cloud leans over the stand. Both are in frame from the opening moment. In the first second she looks up, calm, and says clearly in English: "Kitchen's closed." The demon roars and swings its claw, she vaults over the counter, blocks with the ladle, spins and flicks a ladle of hot broth that bursts into a cloud of steam, slides under its claw across the snow and strikes upward with the ladle in a flash of white light, and the demon shatters into falling snowflakes as the lanterns sway. She lands and rests the ladle on her shoulder. Hand-drawn smear frames, bright white impact frames, bold speed lines, a camera that swings and pushes in, painterly snowy background, crisp clean line art, sharp key poses. Her design and outfit never change. All limbs and the ladle stay clear and correct. Sound: her one spoken line, then wind, snow crunch, a deep roar, wooden ladle impacts, sizzling steam, shattering ice. No music, no other dialogue, no logos, no readable text, no subtitles, no existing franchise characters.
 ```
-
-[↑ 返回日常与运动](README.md#sport)
 
 ---
 
@@ -3341,15 +3185,11 @@ An original 2D anime action scene, hand-drawn cel animation look like a high-bud
 
 ## 少年动画开场
 
-[← 画廊](README.md#sport) · [@pochire_ai5](https://x.com/pochire_ai5/status/2133121244732285409) · [▶ 45 秒](https://x.com/pochire_ai5/status/2133121244732285409) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133121244732285409)
-
-**原帖文字**　赛璐璐动画 · 多镜头
+[←](README.md#sport) · [@pochire_ai5](https://x.com/pochire_ai5/status/2133121244732285409) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133121244732285409)
 
 ```text
 日本のアニメ、高速なカット割り、作画枚数多め、24FPS、総制作費500億円、少年アニメOP、日本のフルカラーアニメ
 ```
-
-[↑ 返回日常与运动](README.md#sport)
 
 ---
 
@@ -3357,9 +3197,7 @@ An original 2D anime action scene, hand-drawn cel animation look like a high-bud
 
 ## 一粒稻谷引发的争夺
 
-[← 画廊](README.md#sport) · [@lzzczcc](https://x.com/lzzczcc/status/2133934955957027278) · [▶ 45 秒](https://x.com/lzzczcc/status/2133934955957027278) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133934955957027278)
-
-**原帖文字**　赛璐璐动画 · 对白
+[←](README.md#sport) · [@lzzczcc](https://x.com/lzzczcc/status/2133934955957027278) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133934955957027278)
 
 ```text
 袁隆平大战达尔文。
@@ -3370,23 +3208,17 @@ An original 2D anime action scene, hand-drawn cel animation look like a high-bud
 快节奏电子音乐卡点，无对白、无旁白、无字幕。
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
 ---
 
 <a id="p-2133055684690186464"></a>
 
 ## 赶不上吉他演出
 
-[← 画廊](README.md#sport) · [@katamaris4ever](https://x.com/katamaris4ever/status/2133055684690186464) · [▶ 30 秒](https://x.com/katamaris4ever/status/2133055684690186464) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133055684690186464)
-
-**原帖文字**　赛璐璐动画 · 对白
+[←](README.md#sport) · [@katamaris4ever](https://x.com/katamaris4ever/status/2133055684690186464) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133055684690186464)
 
 ```text
 30-second award winning anime. Josh is late to a guitar gig, but he is still in his uniform as a farmer. Have him run in a Filipino rural area trying to get to the gig at a karaoke bar, his bandmates are waiting for him. He gets there and is running out of breath as he grabs his guitar and they play. Tagalog dialogue, very dynamic action and scenery.
 ```
-
-[↑ 返回日常与运动](README.md#sport)
 
 ---
 
@@ -3394,16 +3226,10 @@ An original 2D anime action scene, hand-drawn cel animation look like a high-bud
 
 ## 重看阿拉莫广场
 
-[← 画廊](README.md#sport) · [@denizofficialk](https://x.com/denizofficialk/status/2133539628183392595) · [▶ 30 秒](https://x.com/denizofficialk/status/2133539628183392595) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133539628183392595)
-
-**原帖文字**　赛璐璐动画
+[←](README.md#sport) · [@denizofficialk](https://x.com/denizofficialk/status/2133539628183392595) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133539628183392595)
 
 ```text
 Anime style action video showing a San Francisco YIMBY activist buying one of the painted ladies on Alamo Square Park in San Francisco and rebuilding it into a 20 story apartment building in the same exact architectural style
 ```
 
-[↑ 返回日常与运动](README.md#sport)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

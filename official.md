@@ -72,10 +72,10 @@ Use Kling 4.5 Preview to turn my uploaded outfit photo into a natural, realistic
 
 **15 秒 · 1080p · 16∶9 · 多图**　[1 主演](https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/kling-tob-release-note/ch12_1_image_1_lead_actor.png) · [2 摩托摄影师](https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/kling-tob-release-note/ch12_1_image_2_motorcycle_cameraman.png) · [3 导演](https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/kling-tob-release-note/ch12_1_image_3_director.png) · [4 蓝色摩托](https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/kling-tob-release-note/ch12_1_image_4_blue_sportbike.png) · [5 红色跑车](https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/kling-tob-release-note/ch12_1_image_5_red_supercar_views.png) · [6 片场设备](https://p2-kling.klingai.com/kcdn/cdn-kcdn112452/kling-tob-release-note/ch12_1_image_6_film_set_equipment.png)
 
-中文练习稿。请按平台入口顺序绑定六张参考图。
+中文练习稿。使用[图生视频接口](https://kling.ai/document-api/api/video/4-5-preview/image-to-video.md)时，将六张图片分别设为 `refer_image`，ID 填 `image_1` 至 `image_6`。在词里用 `@` 逐一指明作用。多图模式至多 9 张，不能同时传首帧或尾帧。
 
 ```text
-用六张参考图，先分清车内的演员和车外的拍摄组。
+@image_1 是车内主演，@image_2 是骑摩托拍摄的摄影师，@image_3 是路边导演。摄影师骑 @image_4 蓝色摩托，主演开 @image_5 红色跑车，三个角度均为同一辆车。片场设备参考 @image_6。
 0–3 秒，轮胎滚动、油门压下、演员的眼神，三个近景。
 3–7 秒，从跑车内往外退，让蓝色摩托和车上的摄影师完整入画，露出这是片场。
 7–9 秒，镜头甩到路边的导演，他示意继续。
@@ -119,7 +119,8 @@ A girl sat on the train, looking out the window with a melancholic expression, h
 ### 先验证，再做高清
 
 - [网页功能](https://kling.ai/feature/kling-4-5-preview)与[开放平台接口](https://kling.ai/document-api/api/video/4-5-preview/image-to-video.md#:~:text=%23%23%23%23%20Multi-Image%20Reference)示例使用的输入方式有区别。首帧拼参考表和直接上传多张图是两种方法，先确认当前入口。
-- [草稿转正片](https://kling.ai/document-api/api/video/4-5-preview/draft-to-video/create-draft-to-video.md)沿用原有结果。[官方 CLI 版本说明](https://github.com/klingai-tech/skills/blob/fe15662b9d06d031f66bb421cacd4d3e9460df13/api-examples.md#L172-L183)要求符合条件的最新结果和有效会员。若要改动作或素材，先调整并重做样片。
+- [草稿转正片](https://kling.ai/document-api/api/video/4-5-preview/draft-to-video/create-draft-to-video.md)使用开放平台 API 时，480p 草稿生成成功后可在 **14 天内**用 `draft_id` 转 1080p，准确截止时间看 `expires_at`。文件保留 30 天，转换期限更短。草稿和每次转高清分别计费。转换时不能改词、素材、时长或画幅。
+- [官方 CLI 版本说明](https://github.com/klingai-tech/skills/blob/fe15662b9d06d031f66bb421cacd4d3e9460df13/api-examples.md#L172-L183)要求有效会员。请从 `query_tasks` 选取 `canUpscaleFinal=true` 的最新 `workRef`。若要改动作或素材，先调整并重做样片。
 - [官方工具指南](https://kling.ai/document-api/api/get-started/kling-skills.md)涵盖编排提示、合并参考图和清理片头。[用一张参考表拍动画](#sheet)可对照操作。
 
 <a id="films"></a>

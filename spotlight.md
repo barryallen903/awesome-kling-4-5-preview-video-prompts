@@ -1,14 +1,12 @@
-# Kling 4.5 Preview · 长分镜精选
+# Kling 4.5 · 长分镜精选
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2133264283098362262"></a>
 
 ## 鹰眼对峙
 
-[← 画廊](README.md#picks) · [@Skyebrows](https://x.com/Skyebrows/status/2133264283098362262) · [▶ 作品](https://x.com/Skyebrows/status/2133264283098362262) · [原词出处](https://x.com/Skyebrows/status/2133266486248800715) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133264283098362262)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#picks) · [@Skyebrows](https://x.com/Skyebrows/status/2133264283098362262) · [原词](https://x.com/Skyebrows/status/2133266486248800715) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133264283098362262) · 首帧
 
 ```text
 45 seconds of ferocious theatrical Japanese fight sakuga. ABSOLUTELY NO MUSIC. SFX ONLY. Hyper-elastic squash and stretch, outrageous physical exaggeration, relentless acceleration, extraordinary traversal and inventive combat. After the opening, invent the exchanges and transitions freely.
@@ -64,17 +62,13 @@ Synchronized physical Foley, environment and wordless exertion exclusively. Blac
 Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical ambience throughout all 45 seconds, including the celestial transition and final impact."
 ```
 
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2132623978258923588"></a>
 
 ## 八十年代的复古画面
 
-[← 画廊](README.md#picks) · [@techhalla](https://x.com/techhalla/status/2132623978258923588) · [▶ 作品](https://x.com/techhalla/status/2132623978258923588) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588)
-
-**社区收录**　风格设定
+[←](README.md#story) · [@techhalla](https://x.com/techhalla/status/2132623978258923588) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588)
 
 ```text
 Genre: Retro-futuristic coming-of-age, magical realism, musical fantasy
@@ -465,19 +459,13 @@ The final cassette click leaves us with a simple possibility.
 She still has an entire other side to listen to.
 ```
 
-> 项目经过了样片与成片两步，留意作者怎么选版本。
-
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2132943787391615367"></a>
 
-## 点亮小镇
+## 点亮圣诞小镇
 
-[← 画廊](README.md#picks) · [@craftcapitallab](https://x.com/craftcapitallab/status/2132943787391615367) · [▶ 作品](https://x.com/craftcapitallab/status/2132943787391615367) · [原词出处](https://x.com/craftcapitallab/status/2132943790147281092) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132943787391615367)
-
-**作者回复**　手绘插画 · 首帧参考 · 对白
+[←](README.md#picks) · [@craftcapitallab](https://x.com/craftcapitallab/status/2132943787391615367) · [原词](https://x.com/craftcapitallab/status/2132943790147281092) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132943787391615367) · 首帧
 
 ```text
 冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。
@@ -618,17 +606,13 @@ She still has an entire other side to listen to.
 台詞、歌詞、ナレーション、字幕、ロゴ、読める文字なし。閉じた本から漏れるサンタの低い鼻声は言葉として聞き取れない。紙の擦れと小さな鈴から始まり、夜の街で木琴と弦の短いワルツ。四軒のリースに一音ずつ。大きな星の直前に静寂。大きな星に澄んだ和音。子の空振りは無音。小さな星には同じ和音のいちばん高い音を一つだけ、そっと鳴らす。子の笑いに父の低く柔らかな笑い声が重なり、モモの横顔まで残る。最後は鈴の二音。音を消しても指の動きと目線で因果がわかる。
 ```
 
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2132308542375837805"></a>
 
 ## 厨房大乱斗
 
-[← 画廊](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132308542375837805) · [▶ 作品](https://x.com/GlitterPixely/status/2132308542375837805) · [原词出处](https://x.com/GlitterPixely/status/2132308546289119370) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132308542375837805)
-
-**作者回复**　赛璐璐动画 · JSON · 对白
+[←](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132308542375837805) · [原词](https://x.com/GlitterPixely/status/2132308546289119370) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132308542375837805)
 
 ```text
 {
@@ -767,17 +751,13 @@ She still has an entire other side to listen to.
 }
 ```
 
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2133014676091142508"></a>
 
-## 每打开一扇门就换一个地方
+## 开一次门，换一个世界
 
-[← 画廊](README.md#picks) · [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · [▶ 作品](https://x.com/eattheethos/status/2133014676091142508) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-every-door-opens-onto-a-different-place-91142508)
-
-**社区收录**　一镜到底
+[←](README.md#picks) · [@eattheethos](https://x.com/eattheethos/status/2133014676091142508) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-every-door-opens-onto-a-different-place-91142508)
 
 ```text
 One single continuous shot with no cuts, 45 seconds long. The single thing shown: a young woman runs to catch a train that is already leaving, and every door she runs through opens onto a different place. The feeling of the whole: LENA starts out frightened that she is too late; each place tries to stop LENA and LENA gets through by a hair; in the desert LENA runs for her life; LENA reaches the train with nothing left, and the train takes LENA away into the dark. No words are spoken. Before THE GUESTS, LENA is the only person seen, and the red bus is the only vehicle.
@@ -813,19 +793,13 @@ SOUND: running shoes and hard breathing; six doors opening; a tree crashing, one
 EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, logos, lettering, signs, any cut or dissolve, a second woman in a red coat, people on the platform, lamps on the back of the train.
 ```
 
-> 门框承担转场，注意每次穿门时人物朝向。
-
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2132687098834829537"></a>
 
 ## 仪式与意外来客
 
-[← 画廊](README.md#picks) · [@techhalla](https://x.com/techhalla/status/2132687098834829537) · [▶ 作品](https://x.com/techhalla/status/2132687098834829537) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-the-last-summoning-cosmic-horror-ritual-34829537)
-
-**社区收录**　角色和场景
+[←](README.md#story) · [@techhalla](https://x.com/techhalla/status/2132687098834829537) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-the-last-summoning-cosmic-horror-ritual-34829537)
 
 ```text
 Genre: Cinematic dark fantasy, cosmic horror
@@ -1120,19 +1094,13 @@ Underlying narrative: A necromancer performs an ancient ritual believing he is s
 The entire sequence is built around a progressive transfer of power. The necromancer begins as the most imposing figure in the frame and ends as the smallest, most insignificant creature in existence.
 ```
 
-> 看如何用尺度变化做一次反转。
-
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2132268398503772345"></a>
 
 ## 黄夹克与蝙蝠
 
-[← 画廊](README.md#picks) · [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · [▶ 作品](https://x.com/IamEmily2050/status/2132268398503772345) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132268398503772345)
-
-**原帖文字**　平面卡通 · JSON · 对白
+[←](README.md#manga) · [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132268398503772345)
 
 ```text
 {
@@ -1263,17 +1231,13 @@ The entire sequence is built around a progressive transfer of power. The necroma
 }
 ```
 
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2131699087586328885"></a>
 
 ## 雨水与慢动作
 
-[← 画廊](README.md#picks) · [@agi_aibusi](https://x.com/agi_aibusi/status/2131699087586328885) · [▶ 作品](https://x.com/agi_aibusi/status/2131699087586328885) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885)
-
-**社区收录**　慢动作
+[←](README.md#battle) · [@agi_aibusi](https://x.com/agi_aibusi/status/2131699087586328885) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885)
 
 ```text
 Create a 45-second cinematic action video in 1920×1080 in the style of a modern Korean action film: a slow, tense build-up followed by a sudden explosion of fast, readable action, with strong contrast between slow motion and real speed. Soft overcast daylight, muted cool color grade, fine film grain. Realistic sound, no music.
@@ -1329,19 +1293,13 @@ Emotional direction:
 The viewer must feel growing anger at the man's harassment and admiration for her restraint, so that her response feels completely justified. Then a sudden, deeply satisfying, easy-to-follow takedown, and finally quiet stillness. She is calm, untouchable and in command.
 ```
 
-> 对照慢动作开始前后的水花和衣物变化。
-
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2134064397677219878"></a>
 
 ## 淹水的机房教堂
 
-[← 画廊](README.md#picks) · [@abulu8](https://x.com/abulu8/status/2134064397677219878) · [▶ 作品](https://x.com/abulu8/status/2134064397677219878) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134064397677219878)
-
-**原帖文字**　定格与木偶 · 首帧参考 · 对白
+[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2134064397677219878) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134064397677219878) · 首帧
 
 ```text
 FLOODED SERVER CATHEDRAL — BRICK PROTOCOL
@@ -1450,17 +1408,13 @@ Brickfilm stop-motion with deliberate frame-stutter on impacts, glossy ABS specu
 No music. Ambience: constant low server hum, dripping water, faint electrical crackle, distant alarm. Effects: stud-cannon snap-clacks, plastic bursts, splashes, blade ratchets, crashing bricks, glass chimes. Neo-Brick's voice sounds close and dry; the Warden produces only static hiss and metallic screams, heavy and near.
 ```
 
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2133357152974844198"></a>
 
 ## 宋画里的山水动起来
 
-[← 画廊](README.md#picks) · [@vastxie](https://x.com/vastxie/status/2133357152974844198) · [▶ 作品](https://x.com/vastxie/status/2133357152974844198) · [原词出处](https://x.com/vastxie/status/2133357705024942120) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133357152974844198)
-
-**作者回复**　水墨 · 30 秒连续长镜头 · 四段动作
+[←](README.md#picks) · [@vastxie](https://x.com/vastxie/status/2133357152974844198) · [原词](https://x.com/vastxie/status/2133357705024942120) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133357152974844198)
 
 ```text
 A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) animated film, shot with museum-grade Song Dynasty landscape aesthetics. Strictly monochrome jet-black, charcoal, and misty gray sumi ink floating inside an expanse of pristine, crisp, unbleached off-white raw Xuan rice paper negative space (liubai). Strictly ONE isolated color accent in the entire film: a deep cinnabar vermilion red oiled-paper umbrella. Authentic fibrous ink-on-paper texture, dry-brush feibai strokes, and wet ink bleed — strictly NO yellow-sepia filter, NO neon colors, NO glossy 3D CGI plastic rendering, NO Westernized kung-fu clichés.
@@ -1471,17 +1425,13 @@ A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) a
 Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:06] Near-silence, one crisp soft wet drop hitting dry paper and faint paper-fiber rustle. [0:06–0:13] Soft hollow wind through open void and gentle liquid ink trickle. [0:13–0:22] Delicate quiet footsteps on stone, soft rustle of silk sleeves, tiny crisp pat-pat taps of ink droplets striking the taut oiled-paper umbrella, followed by ONE single, clear, resonant guqin harmonic note echoing into stillness. [0:22–0:30] Sound softly recedes into calm quiet room tone. Strictly NO orchestral music, NO electronic synth, NO narration.
 ```
 
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2132486054884122638"></a>
 
 ## 三名女剑客的片头
 
-[← 画廊](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132486054884122638) · [▶ 作品](https://x.com/GlitterPixely/status/2132486054884122638) · [原词出处](https://x.com/GlitterPixely/status/2132486059233517797) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132486054884122638)
-
-**作者回复**　赛璐璐动画 · JSON · 对白
+[←](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132486054884122638) · [原词](https://x.com/GlitterPixely/status/2132486059233517797) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132486054884122638)
 
 ```text
 {
@@ -1596,17 +1546,13 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 }
 ```
 
-[↑ 返回精选](README.md#picks)
-
 ---
 
 <a id="p-2131720079981310390"></a>
 
 ## 黄昏除魔
 
-[← 画廊](README.md#picks) · [@towya_aillust](https://x.com/towya_aillust/status/2131720079981310390) · [▶ 作品](https://x.com/towya_aillust/status/2131720079981310390) · [原词出处](https://x.com/towya_aillust/status/2131720082854465932) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2131720079981310390)
-
-**作者回复**　2.5D · 首帧参考 · 多镜头
+[←](README.md#volume) · [@towya_aillust](https://x.com/towya_aillust/status/2131720079981310390) · [原词](https://x.com/towya_aillust/status/2131720082854465932) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2131720079981310390) · 首帧
 
 ```text
 Title: 宵闇の祓い忍 (Twilight Exorcist Kunoichi)
@@ -1730,8 +1676,4 @@ VFX: drifting embers and fading smoke; city lights return to calm; wind in her h
 Audio: wind, rapid footsteps, cloth snaps, metal clashes, dense rapid impacts, inhuman growls, one clear bell-like tone on the talisman, then only wind.
 ```
 
-[↑ 返回精选](README.md#picks)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

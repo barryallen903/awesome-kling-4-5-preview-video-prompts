@@ -2,13 +2,15 @@
 
 # ITOKIRI｜第一刀落下后，为什么换了一版素材？
 
-[看正片](https://www.youtube.com/watch?v=MSP-4RSH1dY) · [15 场最终提示词](https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime) · [制作方项目页](https://higgsfield.ai/@higgsfield.studio/projects/itokiri) · [直接练三段剪辑](#practice)
+[看正片](https://www.youtube.com/watch?v=MSP-4RSH1dY) · [15 组最终提示词](https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime) · [制作方项目页](https://higgsfield.ai/@higgsfield.studio/projects/itokiri) · [直接练三段剪辑](#practice)
 
 雪夜，女剑士推开门，一家人笑着招呼她喝茶。她低头看了一眼杯子，拔刀。
 
-**先看第 1、2 场。** 第一版让她在第 5 秒出刀，成片只取了开头约 8 秒。第二版也拍了喝茶和拔刀，剪辑却从刀落下之后才接进去。这样，观众很快就看见她做了什么，又能留在现场，等着看她为什么这么做。
+**先看第 1、2 组。** 第一版让她在第 5 秒出刀，成片只取了开头约 8 秒。第二版也拍了喝茶和拔刀，剪辑却从刀落下之后才接进去。这样，观众很快就看见她做了什么，又能留在现场，等着看她为什么这么做。
 
-[制作方的逐场记录](https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime)把正片标为 **4 分 17 秒**。Claude 起草指令，人负责导演和取舍，Higgsfield 上的 Kling 4.5 生成画面。对白写进指令，配乐后加。场号顺着原文排，文中提到的生成秒数从各段素材内部起算，不能直接当播放器进度条用。
+[制作方的提示词记录](https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime)把正片标为 **4 分 17 秒**。Claude 起草指令，人负责导演和取舍，Higgsfield 上的 Kling 4.5 生成画面。对白写进指令，配乐后加。下表沿用提示词文章的编号，文中提到的生成秒数从各段素材内部起算，不能直接当播放器进度条用。
+
+[官方制作指南](https://higgsfield.ai/guides/itokiri-anime)记录了导演 Shakhnazar Borboev 和团队的 **268 次生成**。[项目简报](https://static.higgsfield.ai/anime-studio/guides/itokiri-c52cfc83/itokiri_brief.md)按 **23 场**规划，公开文章按 **15 组**列出最终提示词。两份材料没有一一对应表。下文的 01–15 都指提示词组号。
 
 ## 看懂三处剪辑
 
@@ -18,7 +20,21 @@
 | 06、07 | 06 开头 → 07 救人 → 06 尾镜 | 同一条素材被拆开用了两次。先让观众认出谷仓，再看门外多了谁。 |
 | 08、09、10 | 08 的动作中插入 09 和 10。局部顺序为 09 前段 → 10 → 09 后段 | 先看她后颈，再看线的另一头，最后回到她眼睛。观众先她一步明白了。 |
 
-## 逐场看原词
+<a id="reveal"></a>
+
+## 线索早出现两秒，会毁掉结尾吗？
+
+[导演的审片记录](https://higgsfield.ai/guides/itokiri-anime#:~:text=Give%20notes%20by%20timecode)提到，审片版 **02:13、02:16** 就能看见女剑士的红线。团队只改了这两处。这是修改前的时间点，发布版不一定还能找到原来的破绽。
+
+试着把这条检查放进自己的项目。下面是本库的审片用词。
+
+```text
+只查看我提供的粗剪。故事应该在最后一镜才揭开那把钥匙属于谁。
+按时间顺序列出钥匙第一次可辨认、钥匙与人物同时入画、观众能确认持有人的时间点。每条写出看得见的证据。
+先不改片。若某一镜提前泄底，给出保留原动作的最小修改，以及它前后相邻的两镜。看不清就标待核。
+```
+
+## 顺着 15 组提示词看剪辑
 
 下文含结局。左列定位到文章对应场号。若应用内打开只到页首，请在原文查找 `Scene 9:` 这样的编号，个位数前不补零。
 

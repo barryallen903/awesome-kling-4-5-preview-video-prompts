@@ -1,14 +1,12 @@
-# Kling 4.5 Preview · 奇幻与冒险
+# Kling 4.5 · 奇幻与冒险
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2135337223889486062"></a>
 
 ## 时空双兽
 
-[← 画廊](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2135337223889486062) · [▶ 41 秒](https://x.com/Mayz1169/status/2135337223889486062) · [原词出处](https://x.com/Mayz1169/status/2135343077493534724) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135337223889486062)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2135337223889486062) · [原词](https://x.com/Mayz1169/status/2135343077493534724) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135337223889486062) · 首帧
 
 ```text
 Use the provided image strictly as the first frame of the video and the sole reference for character designs, artistic style, scene composition, lighting, color palette, and linework texture. Motion begins immediately at 0.01 seconds. No jump cuts, no borders, no letterboxing, no anticipation sequence, and no standoff. The collision depicted in the first frame happens instantly.
@@ -446,17 +444,13 @@ Then unleash multiple layers of powerful low-frequency explosive rumbles simulta
 No music, no soundtrack, no musical accompaniment. Only immersive environmental audio, physical impacts, energy effects, and precisely timed silence.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133874438185828515"></a>
 
 ## 两种进化形态
 
-[← 画廊](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2133874438185828515) · [▶ 45 秒](https://x.com/Mayz1169/status/2133874438185828515) · [原词出处](https://x.com/Mayz1169/status/2133875181626232883) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133874438185828515)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2133874438185828515) · [原词](https://x.com/Mayz1169/status/2133875181626232883) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133874438185828515) · 首帧
 
 ```text
 The first shot must carry the existing action forward immediately. Ash-Greninja is already airborne on the left, while Mega Lucario is bracing against the ground on the right, gathering power. The cyan arc behind them is a rapidly spinning Water Shuriken. Rain, loose stones, and red maple leaves are already moving at high speed from the very first frame. No opening titles, introductory poses, subtitles, black bars, or changes in aspect ratio.
@@ -564,17 +558,13 @@ No human voices, dialogue, narration, or background music.
 All chapter titles, shot numbers, and timestamps are strictly production instructions and must never appear on screen.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2132838572491452649"></a>
 
 ## 奇幻交锋
 
-[← 画廊](README.md#world) · [@shiyou27700](https://x.com/shiyou27700/status/2132838572491452649) · [▶ 149 秒](https://x.com/shiyou27700/status/2132838572491452649) · [原词出处](https://x.com/shiyou27700/status/2132839117331534232) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132838572491452649)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#world) · [@shiyou27700](https://x.com/shiyou27700/status/2132838572491452649) · [原词](https://x.com/shiyou27700/status/2132839117331534232) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132838572491452649) · 首帧
 
 ```text
 Create a 45-second high-end Japanese hand-drawn 2D anime fantasy gunfight sequence, 24fps, 16:9 widescreen.
@@ -879,17 +869,13 @@ NEGATIVE PROMPT
 3D CGI, photorealism, realistic video game graphics, plastic skin, excessive gradients, thick outlines, artificial frame interpolation, motion capture appearance, stiff animation, robotic movement, floating characters, static image warping, slow repetitive motion, excessive slow motion, constant camera shaking, random camera rotation, excessive motion blur, incoherent spatial continuity, changing faces, changing hairstyles, changing costumes, duplicated characters, additional characters, duplicated objects, deformed hands, extra fingers, distorted anatomy, morphing weapons, incorrect colors, excessive magical effects, decorative magic circles, blood, gore, visible injuries, body impacts, subtitles, text, logos, watermarks.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2132694708182741299"></a>
 
 ## 神社里的神明
 
-[← 画廊](README.md#world) · [@madebycamara](https://x.com/madebycamara/status/2132694708182741299) · [▶ 36 秒](https://x.com/madebycamara/status/2132694708182741299) · [原词出处](https://x.com/madebycamara/status/2132694713048174666) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132694708182741299)
-
-**作者回复**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#world) · [@madebycamara](https://x.com/madebycamara/status/2132694708182741299) · [原词](https://x.com/madebycamara/status/2132694713048174666) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132694708182741299)
 
 ```text
 45 seconds. An original Japanese hand-drawn 2D anime fight sequence from the climactic episode of a dark supernatural action series. The animation quality of a theatrical anime production with an exceptionally talented sakuga team. A devastatingly fast martial arts battle between a mysterious young woman and an ancient god who has never been touched by a human being.
@@ -1097,17 +1083,13 @@ No narration. No subtitles. No text. No logos. No opening sequence. No ending cr
 The entire 45-second sequence should feel like the most memorable fight scene from an original anime film, with a clever supernatural ability, extraordinary physical choreography, an unexpected narrative reversal and a visually unforgettable final payoff.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133182467557433467"></a>
 
 ## 冰洞里的红面具
 
-[← 画廊](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133182467557433467) · [▶ 45 秒](https://x.com/chigua8888ai/status/2133182467557433467) · [原词出处](https://x.com/chigua8888ai/status/2133182596800733583) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133182467557433467)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133182467557433467) · [原词](https://x.com/chigua8888ai/status/2133182596800733583) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133182467557433467)
 
 ```text
 45-second continuous 2D anime action sequence, 16:9, 24 fps. A masked rider on a wooden board escapes a pack of giant wolves down a snowy mountain. Fast cutting, every cut hidden by a foreground wipe. The chase always runs LEFT TO RIGHT.
@@ -1157,17 +1139,13 @@ TIMELINE
 AUDIO: wind, board carving and hissing on snow, heavy wolf breathing and snarls, deep impact thuds, cracking ice, avalanche roar, taiko-and-string percussion building with the chase and cutting to silence at the hang time. No dialogue, no narration.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2134118265291194370"></a>
 
 ## 宫殿广场起火
 
-[← 画廊](README.md#world) · [@HongLei9204](https://x.com/HongLei9204/status/2134118265291194370) · [▶ 45 秒](https://x.com/HongLei9204/status/2134118265291194370) · [原词出处](https://x.com/HongLei9204/status/2134118558879855058) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134118265291194370)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#world) · [@HongLei9204](https://x.com/HongLei9204/status/2134118265291194370) · [原词](https://x.com/HongLei9204/status/2134118558879855058) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134118265291194370) · 首帧
 
 ```text
 顶级高预算 2D 手绘二次元战斗番原画演出（High-budget 2D hand-drawn Japanese anime sakuga），19 镜 1.5 倍极速高压快剪。严格继承首帧的硬朗几何切面构图、粗砺画笔平涂色块、锐利黑墨轮廓线、硬边双色赛璐璐阴影（hard two-tone cel shading）与东方青绿琉璃瓦古宫广场黑烟火光氛围，严禁任何 3D 渲染、写实材质、摄影式运动模糊、光学景深虚化、平滑矢量线与均匀机械补间动画。广场中央严格只有首帧两位角色：白袍短发女剑客（黑短发、米白宽袖束腰长袍、黑阔腿裤、腰间朱红丝带，全程专属冷钢直刃长刀，刀尖永远背离自身指向敌人）与双角黑甲巨汉（高大宽阔、双角漆黑铁面盔、厚重棱角黑板甲，全程专属巨型黑铁重斩刀，刃口永远背离自身指向敌人），远景残破战旗与倒伏兵士剪影保持纯背景不动。全程执行手绘拍数控制（爆发一拍一 on-ones、攻防一拍二 on-twos、蓄力微停一拍三 on-threes），融合极致鱼眼透视（Extreme Foreshortening）、挤压拉伸（Squash and Stretch）、锋利手绘涂抹帧（Smear Frames）、白色速度线、中村方块碎石（Yutapon cubes）与多类高反差 2D 冲击帧（Impact Frames），严禁 360 度连续大环绕。
@@ -1214,17 +1192,13 @@ AUDIO: wind, board carving and hissing on snow, heavy wolf breathing and snarls,
 约束：严格保持首帧 2D 硬边风格化手绘赛璐璐与粗砺画笔质感，绝对禁止 3D 渲染、写实照片感、Unreal Engine 质感、摄影式运动模糊、光学景深虚化、平滑矢量线与均匀机械补间动画；严格保持两位主角外貌服装与武器归属，刀尖与刃口永远背离持械者指向敌人，光效保持锋利几何硬边绝不白屏糊脸，严禁 360 度大环绕，广场战圈严格只有两人无路人介入，全程绝对无背景音乐、无配乐、无对白、无字幕、无水印。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133584593240621210"></a>
 
 ## 最后的太阳
 
-[← 画廊](README.md#world) · [@Kangaikroto](https://x.com/Kangaikroto/status/2133584593240621210) · [▶ 45 秒](https://x.com/Kangaikroto/status/2133584593240621210) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133584593240621210)
-
-**原帖文字**　赛璐璐动画 · 多镜头
+[←](README.md#world) · [@Kangaikroto](https://x.com/Kangaikroto/status/2133584593240621210) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133584593240621210)
 
 ```text
 SHADOW ECLIPSE — THE LAST SUN — 45 seconds, 16:9, 1080p, hand-drawn Japanese 2D theatrical anime supernatural martial arts battle.
@@ -1289,17 +1263,13 @@ NEGATIVE PROMPT
 slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posing, running or shouting without combat, repeated attack loops, floating weightless bodies, heavy shake hiding contact, photorealism, live action, 3D plastic render, existing franchise characters, known costumes or symbols, copied attacks, gore, blood, logo, watermark, subtitles, on-screen text, narration, face change, outfit change, extra limbs, distorted hands
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133030431721398732"></a>
 
 ## 起飞动作
 
-[← 画廊](README.md#world) · [@ai_lifehack55](https://x.com/ai_lifehack55/status/2133030431721398732) · [▶ 45 秒](https://x.com/ai_lifehack55/status/2133030431721398732) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133030431721398732)
-
-**原帖文字**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#world) · [@ai_lifehack55](https://x.com/ai_lifehack55/status/2133030431721398732) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133030431721398732)
 
 ```text
 [DECLARATION]
@@ -1440,17 +1410,13 @@ THEATRICAL ANIME AERIAL DRAMA。総尺45秒、アスペクト比1:1。人が乗�
 字幕なし、文字なし、ロゴなし。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133138718173376674"></a>
 
 ## 冰封婚礼
 
-[← 画廊](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133138718173376674) · [▶ 45 秒](https://x.com/chigua8888ai/status/2133138718173376674) · [原词出处](https://x.com/chigua8888ai/status/2133138893658849467) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133138718173376674)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133138718173376674) · [原词](https://x.com/chigua8888ai/status/2133138893658849467) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133138718173376674) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1522,17 +1488,13 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening action is already at its peak in the very first frame. Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133586175940071470"></a>
 
 ## 霓虹神社
 
-[← 画廊](README.md#world) · [@yourPlugAI](https://x.com/yourPlugAI/status/2133586175940071470) · [▶ 45 秒](https://x.com/yourPlugAI/status/2133586175940071470) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133586175940071470)
-
-**原帖文字**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#world) · [@yourPlugAI](https://x.com/yourPlugAI/status/2133586175940071470) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133586175940071470) · 首帧
 
 ```text
 [ENGINE DIRECTIVE]
@@ -1601,17 +1563,13 @@ Generate a continuous, unbroken 45-second high-octane 2D anime rooftop duel in 1
 - SOUND: Gentle sunlit mist breeze, soft crackling embers, steady quiet breathing as the final frame locks cleanly at 00:45.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2132953602885124531"></a>
 
 ## 闪电穿过玻璃森林
 
-[← 画廊](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132953602885124531) · [▶ 30 秒](https://x.com/chigua8888ai/status/2132953602885124531) · [原词出处](https://x.com/chigua8888ai/status/2132953790349492649) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132953602885124531)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132953602885124531) · [原词](https://x.com/chigua8888ai/status/2132953790349492649) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132953602885124531) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1683,17 +1641,13 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133165305426001960"></a>
 
 ## 万物化沙
 
-[← 画廊](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133165305426001960) · [▶ 30 秒](https://x.com/chigua8888ai/status/2133165305426001960) · [原词出处](https://x.com/chigua8888ai/status/2133165458081878062) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133165305426001960)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133165305426001960) · [原词](https://x.com/chigua8888ai/status/2133165458081878062) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133165305426001960) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1763,17 +1717,13 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133218093677834297"></a>
 
 ## 金光与活水
 
-[← 画廊](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133218093677834297) · [▶ 30 秒](https://x.com/chigua8888ai/status/2133218093677834297) · [原词出处](https://x.com/chigua8888ai/status/2133218254852431874) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133218093677834297)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133218093677834297) · [原词](https://x.com/chigua8888ai/status/2133218254852431874) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133218093677834297) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -1843,17 +1793,13 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133759096478376198"></a>
 
 ## 鬼族少年
 
-[← 画廊](README.md#world) · [@tsukasa_i_140](https://x.com/tsukasa_i_140/status/2133759096478376198) · [▶ 46 秒](https://x.com/tsukasa_i_140/status/2133759096478376198) · [原词 1](https://x.com/tsukasa_i_140/status/2133759932063416364) · [原词 2](https://x.com/tsukasa_i_140/status/2133760383001440593) · [原词 3](https://x.com/tsukasa_i_140/status/2133760693526757735) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133759096478376198)
-
-**分段回复**　赛璐璐动画 · 对白
+[←](README.md#world) · [@tsukasa_i_140](https://x.com/tsukasa_i_140/status/2133759096478376198) · [原词 1](https://x.com/tsukasa_i_140/status/2133759932063416364) [原词 2](https://x.com/tsukasa_i_140/status/2133760383001440593) [原词 3](https://x.com/tsukasa_i_140/status/2133760693526757735) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133759096478376198)
 
 ```text
 『鬼の子』劇場手描きセルアニメの決戦、16:9、45秒。0〜0.50秒のみ画像1を静止無音の設定資料として表示。0.50秒で全画面の本編に切り替える。左上が谷、右上は朝霧の霊刀と白鞘、その下は影喰。左下の四面は晴一人、右下は迦具土一人。同じ顔、体格、装束を貫く。透けるように細い色線、濃淡の鋭いセル塗り、筆の跡が見える水彩の山肌、緻密な手描きの水と火と墨。全編屋外。人物はこの二人だけ。文字、回想、流血なし。
@@ -1892,17 +1838,13 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 【22】41.75〜45秒 巻き上がった水が雨になり降り戻る。浅瀬に膝をついた迦具土の横顔から水に沈んだ拳へ。握りしめた指が一本ずつほどけ、そこに朝日が差す。掌の脇の水鏡に橙の鬼灯が揺れる。奥の晴の背へ焦点を送り肩が静かに落ちる。さらに奥に三つの灯が残る。雨の余韻。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133541561375817912"></a>
 
 ## 怪兽混战
 
-[← 画廊](README.md#world) · [@Yun_HDY](https://x.com/Yun_HDY/status/2133541561375817912) · [▶ 45 秒](https://x.com/Yun_HDY/status/2133541561375817912) · [原词出处](https://x.com/Yun_HDY/status/2133541565742428224) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133541561375817912)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#world) · [@Yun_HDY](https://x.com/Yun_HDY/status/2133541561375817912) · [原词](https://x.com/Yun_HDY/status/2133541565742428224) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133541561375817912) · 首帧
 
 ```text
 MONSTER RUMBLE — 45-second original hand-drawn 2D action animation. Animate the illustrated choreography as a single immersive full-screen 16:9 fight. The Start frame storyboard contains 36 sequential poses for 00–22s. The End frame storyboard contains 36 sequential poses for 22–45s. Read each sheet left to right, six columns and six rows. Treat all 72 drawings as animation key poses. Expand each pose into an individual full-screen world with fluid connecting action. Begin immediately in close combat and finish in a distant view of the devastated arena.
@@ -1935,17 +1877,13 @@ Quiet breathing. Brutus opens his left hand to repeat the earlier catch. Kai low
 sharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling rubble, breath, sudden quiet and thunderous final impact.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2132850668272808276"></a>
 
 ## 群山上的空战
 
-[← 画廊](README.md#world) · [@zhouluobo](https://x.com/zhouluobo/status/2132850668272808276) · [▶ 作品](https://x.com/zhouluobo/status/2132850668272808276) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132850668272808276)
-
-**原帖文字**　赛璐璐动画 · 对白
+[←](README.md#world) · [@zhouluobo](https://x.com/zhouluobo/status/2132850668272808276) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132850668272808276)
 
 ```text
 纯2D手绘日本剧场版动作动画赛璐珞动画。粗细变化鲜明的黑色墨线，线条富有动感，清晰的两层哑光赛璐珞阴影，富有表现力的残影帧，立体透视中旋转的棱角分明的实心土块与碎屑。严格禁止3D CGI、分屏、漫画边框、文字、字母、数字、对话框、字幕、标志或水印。
@@ -1977,17 +1915,13 @@ sharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling
 原生立体声。严格禁止对白、口型同步、无意义的人声、旁白或歌词。激烈的高节奏管弦乐弦乐、急促的铜管固定音型，以及雷鸣般的打击乐。将清脆的高压气体喷射声（PSSHT）、绷紧缆绳的固定声（KLANK）和刀刃掠过双耳的呼啸声左右声像移动。巨兽发出深沉的非语言吼叫。16.0秒时，音乐、音效和环境声瞬间切断。从16.0秒到17.6秒，保持整整1.6秒的真正声学真空，音量至少比此前的疾速声响低20分贝。没有音乐，没有心跳，没有渐强音，只有一声清脆的金属KLANK。17.6秒时，一声干脆的刀刃抽击声。将巨大的居中冲击轰鸣声和失明巨兽的吼叫延迟0.35秒，至17.95秒。弦乐从21.5秒起重新涌起，持续至38.0秒。28.5秒时，震撼大地的撞击声带来超低音。38.0秒时，配乐完全停止。从38.0秒到45.0秒，只有风声、嘶嘶的蒸汽声和一声清脆的钢刀共鸣。骤然切断。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133484432484888945"></a>
 
 ## 微缩战士
 
-[← 画廊](README.md#world) · [@liyue_ai](https://x.com/liyue_ai/status/2133484432484888945) · [▶ 45 秒](https://x.com/liyue_ai/status/2133484432484888945) · [原词出处](https://x.com/liyue_ai/status/2133484436008337513) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133484432484888945)
-
-**作者回复**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#world) · [@liyue_ai](https://x.com/liyue_ai/status/2133484432484888945) · [原词](https://x.com/liyue_ai/status/2133484436008337513) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133484432484888945)
 
 ```text
 【核心风格与作画规格】
@@ -2022,23 +1956,17 @@ sharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling
 中文台词清晰干脆、情绪反差拉满：小武士热血激昂的中文配音“大胆巨兽，休碰吾之宝剑！”与“秘技——疾风挠痒流！”，搭配黑猫呆萌清脆的“喵？”以及极具喜剧爆发力的“阿——嚏！！！”。原生音效层次鲜明：桌面震动的低频巨响、机械键盘清脆连串的咔嗒敲击声、铅笔滚动与塑料尺子“嗡——”的弹射颤音、热血高速破风声、毛笔轻扫鼻尖搞笑的“沙沙”微响，以及结尾纸张漫天飘落的沙沙声；配乐前段为极具史诗压迫感的日式太鼓与三味线摇滚，在猫叫和喷嚏瞬间戛然而止制造喜剧留白，结尾转为豪迈又略带搞笑的英雄凯旋弦乐。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2134284515883483352"></a>
 
 ## 陨坑日落
 
-[← 画廊](README.md#world) · [@zhurichmond](https://x.com/zhurichmond/status/2134284515883483352) · [▶ 30 秒](https://x.com/zhurichmond/status/2134284515883483352) · [原词出处](https://x.com/zhurichmond/status/2134284867903123584) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2134284515883483352)
-
-**作者回复**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#world) · [@zhurichmond](https://x.com/zhurichmond/status/2134284515883483352) · [原词](https://x.com/zhurichmond/status/2134284867903123584) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2134284515883483352)
 
 ```text
 30秒，16:9横屏，24fps，13镜，无对白、旁白、字幕和水印。沿用参考图的二维手绘动画质感，深色压感墨线、两阶硬边阴影、水粉废墟背景，夕阳从灰蓝云层下缘透出，给人物勾出窄金边。取下方对峙场景铺满全屏，保留画左伸入上栏的完整金发头部和飘带，上栏其余区域延展为连续天空。上排从左到右仅供核对红衣少年、黑袍男子、卷轴与黑棒及双眼细节、环形深坑地形，设定格和边框不入镜。红衣少年保持金色横瞳、橙色眼影、红色黑焰纹披风和背后横绑的卷轴。黑袍男子保持橙色短发、淡紫色同心圆双眼、面部金属饰件和黑底红云长袍。全程保持少年在左、男子在右的交战轴线，远处岩壁头像和近处断梁交代方位。0–2秒，沿初始全景缓推。少年背对镜头，脸朝左，一粒碎石从他垂下的拳头旁向上飘。他松开手指，回头望向右侧高岩上的男子，肩膀随后转正，披风被风吹向画右。只听布料翻动。2–4秒，贴地侧拍。少年右脚猛蹬，脚下岩面裂开，身体压低向右掠过断梁，披风被速度甩向身后。镜头追到高岩边缘突然停住，让他冲进男子掌前。4–7秒，男子右手从胸前翻向外，五指张开。空气像弧形玻璃一样扭曲，瓦片从右向左依次翻起。少年交叉双臂，袖口先被压紧，接着双脚离地，整个人向左倒飞。低频闷响晚于第一片瓦翻起。7–10秒，侧向跟拍。少年撞断木墙，空中收腹翻身，右掌撑地，双脚落下犁出两条沟。镜头跟着他一起刹停，披风越过肩头又落下。10–12秒，近景对焦高岩边缘。男子放下右手，悬石落地，清脆地弹了两下。焦点移到前景少年的金色眼睛，他盯住那只落下的手，嘴角微扬。12–15秒，少年在胸前交叠双手，白烟短促散开，身旁仅出现一个相同的分身。分身踩弯斜梁借力跃起，本体贴地从梁下穿过。两道红影上下分离，男子抬眼追向高处，太鼓从这一拍进入。15–17秒，仰拍分身翻身劈腿。男子右手抽出黑棒横架，棒身接住小腿，手腕向外一拨，分身在半空散成白烟。镜头顺着男子下移的视线俯冲，露出岩沿下方的本体，此后场中只剩两人。17–19秒，少年左脚踏上岩沿，转髋送肩，右拳自下向前打出。男子向后仰头，拳峰擦着脸前的空气掠过。镜头转到双人侧面，拳与脸之间露出一线亮天空。19–21秒，全片唯一一次慢镜。机位稳住，拳峰与脸颊始终隔着约一掌宽。男子眼神刚放松，空隙里三粒沙尘突然向右弹射，紧接着脸颊被无形压力压出浅凹，橙发向右掀起。他睁大双眼。撤去音乐和风声，只留两声心跳。21–23秒，第二声心跳落下立刻恢复全速。两帧黑白剪影保留拳脸间的亮缝，重音落在男子头部被推向右侧的瞬间。肩、腰、双脚依次被带离岩面，黑棒从右手脱落，向左上方翻飞。少年拳势走完，左脚仍钉在岩沿。23–26秒，向右急甩追上男子。他擦过绿瓦屋顶，瓦片成排掀起，后背撞上岩壁。裂纹先从落点扩散，大块岩石随后翻落，尘浪最后才遮住黑袍。鼓声随落石骤停。26–28秒，切回少年背后的全景。远处缺了一角的绿瓦屋顶与开裂岩壁仍在。少年缓缓松拳，黑棒翻落，斜插进脚边松土，细长的金属颤音逐渐减弱。28–30秒，贴地特写。黑棒刚刚停稳，旁边一粒碎石却逆着落尘缓缓升起。焦点从石子移向远处岩壁裂口，尘幕后露出一只睁开的淡紫色同心圆眼睛。开场的低频风压声再次响起，画面切黑，声音同时截断。
 ```
-
-[↑ 返回奇幻与冒险](README.md#world)
 
 ---
 
@@ -2046,9 +1974,7 @@ sharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling
 
 ## 翡翠色的竹海
 
-[← 画廊](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132833585975669019) · [▶ 30 秒](https://x.com/Mayz1169/status/2132833585975669019) · [原词出处](https://x.com/Mayz1169/status/2132834230661210316) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132833585975669019)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132833585975669019) · [原词](https://x.com/Mayz1169/status/2132834230661210316) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132833585975669019) · 首帧
 
 ```text
 2D hand-drawn Japanese anime feature-film style. Characters drawn with fine sketchy graphite-like hatching inside cloth folds and hair (many thin parallel pencil strokes, slightly rough, visible construction lines), soft blush on cheeks, flat cel colours. Backgrounds are hyper-detailed painterly gouache: dense bamboo leaves, ferns and moss rendered stroke by stroke, almost tactile. Saturated jade and emerald greens dominate, drifting white mist is the second colour, the only accent is vermilion orange (#E64B22). During the fastest motion, frames break into smear frames where the figure and the bamboo dissolve into flat painted leaf-shaped brush patches; speed-line motion blur streaks. The heaviest hits become a full-frame black-and-white manga ink-splash impact frame with radial speed lines. Shallow depth-of-field close-ups with soft bokeh. Rapid editing: about 35 cuts in the first 20 seconds (0.4-1.2s each): extreme close-ups of blades, sandals and gripping hands, low shots skimming the ground, high overhead wides with the hero tiny. Then pacing slows to long held close-ups and slow push-ins, and the light drains from bright noon to deep teal darkness.
@@ -2074,17 +2000,13 @@ BOSS: a colossal ink serpent hidden in the bamboo sea; only its eye is ever seen
 Same character designs in every shot. No gore, no blood (enemies burst into ink only). No text, no subtitles, no logo, no watermark.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2132758545770680358"></a>
 
 ## 红色雷鸣
 
-[← 画廊](README.md#world) · [@Artedeingenio](https://x.com/Artedeingenio/status/2132758545770680358) · [▶ 作品](https://x.com/Artedeingenio/status/2132758545770680358) · [原词出处](https://x.com/Artedeingenio/status/2132758548606078996) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132758545770680358)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#world) · [@Artedeingenio](https://x.com/Artedeingenio/status/2132758545770680358) · [原词](https://x.com/Artedeingenio/status/2132758548606078996) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132758545770680358)
 
 ```text
 TITLE: CRIMSON THUNDER
@@ -2126,17 +2048,13 @@ AUDIO:
 Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cinematic Japanese percussion and orchestral action music synchronized with the choreography.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2132829918279159961"></a>
 
 ## 青铜巨人
 
-[← 画廊](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132829918279159961) · [▶ 45 秒](https://x.com/Mayz1169/status/2132829918279159961) · [原词出处](https://x.com/Mayz1169/status/2132830264904826992) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132829918279159961)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 多镜头
+[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132829918279159961) · [原词](https://x.com/Mayz1169/status/2132830264904826992) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132829918279159961) · 首帧
 
 ```text
 2D hand-drawn Japanese anime feature-film fight sequence. Flat cel shading with clean, confident ink lines of varying weight; painterly gouache backgrounds of a vast grassland with bright lime yellow-green grass and drifting cloud shadows. Cinematic TV-anime action editing: hard cuts every 1-2 seconds during the fighting, but deliberate stillness before the big moments. Smear frames, speed lines, flying grass blades and dirt chunks. All effects are drawn as flat 2D animation: the swordswoman's power is razor-thin golden sword light; the giant's power is glowing molten-orange cracks.
@@ -2162,17 +2080,13 @@ GIANT: an ancient colossal bronze guardian statue six metres tall, green patina 
 No text, no subtitles, no logos, no watermark. Keep both character designs and colors consistent in every shot. The giant is bronze and stone: no blood, no gore.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133448289572069824"></a>
 
 ## 远古形态回归
 
-[← 画廊](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2133448289572069824) · [▶ 36 秒](https://x.com/Mayz1169/status/2133448289572069824) · [原词出处](https://x.com/Mayz1169/status/2133472267665653979) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133448289572069824)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2133448289572069824) · [原词](https://x.com/Mayz1169/status/2133472267665653979) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133448289572069824)
 
 ```text
 Groudon vs. Kyogre | Primal Reversion. A 36-second epic Japanese anime battle trailer, theatrical-film quality: cel-shaded 2.5D anime rendering with painterly backgrounds, bold ink-stroke impact lines, sakuga-style hand-drawn effects animation, heavy volumetric light, film grain. Rapid cutting, every cut lands on an impact. Two colossal legendary Pokémon, Groudon (massive red continent titan, grey-white armored plates and claws, glowing yellow eyes) and Kyogre (gigantic deep-blue whale-like sea titan, red line markings, huge white-tipped pectoral fins, glowing yellow eyes), fight over a stormy volcanic ocean archipelago at night. Colour clash: molten orange-red vs. electric ocean blue. No blood, no gore. No text on screen.
@@ -2200,17 +2114,13 @@ Groudon vs. Kyogre | Primal Reversion. A 36-second epic Japanese anime battle tr
 Sound: epic orchestral trailer score with heavy taiko and sub-bass hits on every impact, roars, lava rumble, crashing waves, thunder; biggest hit at the final clash.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133842640332616105"></a>
 
 ## 机器猫的异界对决
 
-[← 画廊](README.md#world) · [@pound75423](https://x.com/pound75423/status/2133842640332616105) · [▶ 45 秒](https://x.com/pound75423/status/2133842640332616105) · [原词出处](https://x.com/pound75423/status/2133842643897704671) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133842640332616105)
-
-**作者回复**　赛璐璐动画 · 对白
+[←](README.md#world) · [@pound75423](https://x.com/pound75423/status/2133842640332616105) · [原词](https://x.com/pound75423/status/2133842643897704671) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133842640332616105)
 
 ```text
 【主體】
@@ -2257,17 +2167,13 @@ BGM：開場用輕快管弦樂加日式鼓點，中段轉成滑稽，追逐時�
 6. 不要血、字幕、浮水印。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2135949639807385846"></a>
 
 ## 雷暴山闪电
 
-[← 画廊](README.md#world) · [@robazem](https://x.com/robazem/status/2135949639807385846) · [▶ 12 秒](https://x.com/robazem/status/2135949639807385846) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135949639807385846)
-
-**原帖文字**　赛璐璐动画 · 对白 · 多镜头
+[←](README.md#short) · [@robazem](https://x.com/robazem/status/2135949639807385846) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135949639807385846)
 
 ```text
 12 seconds | 30 FPS | 16:9
@@ -2294,17 +2200,13 @@ Lock the camera. The round sphere tears through the clouds straight at us. One w
 RESTRICTIONS: Electro alone. No pauses, slow motion, beam, fade to black, dialogue, music or text.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2135214911714447830"></a>
 
 ## 镜面盐湖
 
-[← 画廊](README.md#world) · [@ito1217yo](https://x.com/ito1217yo/status/2135214911714447830) · [▶ 30 秒](https://x.com/ito1217yo/status/2135214911714447830) · [原词出处](https://x.com/ito1217yo/status/2135214914537173466) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135214911714447830)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#world) · [@ito1217yo](https://x.com/ito1217yo/status/2135214911714447830) · [原词](https://x.com/ito1217yo/status/2135214914537173466) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2135214911714447830)
 
 ```text
 【共通スタイル】
@@ -2344,17 +2246,13 @@ RESTRICTIONS: Electro alone. No pauses, slow motion, beam, fade to black, dialog
 雷鳴、電撃、磁力の轟音、鋼鉄の破砕音、風切り音。命中に合わせて重低音を響かせる。オーケストラ、合唱、和太鼓で盛り上げ、最後は太鼓の一撃と液体金属の響き、遠ざかる風の音で締める。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133224033013596546"></a>
 
 ## 午夜神社
 
-[← 画廊](README.md#world) · [@xueyu1125](https://x.com/xueyu1125/status/2133224033013596546) · [▶ 30 秒](https://x.com/xueyu1125/status/2133224033013596546) · [原词出处](https://x.com/xueyu1125/status/2133224172096745481) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133224033013596546)
-
-**作者回复**　赛璐璐动画 · 首帧参考 · 对白
+[←](README.md#world) · [@xueyu1125](https://x.com/xueyu1125/status/2133224033013596546) · [原词](https://x.com/xueyu1125/status/2133224172096745481) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133224033013596546) · 首帧
 
 ```text
 日式二维赛璐璐动画，冷蓝雨夜神社，黑紫墨焰与金色火星，快慢交替，保持脸型、服饰和太刀轮廓一致。无对白、字幕、配乐，保留雨声与战斗音效。以 「参考图」为首帧，武士黑发红带白羽织，巨兽银鬃黑甲双角。
@@ -2366,17 +2264,13 @@ RESTRICTIONS: Electro alone. No pauses, slow motion, beam, fade to black, dialog
 28–30秒，切至武士背影，收刀入鞘的清脆声响起，身后巨兽化为漫天紫色光粒，红发带飘起，切黑。
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2132638873675354459"></a>
 
 ## 水淹神殿里的魔法
 
-[← 画廊](README.md#world) · [@openart_ai](https://x.com/openart_ai/status/2132638873675354459) · [▶ 45 秒](https://x.com/openart_ai/status/2132638873675354459) · [原词出处](https://x.com/openart_ai/status/2132638875554308120) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132638873675354459)
-
-**作者回复**　赛璐璐动画 · 多镜头
+[←](README.md#world) · [@openart_ai](https://x.com/openart_ai/status/2132638873675354459) · [原词](https://x.com/openart_ai/status/2132638875554308120) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132638873675354459)
 
 ```text
 Transform the manga reference into a cinematic, full-color Japanese action anime with expressive frame-by-frame animation, dynamic camera movements, detailed cel shading, dramatic lighting and physically convincing water effects.
@@ -2389,17 +2283,13 @@ Maintain identical characters throughout. Deep indigo nighttime atmosphere, warm
 Cinematic sound effects, rain, electricity, rushing water and one deep temple bell. No dialogue, music, subtitles or text.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
 ---
 
 <a id="p-2133532670135013536"></a>
 
 ## 元素对撞
 
-[← 画廊](README.md#world) · [@dewisdom_](https://x.com/dewisdom_/status/2133532670135013536) · [▶ 45 秒](https://x.com/dewisdom_/status/2133532670135013536) · [原词出处](https://x.com/dewisdom_/status/2133532670973948162) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133532670135013536)
-
-**作者回复**　赛璐璐动画 · 首帧参考
+[←](README.md#world) · [@dewisdom_](https://x.com/dewisdom_/status/2133532670135013536) · [原词](https://x.com/dewisdom_/status/2133532670973948162) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133532670135013536) · 首帧
 
 ```text
 A 45 second 2D anime elemental duel in premium sakuga style: sharp line art, cel shading, smooth fluid high frame rate animation, smear frames, speed lines, impact frames. Nonstop, high intensity combat from the first frame to the last, no pauses.
@@ -2415,8 +2305,4 @@ The veteran pulls a tidal wave up from the canyon, and the camera runs beside th
 Sound: thunder, crackling electricity, rushing water, ringing steel, explosions, intense taiko drums. No dialogue, no text.
 ```
 
-[↑ 返回奇幻与冒险](README.md#world)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

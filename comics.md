@@ -1,14 +1,12 @@
-# Kling 4.5 Preview · 漫画与复古
+# Kling 4.5 · 漫画与复古
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2135766597512151057"></a>
 
 ## 暮色中的牧羊犬
 
-[← 画廊](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2135766597512151057) · [▶ 60 秒](https://x.com/abulu8/status/2135766597512151057) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2135766597512151057)
-
-**原帖文字**　复古动画 · 对白 · 多镜头
+[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2135766597512151057) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2135766597512151057)
 
 ```text
 **KANGAL: The Lane at Dusk**
@@ -118,17 +116,13 @@ Hand-drawn 2D late-2000s TV anime. Thin clean outlines, flat muted colours, simp
 No music, no score, no BGM. Ambience: crickets, distant crows, a faint sodium-lamp buzz that ticks on, and a far-off temple street murmur. Effects: chalk hiss, bangle clinks, bicycle freewheel and chain, tiffin carrier knocks, rubber chappals on damp earth, a coin clink, jasmine rustles and one brass bell ring. Close and intimate on the hands and faces, distant on the lane and the crows. There are no voices.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132764677231038733"></a>
 
 ## 律动中的城市
 
-[← 画廊](README.md#manga) · [@lansenai](https://x.com/lansenai/status/2132764677231038733) · [▶ 45 秒](https://x.com/lansenai/status/2132764677231038733) · [原词出处](https://x.com/lansenai/status/2132764681295266070) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132764677231038733)
-
-**作者回复**　漫画分格 · 首帧参考 · 多镜头
+[←](README.md#manga) · [@lansenai](https://x.com/lansenai/status/2132764677231038733) · [原词](https://x.com/lansenai/status/2132764681295266070) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132764677231038733) · 首帧
 
 ```text
 一、核心生成任务
@@ -402,17 +396,13 @@ Jazz Funk式交叉步。
 极致富有音乐性。
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2134796129053397277"></a>
 
 ## 与巴哥犬打拳
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134796129053397277) · [▶ 30 秒](https://x.com/chigua8888ai/status/2134796129053397277) · [原词出处](https://x.com/chigua8888ai/status/2134796299874841026) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2134796129053397277)
-
-**作者回复**　平面卡通
+[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134796129053397277) · [原词](https://x.com/chigua8888ai/status/2134796299874841026) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2134796129053397277)
 
 ```text
 嚴格以提供的圖片作為動畫第一幀與唯一角色造型參考，30秒，16:9橫幅，15個連續動態鏡頭。高爆發力的二維手繪格鬥動畫，融合荒誕肢體喜劇、極端卡通物理、誇張魚眼透視、瘋狂彈性形變與高速近身格鬥。
@@ -666,17 +656,13 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 無對白，無旁白，無字幕，無文字，無慢動作濫用，無血液，無傷口，全程荒誕卡通格鬥喜劇。
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132988638179029061"></a>
 
 ## 爵士列车
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132988638179029061) · [▶ 20 秒](https://x.com/chigua8888ai/status/2132988638179029061) · [原词出处](https://x.com/chigua8888ai/status/2132988947659985151) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132988638179029061)
-
-**作者回复**　平面卡通 · 首帧参考 · 多镜头
+[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132988638179029061) · [原词](https://x.com/chigua8888ai/status/2132988947659985151) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132988638179029061) · 首帧
 
 ```text
 TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph poles under a white sky. The train is alive: the locomotive at its front has two round eyes in its headlamps and puffs smoke rings; its wheels stretch into ovals as they roll; the three boxcars behind it hump up and down one after another like a caterpillar. Far ahead on screen-right stands a flat-topped rock with a small black tunnel mouth.
@@ -718,17 +704,13 @@ SOUND: a fast hot-jazz dance band of 1930 — clarinet, muted trumpet, banjo, tu
 KEEP: black-and-white rubber-hose cartoon look in every shot, no colour, no 3D; everything bobs in time, two bounces per second; GOAT the same in every shot: white, striped cap, one-button overalls, white gloves, pie-cut eyes; exactly three WOLVES until 6.0 s, two until 10.0 s, one until 17.0 s, none after; GOAT is flat from 13.0 s to 18.5 s and round again after; the train always runs toward screen-right; GOAT on the right, WOLVES on the left; one IMPACT FRAME only, at 10.0 s; no centred compositions; 9 shots, 8 hard cuts, and no other shots; no subtitles, no title cards, no text on screen, no readable lettering.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133202525713310067"></a>
 
 ## 漫画格漏水
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133202525713310067) · [▶ 45 秒](https://x.com/chigua8888ai/status/2133202525713310067) · [原词出处](https://x.com/chigua8888ai/status/2133202708538794063) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133202525713310067)
-
-**作者回复**　漫画分格 · 首帧参考 · 对白
+[←](README.md#picks) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133202525713310067) · [原词](https://x.com/chigua8888ai/status/2133202708538794063) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133202525713310067) · 首帧
 
 ```text
 SCENE CONTEXT
@@ -798,17 +780,13 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening action is already at its peak in the very first frame. Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132971121226236309"></a>
 
 ## 从琴键切到吉他弦
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132971121226236309) · [▶ 10 秒](https://x.com/chigua8888ai/status/2132971121226236309) · [原词出处](https://x.com/chigua8888ai/status/2132971271508079072) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2132971121226236309)
-
-**作者回复**　复古动画
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132971121226236309) · [原词](https://x.com/chigua8888ai/status/2132971271508079072) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2132971121226236309)
 
 ```text
 A ten-second music video in early-2000s Japanese anime style, drawn entirely in 2D. Four sharply edited shots: keyboard performance, a bedroom phone call, an explosive guitar jump and a shopping-cart ride.
@@ -878,17 +856,13 @@ Strong Panavision-style anamorphic rendering in the composite: conspicuous uneve
 Maintain consistent character construction, deliberate line weight and coherent optical behavior. No glossy 3D surfaces, photorealistic skin or airbrushed character rendering.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133897607651242323"></a>
 
 ## 外星人上学
 
-[← 画廊](README.md#manga) · [@craftian_keskin](https://x.com/craftian_keskin/status/2133897607651242323) · [▶ 45 秒](https://x.com/craftian_keskin/status/2133897607651242323) · [原词出处](https://x.com/craftian_keskin/status/2133897612256305512) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133897607651242323)
-
-**作者回复**　复古动画 · 首帧参考 · 多镜头
+[←](README.md#manga) · [@craftian_keskin](https://x.com/craftian_keskin/status/2133897607651242323) · [原词](https://x.com/craftian_keskin/status/2133897612256305512) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133897607651242323) · 首帧
 
 ```text
 heartwarming, humorous 2D animated short film about a young boy and his gigantic, adorable alien creature attending school together. Start with the exact attached reference image as the opening frame.
@@ -1028,17 +1002,13 @@ No spoken dialogue, no narration, no subtitles, no logos or watermarks.
 The emotional progression should be urgency, surprise, fear, comedy, acceptance, friendship and happiness. Make every scene visually engaging, adorable and expressive, with no unnecessary pauses. Maintain the exact hand-drawn 2D animation aesthetic of the reference image throughout the entire 45-second film.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133886894555779500"></a>
 
 ## 复古太空追逐
 
-[← 画廊](README.md#manga) · [@TopviewAIhq](https://x.com/TopviewAIhq/status/2133886894555779500) · [▶ 45 秒](https://x.com/TopviewAIhq/status/2133886894555779500) · [原词出处](https://x.com/TopviewAIhq/status/2133887035614371859) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133886894555779500)
-
-**作者回复**　复古动画 · 首帧参考 · 多镜头
+[←](README.md#manga) · [@TopviewAIhq](https://x.com/TopviewAIhq/status/2133886894555779500) · [原词](https://x.com/TopviewAIhq/status/2133887035614371859) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133886894555779500) · 首帧
 
 ```text
 A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the cockpit, setting up a closing payoff planted in the opening second. No subtitles, no title cards, no dialogue. Keep the sense of speed and spatial clarity razor-sharp—strictly hand-drawn 2D animation, zero 3D game rendering or photorealistic CGI.
@@ -1066,17 +1036,13 @@ The sole protagonist is an adult female pilot with short, curly black hair, wear
 Audio: a tight, driving string score, close-up cockpit resonance, metallic cable strands snapping under tension, and crystalline ice shattering—dropping to dead silence for half a beat as they shoot through the tunnel, ending on nothing but her quiet breathing.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132747960882807076"></a>
 
 ## 八角笼比赛
 
-[← 画廊](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · [▶ 作品](https://x.com/MANISH1027512/status/2132747960882807076) · [原词出处](https://x.com/MANISH1027512/status/2132747963575533665) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132747960882807076)
-
-**作者回复**　漫画分格 · 首帧参考 · 对白
+[←](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · [原词](https://x.com/MANISH1027512/status/2132747963575533665) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132747960882807076) · 首帧
 
 ```text
 45秒，9:16。成年职业选手的精彩综合格斗表演赛，二维彩色剧画体育动画，精准可控的竞技动作，干净利落。沿用首尾原画的两名原创选手、墨线、冷白顶光、暗红弹性地垫、八角围网与软包立柱。两人各自穿完整的专业运动服，手臂护具与护腿清楚。广角镜头贴近拳脚，放大迎面扑来的拳套和护腿，镜头从交错的护臂间穿过，顺着出招方向切换机位。侧闪抢位，格挡后立即突进，反击在对手收招前插入。关键碰撞处闪过一两帧朱红与青白的干刷墨迹，随即恢复原画质感。全片只有这两位选手。
@@ -1112,17 +1078,13 @@ Audio: a tight, driving string score, close-up cockpit resonance, metallic cable
 声音只有现场干脆的护具交击、破风、急停摩擦、呼气、网响。无音乐、对白、字幕、标志、游戏界面。禁止慢镜、长停顿、轮流单发、重置起手、固定侧面远景、整屏闪光、人物融合。No music. Full speed throughout.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133187686122799361"></a>
 
 ## 硫黄色的天空
 
-[← 画廊](README.md#manga) · [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC/status/2133187686122799361) · [▶ 45 秒](https://x.com/NigelWatsonTFTC/status/2133187686122799361) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133187686122799361)
-
-**原帖文字**　漫画分格 · 对白 · 多镜头
+[←](README.md#manga) · [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC/status/2133187686122799361) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133187686122799361)
 
 ```text
 STYLE & VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cross-hatched shadows, raw brushwork textures, toxic sulfuric-yellow backlit sky, crimson mist, and splatter accents of the starting frame. Blend tactile comic-book cel shading with explosive Madhouse Studio Sakuga choreography, violent smear frames, severe fisheye perspective distortion, and stark black-and-white / burnt-amber impact frames. Relentless 3D-space camera movement with zero static holds. No on-screen text, no captions, no subtitles.
@@ -1151,17 +1113,13 @@ AUDIO & SOUND DESIGN:
 Howling wasteland gales and the slow, wet drip of blood hitting stone; a bone-rattling sub-bass tectonic rumble as the monoliths crack; crisp leather creaking and the heavy metallic screech of a massive notched blade; crunching bone, roaring distortion, and violent slashes; dark industrial cello drones and pounding war drums swelling relentlessly toward a deafening thunderclap and abrupt silence on the final flash.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2135932980594110950"></a>
 
 ## 城市广场的闪电
 
-[← 画廊](README.md#manga) · [@aehyok](https://x.com/aehyok/status/2135932980594110950) · [▶ 45 秒](https://x.com/aehyok/status/2135932980594110950) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2135932980594110950)
-
-**原帖文字**　漫画分格 · 首帧参考 · 对白
+[←](README.md#manga) · [@aehyok](https://x.com/aehyok/status/2135932980594110950) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2135932980594110950) · 首帧
 
 ```text
 SOUND. 无音乐，无对白。CBD广场正午环境声与远处车流。推进器轰鸣、金属拳砸碎花岗岩、加特林等离子连射、玻璃幕墙整面崩落、电弧噼啪、巨兽低吼与岩石崩裂。第9镜雷柱落下前一瞬全部声音抽空，只剩心跳一拍，随后巨响。结尾只剩风声与碎石滚落。
@@ -1197,17 +1155,13 @@ TALK. 无对白，无字幕，无文字。
 避免：角色分身、同一角色重复出现、冲错方向、变脸、换装、多余肢体、手指畸形、人物融合、穿模、推进器火焰穿过人物、血迹、3D塑料感、真人摄影风格、Q版、夜晚、阴天、下雨、路人、水印。
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133951528029639024"></a>
 
 ## 折纸青蛙
 
-[← 画廊](README.md#manga) · [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) · [▶ 15 秒](https://x.com/Bert45492176/status/2133951528029639024) · [原词出处](https://x.com/Bert45492176/status/2133951689770295442) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2133951528029639024)
-
-**作者回复**　平面卡通 · 对白 · 多镜头
+[←](README.md#short) · [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) · [原词](https://x.com/Bert45492176/status/2133951689770295442) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2133951528029639024)
 
 ```text
 生成一段15秒的高品质二维手绘荒诞喜剧动画，主题为《奶蛙瘦了》，16:9横屏，24fps。
@@ -1383,17 +1337,13 @@ TALK. 无对白，无字幕，无文字。
 奶蛙的变瘦过程采用夸张的卡通物理规律，最终变成纸片，滑稽、荒诞而富有讽刺意味，避免恐怖和病态写实效果。
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132824611330961606"></a>
 
 ## 大都市追逐
 
-[← 画廊](README.md#manga) · [@ZanyToTheMax](https://x.com/ZanyToTheMax/status/2132824611330961606) · [▶ 25 秒](https://x.com/ZanyToTheMax/status/2132824611330961606) · [原词出处](https://x.com/ZanyToTheMax/status/2132825655192510968) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2132824611330961606)
-
-**作者回复**　复古动画 · 多镜头
+[←](README.md#manga) · [@ZanyToTheMax](https://x.com/ZanyToTheMax/status/2132824611330961606) · [原词](https://x.com/ZanyToTheMax/status/2132825655192510968) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2132824611330961606)
 
 ```text
 25-second cinematic dystopian chase sequence in the visual style of Katsuhiro Otomo's late-1980s animation, set in a Blade Runner-like megacity.
@@ -1419,17 +1369,13 @@ SOUND: Roaring hover-engine whine, the pulse of spotlights, rain hammering on me
 NEGATIVE: No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photorealism, no existing film or anime characters, no existing franchise vehicles or logos.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132882778773770691"></a>
 
 ## 后视镜里的追逐
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132882778773770691) · [▶ 15 秒](https://x.com/chigua8888ai/status/2132882778773770691) · [原词出处](https://x.com/chigua8888ai/status/2132882975742390475) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2132882778773770691)
-
-**作者回复**　复古动画 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132882778773770691) · [原词](https://x.com/chigua8888ai/status/2132882975742390475) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2132882778773770691)
 
 ```text
 15-second cinematic Japanese cyberpunk anime sequence in the visual style of Katsuhiro Otomo's late-1980s animation.
@@ -1495,17 +1441,13 @@ Powerful motorcycle engine, distorted electronic percussion, industrial metallic
 No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photorealism, no existing anime characters.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133191250685939835"></a>
 
 ## 厨房里的吻
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133191250685939835) · [▶ 30 秒](https://x.com/chigua8888ai/status/2133191250685939835) · [原词出处](https://x.com/chigua8888ai/status/2133191417862492190) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133191250685939835)
-
-**作者回复**　复古动画
+[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133191250685939835) · [原词](https://x.com/chigua8888ai/status/2133191417862492190) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133191250685939835)
 
 ```text
 STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, hands and fists ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling tube lights. Dim restaurant kitchen lit only by the bright overexposed heat lamps of the pass window, characters mostly backlit with soft rim light, steam and flour dust in the air. Palette: dark teal-grey room, brushed steel tables, orange-white lamp glare, white chef jackets. 16:9. No text, no subtitles.
@@ -1541,17 +1483,13 @@ GEOGRAPHY: A attacks from screen right, B stands screen left near the pass windo
 AUDIO: no music. Steel tables scraping, a stool falling, trays crashing, pans clanging on their hooks, cloth grabbing, ragged breathing, two short yells, then silence, and one metal bowl spinning to a stop.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133342568356433974"></a>
 
 ## 墨水耗尽
 
-[← 画廊](README.md#manga) · [@openart_ai](https://x.com/openart_ai/status/2133342568356433974) · [▶ 30 秒](https://x.com/openart_ai/status/2133342568356433974) · [原词出处](https://x.com/openart_ai/status/2133343103885205823) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133342568356433974)
-
-**作者回复**　漫画分格 · 多镜头
+[←](README.md#manga) · [@openart_ai](https://x.com/openart_ai/status/2133342568356433974) · [原词](https://x.com/openart_ai/status/2133343103885205823) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133342568356433974)
 
 ```text
 OUT OF INK. Exactly 30 seconds. A hand-drawn manga chase in which a courier outruns the ink drawing her. Sena discovers she can leave the panel, but so can the wolf. The only way to stop it is to change the shape of the page.
@@ -1577,17 +1515,13 @@ Audio: Build the chase from sneaker strikes, rough brush strokes and the metalli
 Keep the entire film in hand-drawn 2D anime. No live action, 3D rendering, printed text, captions, logos, watermarks or split screens.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132900304123494466"></a>
 
 ## 码头滑板
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132900304123494466) · [▶ 15 秒](https://x.com/chigua8888ai/status/2132900304123494466) · [原词出处](https://x.com/chigua8888ai/status/2132900522860675076) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132900304123494466)
-
-**作者回复**　平面卡通 · 多镜头
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132900304123494466) · [原词](https://x.com/chigua8888ai/status/2132900522860675076) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132900304123494466)
 
 ```text
 A 15-second flat 2D cartoon in lineless shape animation, 16:9, five shots. A downhill skateboard chase through a steep seaside town. Wordless, extremely fast, rubbery and funny. Not 3D, no outlines, no gradients, no shading, no texture.
@@ -1607,17 +1541,13 @@ Where. A very steep street of flat pastel houses dropping to a harbour; market s
 No text, subtitles, logos or watermarks. Sound: fast surf-rock guitar and drums, rattling wheels, whooshes on each smear, boings, crowd cheers, a tram bell, one big splash, then seagulls. No voices.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133077163582878005"></a>
 
 ## 突然安静的教室
 
-[← 画廊](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133077163582878005) · [▶ 15 秒](https://x.com/chigua8888ai/status/2133077163582878005) · [原词出处](https://x.com/chigua8888ai/status/2133077301671653662) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133077163582878005)
-
-**作者回复**　复古动画
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133077163582878005) · [原词](https://x.com/chigua8888ai/status/2133077301671653662) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133077163582878005)
 
 ```text
 STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, hands and fists ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling lights. Dim classroom lit only by bright overexposed windows, characters mostly backlit with soft rim light, dust in the air. Palette: dark olive-brown room, pale wood desks, white-blue window glare, navy blazers. 16:9. No text, no subtitles.
@@ -1651,17 +1581,13 @@ GEOGRAPHY: A attacks from screen right, B stands screen left near the windows.
 AUDIO: no music. Desks scraping, chairs falling, cloth grabbing, ragged breathing, two short yells, then silence and one sob.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133835626000576978"></a>
 
 ## 最后一辆车
 
-[← 画廊](README.md#manga) · [@maell55](https://x.com/maell55/status/2133835626000576978) · [▶ 15 秒](https://x.com/maell55/status/2133835626000576978) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133835626000576978)
-
-**原帖文字**　复古动画 · 多镜头
+[←](README.md#short) · [@maell55](https://x.com/maell55/status/2133835626000576978) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133835626000576978)
 
 ```text
 Highly detailed 1990s martial arts anime with fluid hand-drawn kung fu choreography, sharp cel shading, dramatic impact frames, and rich hand-painted backgrounds. One continuous cinematic shot at a snowy dusk lit by warm Christmas lights and a glowing orange-gold horizon.
@@ -1678,17 +1604,13 @@ The camera settles into a low-angle hero shot, Santa’s white hair and fur-trim
 **Audio:** Funky 1990s kung fu soundtrack with electric bass, crisp drum breaks, and subtle sleigh bells and jingle accents woven through the rhythm. Light wind and falling snow, sharp impact whooshes, and the soft mechanical hum of the cable car as it starts its descent.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2132761462506663976"></a>
 
 ## 月夜木刻对决
 
-[← 画廊](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132761462506663976) · [▶ 45 秒](https://x.com/MANISH1027512/status/2132761462506663976) · [原词出处](https://x.com/MANISH1027512/status/2132761465056870567) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132761462506663976)
-
-**作者回复**　漫画分格 · 首帧参考
+[←](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132761462506663976) · [原词](https://x.com/MANISH1027512/status/2132761465056870567) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132761462506663976) · 首帧
 
 ```text
 45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。
@@ -1714,17 +1636,13 @@ The camera settles into a low-angle hero shot, Santa’s white hair and fur-trim
 只有与画面紧密同步的现场音效，空间开阔。风切、纸符振翅、木板受力、潮水倒吸、布料猎猎，滴水后短促锐响，迟到半拍的巨浪轰鸣，最后听清面具碰木与水花散落。无配乐，无说话，无歌唱，无字幕和题字。不出现鲜血、伤口、额外人物。避免写实三维感、幻灯推拉、图像溶变、重复慢动作、大团炫光遮挡人物。
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133679882261479835"></a>
 
 ## 动态圣诞贺卡
 
-[← 画廊](README.md#manga) · [@AibeginnerR8](https://x.com/AibeginnerR8/status/2133679882261479835) · [▶ 15 秒](https://x.com/AibeginnerR8/status/2133679882261479835) · [原词出处](https://x.com/AibeginnerR8/status/2133679883859444015) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2133679882261479835)
-
-**作者回复**　平面卡通 · 首帧参考 · 对白
+[←](README.md#short) · [@AibeginnerR8](https://x.com/AibeginnerR8/status/2133679882261479835) · [原词](https://x.com/AibeginnerR8/status/2133679883859444015) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2133679882261479835) · 首帧
 
 ```text
 Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D cartoon motion. Keep the same pink-haired girl, her berry eyes, burgundy bow, cable knit and the soft cel-painted linework.
@@ -1744,24 +1662,16 @@ Explosive hand-drawn timing. Compress down tight, traverse most of the distance 
 One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the quoted words spoken once in order, precise mouth shapes. Playful question, gleeful reveal, startled hush, joyful greeting. Soft quick swishes punctuate the fastest moves. Keep the two kinds of bells audible. No music, other voices, text or subtitles.
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
 ---
 
 <a id="p-2133219945525727666"></a>
 
 ## 九十年代科幻
 
-[← 画廊](README.md#manga) · [@studio_oneroom](https://x.com/studio_oneroom/status/2133219945525727666) · [▶ 45 秒](https://x.com/studio_oneroom/status/2133219945525727666) · [整理页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133219945525727666)
-
-**原帖文字**　复古动画
+[←](README.md#manga) · [@studio_oneroom](https://x.com/studio_oneroom/status/2133219945525727666) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133219945525727666)
 
 ```text
 90年代のSFアニメ
 ```
 
-[↑ 返回漫画与复古](README.md#manga)
-
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)

@@ -2,11 +2,11 @@
 
 # 可灵长片与叙事短片
 
-[首页](README.md)　[中文 28](#cn)　[海外 19](#intl)　[拆 15 场戏](itokiri.md)　[10–19 秒练习](shorts.md)
+[首页](README.md)　[中文 28](#cn)　[海外 19](#intl)　[读 15 组提示词](itokiri.md)　[10–19 秒练习](shorts.md)
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="itokiri.md"><img src="https://i.ytimg.com/vi/MSP-4RSH1dY/hqdefault.jpg" alt="ITOKIRI" width="100%"></a><br><a href="itokiri.md"><b>ITOKIRI</b></a><br><sub><a href="https://www.youtube.com/watch?v=MSP-4RSH1dY">▶ 4:17</a> · 15 场原词导航</sub></td>
+<td width="33%" valign="top"><a href="itokiri.md"><img src="https://i.ytimg.com/vi/MSP-4RSH1dY/hqdefault.jpg" alt="ITOKIRI" width="100%"></a><br><a href="itokiri.md"><b>ITOKIRI</b></a><br><sub><a href="https://www.youtube.com/watch?v=MSP-4RSH1dY">▶ 正片 4:17</a> · 15 组提示词</sub></td>
 <td width="33%" valign="top"><a href="#cn-endings"><img src="https://i2.hdslb.com/bfs/archive/f847887b9268ea5ceb40b17dddf87dccae6ad493.jpg" alt="归去来兮" width="100%"></a><br><a href="#cn-endings"><b>归去来兮</b></a><br><sub><a href="https://www.bilibili.com/video/BV1gWUWzREMW/">▶ 07:11</a> · 承诺与回扣</sub></td>
 <td width="33%" valign="top"><a href="#intl-the-fifth-seal"><img src="https://i.ytimg.com/vi/-gmB_YU1Om8/hqdefault.jpg" alt="THE FIFTH SEAL" width="100%"></a><br><a href="#intl-the-fifth-seal"><b>THE FIFTH SEAL</b></a><br><sub><a href="https://www.youtube.com/watch?v=-gmB_YU1Om8">▶ 5:01</a> · 六张参考图</sub></td>
 </tr>
@@ -21,6 +21,8 @@
 <td width="33%" valign="top"><a href="#intl-training-day"><img src="https://cdn.higgsfield.ai/hls/video_input/32a08b21-7012-4f1c-b79c-e460be2a332c/thumbnail.webp" alt="Training Day" width="100%"></a><br><a href="#intl-training-day"><b>Training Day</b></a><br><sub><a href="https://higgsfield.ai/@khaledelrefay/projects/@id__f57e62ff-2877-4a5c-95b8-8076f7f4e025">▶ 1:26</a> · 三种模型分场</sub></td>
 </tr>
 </table>
+
+**47 条投稿按作品发布页计。** 22 条明写 Preview（中文 14、海外 8，含 1 条 Multi-Ref Beta），另 25 条只写 4.5。两类都保留，含单集及同题改编。
 
 选片看三个地方。谁有一个非做不可的目标，哪个动作把事情弄得更糟，最后一个镜头能否回到开场。标注出自作者的版本，剧情未披露的作品只讲已知制作细节。成片、系列单集和同人片按不同投稿收录，短教程和单镜测试另放。
 
@@ -157,7 +159,7 @@ leaw · 12.22 · 可灵 4.5 Preview（LibTV）
 
 点片名看原片或作者项目。19 部都超过一分钟，其中 9 部超过两分钟。时长取自正片或作品页，教程时间单列。模型名称沿用作者标注，**4.5** 和 **4.5 Preview** 分开写。
 
-剧情与分工依据公开简介、项目说明和幕后资料，未逐帧核片或复跑指令。仅《ITOKIRI》核到全片逐场原词。参赛说明只代表作者自述。
+剧情与分工依据公开简介、项目说明和幕后资料，未逐帧核片或复跑指令。《ITOKIRI》另附制作方公开的 15 组提示词。参赛说明只代表作者自述。
 
 <a id="intl-continuity"></a>
 
@@ -165,8 +167,8 @@ leaw · 12.22 · 可灵 4.5 Preview（LibTV）
 
 <a id="intl-itokiri"></a>
 
-**[ITOKIRI](https://www.youtube.com/watch?v=MSP-4RSH1dY)** · 4:17 · Higgsfield AI · Kling 4.5 + Claude  
-女剑士推门进屋，家人刚递来一杯茶，她就拔了刀。两版素材都拍到这一刀，剪辑只保留一次。Claude 起草指令，导演取舍，画面全由可灵生成。4:17 是制作方标的正片长度，[上传版](https://amusehall.com/videos/yt-itokiri/)为 4:32。　[15 场最终原词](https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime) · [ITOKIRI 逐场拆解](itokiri.md) · [制作档案](https://higgsfield.ai/@higgsfield.studio/projects/itokiri)
+**[ITOKIRI（糸斬り）](https://www.youtube.com/watch?v=MSP-4RSH1dY)** · 4:17 · 导演 Shakhnazar Borboev · Higgsfield Studio · Kling 4.5 + Claude  
+女剑士推门进屋，家人刚递来一杯茶，她就拔了刀。两版素材都拍到这一刀，剪辑只保留一次。Claude 起草指令，导演取舍，画面全由可灵生成。4:17 是制作方标的正片长度，[上传版](https://amusehall.com/videos/yt-itokiri/)为 4:32。　[15 组最终提示词](https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime) · [ITOKIRI 剪辑拆解](itokiri.md) · [制作档案](https://higgsfield.ai/@higgsfield.studio/projects/itokiri)
 
 <a id="intl-the-fifth-seal"></a>
 
@@ -209,8 +211,8 @@ Noor 带着黄铜遗物被人追进枯井。唯一的退路偏偏有条禁令，
 
 <a id="intl-ema-and-gino"></a>
 
-**[Ho creato un cartone animato con Kling 4.5 (corto completo)](https://www.youtube.com/watch?v=C5d8VKIHEIY)** · 2:37 · AiTube Master · Kling 4.5 Preview  
-这部意大利语动画里，Ema 和 Gino 偷来魔药，喝完就开车漂移，副作用这才发作。作者通过 Higgsfield 每场从一张图起步，先看 480p 的动作，再做 1080p。2:37 为上传总长。　[意大利语简介](https://genwave.tv/en/video/48cfd67f-fe0b-4851-a13d-2f55a81755a8)
+**[Ema 和 Gino 偷魔药（内容概括）](https://www.youtube.com/watch?v=C5d8VKIHEIY)** · 2:37 · AiTube Master · Kling 4.5 Preview  
+投稿标题为 *Ho creato un cartone animato con Kling 4.5 (corto completo)*。这部意大利语动画里，Ema 和 Gino 偷来魔药，喝完就开车漂移，副作用这才发作。作者通过 Higgsfield 每场从一张图起步，先看 480p 的动作，再做 1080p。2:37 为上传总长。　[意大利语简介](https://genwave.tv/en/video/48cfd67f-fe0b-4851-a13d-2f55a81755a8)
 
 <a id="intl-team"></a>
 

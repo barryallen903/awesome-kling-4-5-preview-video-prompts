@@ -1,14 +1,12 @@
-# Kling 4.5 Preview · 实拍风格、动作与广告
+# Kling 4.5 · 实拍风格、动作与广告
 
-[全部画面](README.md) · [署名与来源](sources.md)
+[← 画廊](README.md) · [署名与来源](sources.md)
 
 <a id="p-2135296033638817924"></a>
 
 ## 走廊到楼梯的一镜到底
 
-[← 画廊](README.md#speed) · [@Alex_allinai](https://x.com/Alex_allinai/status/2135296033638817924) · [▶ 作品](https://x.com/Alex_allinai/status/2135296033638817924) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-crows-zero-style-corridor-fight-from-one-kling-4-5-preview-generation-38817924)
-
-**社区收录**　走廊首帧
+[←](README.md#picks) · [@Alex_allinai](https://x.com/Alex_allinai/status/2135296033638817924) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-crows-zero-style-corridor-fight-from-one-kling-4-5-preview-generation-38817924) · 首帧
 
 ```text
 Segment 1, 45s prompt (corridor → stairs → kick the door)
@@ -51,19 +49,13 @@ Without stopping, the lead runs up and jumps, driving a thunderous flying kick h
 Keep one consistent gritty dark teal-green 35mm film look, natural realistic lighting, and hard hand-to-hand force throughout (only at heavy-hit moments do 1 to 3 frames of high-contrast black-and-white graffiti-comic effects burst out, with obvious camera impact shake). No blood or bleeding of any kind. Sound design: 0 to 2.5s is the corridor's dead-silent low noise and a faint fluorescent-tube hum; at 2.5s, the instant the cassette clicks in and the play button is pressed, a driving, tightly paced retro Japanese punk-rock electric guitar and fast drum kit explode, running through the corridor and stairwell fight, with crisp heavy thuds of punches and kicks, the hollow clang of the trash can over the head, the huge metal bang of the locker door being kicked shut, shattering glass, and a bass-drop blast on heavy-hit stops. Key turn: at 41.5s, the instant the lead's flying kick smashes open the rusty rooftop iron door and a deafening metal clang and chain rattle erupt, the entire corridor punk-rock track cuts off abruptly and stops completely! From 42 to 45s, while the lens rushes through the dark door frame and the backlight onto the rooftop and faces the distant black-coated boss, there is absolutely no background music or instruments at all — only the pure, open howl of high cold wind, the snapping flap of the open uniform hem in the gale, the echo of the iron door's aftershock, and the lead's restrained, heavy breathing. No dialogue, no subtitles, no watermark.
 ```
 
-> 先看作为起点的那一帧，检查空间关系。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2134215963264659636"></a>
 
 ## 国风神话场面
 
-[← 画廊](README.md#speed) · [@TanLuAI](https://x.com/TanLuAI/status/2134215963264659636) · [▶ 作品](https://x.com/TanLuAI/status/2134215963264659636) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-havoc-in-heaven-generated-directly-with-kling-4-5-64659636)
-
-**社区收录**　参考首帧
+[←](README.md#battle) · [@TanLuAI](https://x.com/TanLuAI/status/2134215963264659636) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-havoc-in-heaven-generated-directly-with-kling-4-5-64659636) · 首帧
 
 ```text
 严格以提供的图片作为视频第一帧，完整继承首帧中的暗黑东方神话写实电影CG质感、虚幻引擎5级电影特效精度、压抑厚重的灰黑风暴云海色调、角色造型比例与宏大巨物空间尺度。创作一段45秒、12个层层递进的史诗动作分镜、16:9宽银幕、24fps的《黑神话：悟空》级别暗黑写实神魔动作大片《大闹天宫》。真实35mm电影胶片颗粒、体积风暴雷云、战损金属甲胄反光与沉重物理重力破坏反馈。全程非2D动漫、非卡通渲染。
@@ -106,19 +98,13 @@ IMAX电影级变形宽银幕调度：贴身手持肉搏跟拍、90度垂直上�
 纯写实暗黑东方神话电影级3D CG质感，真实兽毛、战损铸铁与体积云雾；严禁2D动漫平涂线条、严禁廉价手游高亮荧光塑料感、严禁孤立竖直手掌雕塑构图（必须展现万丈巨佛上半身自上而下翻掌覆压）、严禁出现任何文字、字幕、Logo或水印。No 2D anime style, no cel shading, no 360-degree orbits, no dialogue, no readable text, no subtitles, no watermarks.
 ```
 
-> 这条指令依赖预先提供的首帧。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2134639518481588382"></a>
 
 ## 石林追逐的首尾帧
 
-[← 画廊](README.md#speed) · [@SherechoZhe](https://x.com/SherechoZhe/status/2134639518481588382) · [▶ 作品](https://x.com/SherechoZhe/status/2134639518481588382) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-forest-chase-storyboard-test-with-midjourney-v9-and-kling-4-5-81588382)
-
-**社区收录**　首尾帧
+[←](README.md#battle) · [@SherechoZhe](https://x.com/SherechoZhe/status/2134639518481588382) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-forest-chase-storyboard-test-with-midjourney-v9-and-kling-4-5-81588382) · 首尾帧
 
 ```text
 【整体视觉风格】
@@ -312,19 +298,13 @@ IMAX电影级变形宽银幕调度：贴身手持肉搏跟拍、90度垂直上�
 所有攻击和防御动作连续衔接，力的方向清晰，巨物具有重量感和爆发速度。
 ```
 
-> 先看两张图的机位与行进方向。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2135178562038628806"></a>
 
-## 落日海岸的复古追车
+## 海岸公路追车
 
-[← 画廊](README.md#speed) · [@janmexico](https://x.com/janmexico/status/2135178562038628806) · [▶ 作品](https://x.com/janmexico/status/2135178562038628806) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-1984-golden-hour-coast-road-chase-from-one-kling-4-5-preview-38628806)
-
-**社区收录**　追车
+[←](README.md#battle) · [@janmexico](https://x.com/janmexico/status/2135178562038628806) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-1984-golden-hour-coast-road-chase-from-one-kling-4-5-preview-38628806)
 
 ```text
 Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.
@@ -352,19 +332,13 @@ Audio: flat-six and V12 engines at high revs, gear changes, tyres on hot asphalt
 NO BGM — no background music of any kind. No score, no soundtrack, no instrumental, no underscore, no ambient musical pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room tone only. Nothing musical anywhere at any point.
 ```
 
-> 检查镜头切换前后车头朝向和太阳位置。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2136042974261993975"></a>
 
 ## 双人对峙到交锋
 
-[← 画廊](README.md#speed) · [@IqrasaifiAI](https://x.com/IqrasaifiAI/status/2136042974261993975) · [▶ 作品](https://x.com/IqrasaifiAI/status/2136042974261993975) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-frieren-versus-sung-jinwoo-61993975)
-
-**社区收录**　双人动作
+[←](README.md#battle) · [@IqrasaifiAI](https://x.com/IqrasaifiAI/status/2136042974261993975) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-frieren-versus-sung-jinwoo-61993975)
 
 ```text
 High-budget 2D anime action, cel shading with bold ink outlines, painterly
@@ -432,19 +406,13 @@ Changing faces or costumes, extra limbs or weapons, mixed-up energy colours,
 photorealism, text, subtitles, watermarks.
 ```
 
-> 先核对两个人的站位，再比较快速切换后的朝向。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2132859394400383027"></a>
 
-## 水墨画面的三十九个镜头
+## 三十九镜水墨长卷
 
-[← 画廊](README.md#speed) · [@pt5films](https://x.com/pt5films/status/2132859394400383027) · [▶ 作品](https://x.com/pt5films/status/2132859394400383027) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027)
-
-**社区收录**　首尾帧
+[←](README.md#battle) · [@pt5films](https://x.com/pt5films/status/2132859394400383027) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027) · 首尾帧
 
 ```text
 Gritty hand-inked anime animation matching the start and end frames exactly: bold black ink linework, heavy flat black shadows, dark navy and charcoal palette, glowing ember-orange and icy-blue accents, high contrast, crimson glow on the horizon. Brutal high-budget anime fight: rapid hard cuts every one to two seconds, constantly changing angles, speed lines, motion smears, white impact flashes, freeze-frame hits, camera shake on every blow, embers and debris flying past the camera.
@@ -490,19 +458,13 @@ Fingolfin: a small elf king in silver armor and a blue cloak, round blue shield,
 Sound: hammer impacts like thunder underground, cracking stone, ringing steel, roaring fire and wind, Morgoth's deep anguished roars, one piercing eagle cry, then only wind. No dialogue, no music.
 ```
 
-> 重点查首尾帧如何限制中间的镜头。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2134454031758115252"></a>
 
 ## 雨夜双车追逐
 
-[← 画廊](README.md#speed) · [@janmexico](https://x.com/janmexico/status/2134454031758115252) · [▶ 作品](https://x.com/janmexico/status/2134454031758115252) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-neon-rain-supercar-city-chase-from-one-prompt-58115252)
-
-**社区收录**　双车追逐
+[←](README.md#battle) · [@janmexico](https://x.com/janmexico/status/2134454031758115252) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-neon-rain-supercar-city-chase-from-one-prompt-58115252)
 
 ```text
 Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.
@@ -531,19 +493,13 @@ no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room
 tone only. Nothing musical anywhere at any point.
 ```
 
-> 切换景别后，两辆车的位置关系是否清楚。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2133888342060343722"></a>
 
 ## 超自然骑手
 
-[← 画廊](README.md#speed) · [@itxsarmadd](https://x.com/itxsarmadd/status/2133888342060343722) · [▶ 作品](https://x.com/itxsarmadd/status/2133888342060343722) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-cinder-rider-supernatural-biker-horror-60343722)
-
-**社区收录**　骑行追逐
+[←](README.md#battle) · [@itxsarmadd](https://x.com/itxsarmadd/status/2133888342060343722) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-cinder-rider-supernatural-biker-horror-60343722)
 
 ```text
 STYLE: Photorealistic Hollywood supernatural action horror, practical creature effects and premium CGI.
@@ -603,19 +559,13 @@ Industrial-metal soundtrack, motorcycle engine, chainsaw roar, creature vocaliza
 Maintain identical characters, weapon and motorcycle. Exactly two boar heads and four legs. No blood, gore, dismemberment, recognizable franchise characters, anatomy distortions, teleportation, cartoon aesthetics or cheap CGI.
 ```
 
-> 考察高速移动中轮胎、骑手和背景的相对速度。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2131273255348523365"></a>
 
 ## 竖屏运动相机
 
-[← 画廊](README.md#speed) · [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru/status/2131273255348523365) · [▶ 作品](https://x.com/seiiiiiiiiiiru/status/2131273255348523365) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-vertical-action-cam-one-take-48523365)
-
-**社区收录**　竖屏 9∶16
+[←](README.md#battle) · [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru/status/2131273255348523365) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-vertical-action-cam-one-take-48523365)
 
 ```text
 One single continuous take, 45 seconds, absolutely no cuts, vertical 9:16. Everything happens at natural real-time 1x speed, brisk and energetic like action-camera footage. Absolutely no slow motion anywhere.
@@ -634,19 +584,13 @@ Same woman, same face, same black bikini with pink piping throughout. Realistic 
 Sound: soft lounge ambience, ice clinking in the glass, the robe swishing, footsteps on stone, splash, muffled underwater ambience, the thump of her feet pushing off the wall, surfacing splash, water dripping, her soft giggle.
 ```
 
-> 真速度长镜头，留意物体从画面边缘进入的时刻。
-
-[↑ 返回动作与追车](README.md#speed)
-
 ---
 
 <a id="p-2135331423481676177"></a>
 
 ## 两张人物设定图与场景图
 
-[← 画廊](README.md#story) · [@yeshanghui](https://x.com/yeshanghui/status/2135331423481676177) · [▶ 作品](https://x.com/yeshanghui/status/2135331423481676177) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-van-gogh-vs-tesla-fight-prompt-for-kling-4-5-with-reference-sheets-81676177)
-
-**社区收录**　两张人物图与场景图
+[←](README.md#story) · [@yeshanghui](https://x.com/yeshanghui/status/2135331423481676177) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-van-gogh-vs-tesla-fight-prompt-for-kling-4-5-with-reference-sheets-81676177)
 
 ```text
 【参考图与首帧】
@@ -706,19 +650,13 @@ Sound: soft lounge ambience, ice clinking in the glass, the robe swishing, foots
 切回开场方向广角全景。冲力推着特斯拉后滑，靴底犁出两道深沟，左膝砸地。梵高迎着麦浪踏稳，左臂挡风，右臂仍垂。两股蓝金巨涡沿护臂与铜塔间的电弧逆冲塔尖。27.3秒随金涡上仰，两人留在画底，铜塔在右下。外排弹群击穿塔后雷网，每道巨雷沿裂口长出金瓣，整片雷暴从两翼向中央接连盛开。最后一朵向日葵占满半边天，深蓝星涡仍在花心旋转。29.0秒乐声冲顶骤收，风声卷起，花海俯倒，一站一跪与天上巨葵同框，金色风浪仍向远山奔去。
 ```
 
-> 看人物设定和空间参考如何分工。
-
-[↑ 返回剧情与表演](README.md#story)
-
 ---
 
 <a id="p-2131894892901355572"></a>
 
 ## 对称构图的科幻喜剧
 
-[← 画廊](README.md#story) · [@plasm0](https://x.com/plasm0/status/2131894892901355572) · [▶ 作品](https://x.com/plasm0/status/2131894892901355572) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-infinite-improbability-drive-test-with-a-seedance-comparison-01355572)
-
-**社区收录**　固定机位
+[←](README.md#story) · [@plasm0](https://x.com/plasm0/status/2131894892901355572) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-infinite-improbability-drive-test-with-a-seedance-comparison-01355572)
 
 ```text
 A photorealistic sci-fi comedy shot on a real practical starship bridge set, like a big-budget comedy film. The camera stays locked in the same wide symmetrical framing on the four crew members in their flight chairs for the whole video, with small handheld shake on impacts. The crew are VASQUEZ (front left, pilot, woman with a black bob), DALE (back left, engineer, nervous ginger man), MEI (back right, science officer, East Asian woman with long black hair) and CAPTAIN OKAFOR (front right, bearded Black man). They activate an experimental Probability Drive, and reality starts violently swapping between absurd versions of themselves.
@@ -770,19 +708,13 @@ Hold on the final frame.
 Sound design: a crisp foley sound effect on every single cut, synced exactly to the visual change. The voices keep each character's identity while taking on the texture of each material. The music never stops its melody, only its instrument changes, until the silence of the void.
 ```
 
-> 机位不动，靠人物反应和时机做笑点。
-
-[↑ 返回剧情与表演](README.md#story)
-
 ---
 
 <a id="p-2132188893336183266"></a>
 
 ## 雨夜餐桌的对白
 
-[← 画廊](README.md#story) · [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · [▶ 作品](https://x.com/LudovicCreator/status/2132188893336183266) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-dad-say-something-a-family-dinner-drama-36183266)
-
-**社区收录**　对白
+[←](README.md#story) · [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-dad-say-something-a-family-dinner-drama-36183266)
 
 ```text
 [Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white tablecloth, a roast chicken, vegetables and a bottle of red wine, two lit candles, a low warm pendant lamp above the table, rain streaming down a dark window in the background, family photos on the wall. Warm amber light on the faces, deep soft shadows. Multiple shots with hard cuts. Clear lip sync. No music, no text on screen, no subtitles.
@@ -821,19 +753,13 @@ LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a li
 [Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.
 ```
 
-> 看说话的人与正在听的人分别占多少画面。
-
-[↑ 返回剧情与表演](README.md#story)
-
 ---
 
 <a id="p-2132219829042258103"></a>
 
 ## 冬季风暴里的救生艇
 
-[← 画廊](README.md#story) · [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · [▶ 作品](https://x.com/HBCoop_/status/2132219829042258103) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-lifeboat-crew-in-a-winter-gale-no-cuts-42258103)
-
-**社区收录**　动态手持
+[←](README.md#story) · [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-lifeboat-crew-in-a-winter-gale-no-cuts-42258103)
 
 ```text
 INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the whole way, at chest height on a 28mm lens, never more than three meters from the nearest person.
@@ -857,27 +783,17 @@ Physics: one boat. Every zip, buckle and strap closes the way it does in life. T
 Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the door motor, the wind, the carriage clang and the rush down the slipway, the engines, the crash of the wave, the two spoken lines once each. No music. No subtitles.
 ```
 
-> 手持镜头怎么交代浪、船和重心。
-
-[↑ 返回剧情与表演](README.md#story)
-
 ---
 
 <a id="p-2131292990962549182"></a>
 
 ## 剪枝剪到了树影
 
-[← 画廊](README.md#story) · [@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182) · [▶ 作品](https://x.com/umesh_ai/status/2131292990962549182) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182)
-
-**社区收录**　实验短片
+[←](README.md#story) · [@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182)
 
 ```text
 15-second poetic experiment in a bare courtyard. A child approaches a tiny sapling with pruning scissors. Its shadow is impossibly large: a mature tree filled with moving bird silhouettes.  0–5s: The child raises the scissors toward one small branch. 5–10s: Before the blades close, the corresponding shadow branch falls away. Its birds scatter across the wall. The child freezes. 10–15s: The child lowers the scissors and waters the sapling. The missing shadow branch grows back. One bird lifts off the wall as a real bird and lands on the tiny tree.  Locked composition, clear sunlight, precise shadow animation. No text
 ```
-
-> 先发生的影子动作是这条片子的关键。
-
-[↑ 返回剧情与表演](README.md#story)
 
 ---
 
@@ -885,17 +801,11 @@ Sound: rain on the roof, the pager, boots on concrete, zips and buckles, the doo
 
 ## 洞穴里的宇航员
 
-[← 画廊](README.md#story) · [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131407100454768841) · [▶ 作品](https://x.com/Alin_Reaper05/status/2131407100454768841) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-astronaut-before-a-vast-alien-organism-54768841)
-
-**社区收录**　文生视频
+[←](README.md#story) · [@Alin_Reaper05](https://x.com/Alin_Reaper05/status/2131407100454768841) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-astronaut-before-a-vast-alien-organism-54768841)
 
 ```text
 A lone astronaut standing before an incomprehensibly vast alien organism inside a subterranean chamber, enormous organic arches, intricate translucent membranes and unfamiliar sensory structures, delicate helmet illumination emphasizing the overwhelming darkness, realistic biological textures, profound existential fear, cinematic cosmic horror masterpiece.
 ```
-
-> 一大一小的比例如何在全景和近景中交代。
-
-[↑ 返回剧情与表演](README.md#story)
 
 ---
 
@@ -903,17 +813,11 @@ A lone astronaut standing before an incomprehensibly vast alien organism inside 
 
 ## 一句话的魔法森林
 
-[← 画廊](README.md#story) · [@guanyi622](https://x.com/guanyi622/status/2133090113647464790) · [▶ 作品](https://x.com/guanyi622/status/2133090113647464790) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-one-sentence-prompt-magical-forest-in-outer-space-47464790)
-
-**社区收录**　中文短提示
+[←](README.md#story) · [@guanyi622](https://x.com/guanyi622/status/2133090113647464790) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-one-sentence-prompt-magical-forest-in-outer-space-47464790)
 
 ```text
 外太空魔幻森林，我们的主角都会遇到什么神奇的生物
 ```
-
-> 读者可以看作者实际指定了什么，哪些细节留给了模型。
-
-[↑ 返回剧情与表演](README.md#story)
 
 ---
 
@@ -921,9 +825,7 @@ A lone astronaut standing before an incomprehensibly vast alien organism inside 
 
 ## 数码产品的失重拆装
 
-[← 画廊](README.md#product) · [@janmexico](https://x.com/janmexico/status/2135072892421361799) · [▶ 作品](https://x.com/janmexico/status/2135072892421361799) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-zero-gravity-teardown-and-reassembly-of-devices-made-with-kl-21361799)
-
-**社区收录**　产品特写
+[←](README.md#product) · [@janmexico](https://x.com/janmexico/status/2135072892421361799) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-zero-gravity-teardown-and-reassembly-of-devices-made-with-kl-21361799)
 
 ```text
 Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.
@@ -951,19 +853,13 @@ Audio: precise metallic clicks of parts locking, tiny screws ticking, glass sepa
 NO BGM — no background music of any kind. No score, no soundtrack, no instrumental, no underscore, no ambient musical pad, no drone, no tone bed, no swell, no sting, no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room tone only. Nothing musical anywhere at any point.
 ```
 
-> 拆开再组装，观察零件有没有增减。
-
-[↑ 返回产品与转场](README.md#product)
-
 ---
 
 <a id="p-2133366746136383917"></a>
 
 ## 一个响指换十四个地点
 
-[← 画廊](README.md#product) · [@janmexico](https://x.com/janmexico/status/2133366746136383917) · [▶ 作品](https://x.com/janmexico/status/2133366746136383917) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-one-man-14-emotions-14-places-in-one-take-36383917)
-
-**社区收录**　转场
+[←](README.md#picks) · [@janmexico](https://x.com/janmexico/status/2133366746136383917) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-one-man-14-emotions-14-places-in-one-take-36383917)
 
 ```text
 Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.
@@ -994,19 +890,13 @@ no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room
 tone only. Nothing musical anywhere at any point.
 ```
 
-> 同一张脸在不同光源下是否稳定。
-
-[↑ 返回产品与转场](README.md#product)
-
 ---
 
 <a id="p-2134816208264253913"></a>
 
 ## 雨夜夜市的十四道小吃
 
-[← 画廊](README.md#product) · [@janmexico](https://x.com/janmexico/status/2134816208264253913) · [▶ 作品](https://x.com/janmexico/status/2134816208264253913) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-rainy-neon-night-market-street-food-sequence-from-one-kling-64253913)
-
-**社区收录**　食物特写
+[←](README.md#product) · [@janmexico](https://x.com/janmexico/status/2134816208264253913) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-rainy-neon-night-market-street-food-sequence-from-one-kling-64253913)
 
 ```text
 Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.
@@ -1035,27 +925,17 @@ no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room
 tone only. Nothing musical anywhere at any point.
 ```
 
-> 同一支片里反复换摊位，检查食物与环境光。
-
-[↑ 返回产品与转场](README.md#product)
-
 ---
 
 <a id="p-2135232979379290200"></a>
 
 ## 咖啡杯里的微缩世界
 
-[← 画廊](README.md#product) · [@MrDasCreates](https://x.com/MrDasCreates/status/2135232979379290200) · [▶ 作品](https://x.com/MrDasCreates/status/2135232979379290200) · [整理页](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-miniature-world-inside-a-coffee-cup-made-with-kling-4-5-79290200)
-
-**社区收录**　微距
+[←](README.md#product) · [@MrDasCreates](https://x.com/MrDasCreates/status/2135232979379290200) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-miniature-world-inside-a-coffee-cup-made-with-kling-4-5-79290200)
 
 ```text
 An extraordinary macro cinematic shot of a freshly brewed coffee cup sitting on a wooden table beside a sunlit window. The camera slowly approaches the surface of the coffee, revealing an incredibly detailed miniature fantasy world inside the cup. Tiny houses, winding streets, miniature trees and glowing windows appear across the coffee surface. Tiny people walk along miniature bridges while small boats travel through streams of coffee. A miniature hot-air balloon rises from the village. Suddenly, a single drop of milk falls into the coffee, creating an enormous beautiful white wave that sweeps through the miniature landscape. Tiny villagers react with surprise as the camera dives into the wave, revealing intricate miniature details and realistic liquid physics. The shot ends by smoothly pulling back to reveal the original coffee cup on the table. Photorealistic macro cinematography, extreme micro-detail, physically realistic liquid dynamics, intricate miniature architecture, realistic depth of field, delicate reflections, natural sunlight, sophisticated camera focus transitions, seamless scale transitions, premium commercial filmmaking quality.
 ```
-
-> 注意杯沿和桌面如何交代尺度。
-
-[↑ 返回产品与转场](README.md#product)
 
 ---
 
@@ -1149,6 +1029,4 @@ Cinematic film noir selective color shot, high-contrast black-and-white rainy ci
 
 [↑ 返回产品与转场](README.md#product)
 
----
-
-[回到画廊](README.md)
+[↑ 画廊](README.md)
