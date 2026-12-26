@@ -175,7 +175,7 @@
 | [暴风里折断的伞](art.md#p-2133118215920464217) | [@VoxcatAI](https://x.com/VoxcatAI/status/2133118215920464217) | 水墨 · 对白 · 多镜头 | 作者回复 |
 | [湖面上的鹅](art.md#p-2133156348649247097) | [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) | 水墨 · 首帧参考 · 多镜头 | 作者回复 |
 | [水墨龙出场](art.md#p-2132846705657971043) | [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) | 水墨 · 对白 · 多镜头 | 作者回复 |
-| [宋画里的山水动起来](spotlight.md#p-2133357152974844198) | [@vastxie](https://x.com/vastxie/status/2133357152974844198) | 水墨 · 多镜头 | 作者回复 |
+| [宋画里的山水动起来](spotlight.md#p-2133357152974844198) | [@vastxie](https://x.com/vastxie/status/2133357152974844198) | 水墨 · 30 秒连续长镜头 · 四段动作 | 作者回复 |
 | [泼墨武打](art.md#p-2133001613572964843) | [@samdychan](https://x.com/samdychan/status/2133001613572964843) | 水墨 · 首帧参考 | 作者回复 |
 
 <a id="s5"></a>
