@@ -8,6 +8,8 @@
 
 [←](README.md#picks) · [@TanLuAI](https://x.com/TanLuAI/status/2135379989914951799) · [原词](https://x.com/TanLuAI/status/2135379994952311089) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2135379989914951799) · 首尾帧
 
+**真人转水墨 · 10 秒**
+
 ```text
 严格采用首尾帧生成模式，第一张真人斗笠女子图片作为绝对首帧，第二张黑白水墨群战图片作为绝对尾帧。
 
@@ -154,334 +156,11 @@
 禁止女子开场转头、抬头、移动眼神、提前攻击。禁止开场360度旋转挥刀。禁止建筑物。禁止怪兽、墨龙、彩色刀气、能量光波、武器复制。
 
 前5秒保持子弹时间与泼墨转场，后5秒必须为纯二维水墨武术群战。
+```
 
-制作一支20秒、16:9横屏、24fps、电影级东方武侠动作短片。采用首尾帧生成模式，严格以 {{Image 1}} 作为视频第0帧，以 作为视频第20秒的最终画面。
+**水墨回真人 · 15 秒**
 
-一名头戴黑色斗笠、身穿黑色古代武侠劲装的女子，在暴雨中遭到十几名黑衣蒙面刺客的围攻。黑衣刺客从四面八方的高空同时跃下，女子猛然旋身挥动短刀，刀锋将漫天雨水斩成浓烈的黑色墨汁。随着墨水席卷整个画面，真实的暴雨世界瞬间转化为纯二维中国传统水墨画世界。随后女子凭借极其凌厉的中国武术、短刀格斗术与绝顶轻功，以一敌众，展开一场极具速度感、力量感与东方美学的水墨武侠死斗。
-
-前4秒必须完成真人世界向纯二维水墨世界的彻底转换，4秒至20秒全部保持高强度的二维水墨武侠打斗，最终自然衔接至 的尾帧构图。
-
-全片的核心视觉语言为子弹时间、极速拉远、泼墨转场、环绕运镜、高速跟拍、极端透视、黑白冲击帧、毛笔飞白、墨水爆裂以及东方武侠动作美学。
-【人物设定】
-斗笠女子：
-
-严格锁定图中的女性角色身份，保持相同的东方女性五官、面部轮廓、凌厉眼神、微微苍白的肤色、脸颊与鼻梁上的细微伤痕、湿润的黑色长发以及面部血迹。
-
-头戴宽大的黑色竹编斗笠，斗笠边缘有雨水不断滴落，黑色系带与湿润长发随风飘动。身穿层叠式黑色古代武侠劲装，黑色皮革护肩、缠绕式护腕、深色束腰、宽松下摆以及黑色布靴。
-
-右手始终持有一柄银白色微弯短刀，黑色刀柄，金色金属护手。开场保持图1中的反手握刀姿势，刀尖朝向画面左下方。
-
-女子拥有登峰造极的中国传统武术、反手短刀格斗术、旋身斩、贴地滑步、凌空翻转、扫堂腿、肘击、肩撞以及绝顶轻功。她的动作干净利落、迅猛凌厉，善于利用敌人的攻击惯性完成连续反击。
-
-进入水墨世界后，每一次真实挥刀都会沿刀锋的运动轨迹形成一道极其锋利的黑色毛笔飞白，挥砍越有力量，墨迹越厚重，墨水飞溅范围越大。
-
-女子始终是画面中的唯一主角。斗笠全程牢牢戴在头上，不能脱落，不能变成其他造型。
-
-黑衣蒙面刺客：
-
-十二名成年男性黑衣刺客，身穿深黑色古代刺客服装，黑色布巾蒙面，只露出锐利的眼睛，腰系黑色布带，手持传统钢刀与长剑。
-
-刺客拥有敏捷的身手与极强的协同攻击能力。从不同方向发动攻击，包括高空劈砍、正面突刺、侧面横扫、背后偷袭、低位扫刀与多人交叉围攻。
-
-所有刺客的攻击目标始终是斗笠女子。前一名刺客刚被击退，下一名刺客便立即补位攻击。禁止其他刺客站在旁边等待，禁止刺客互相攻击。
-【真人世界视觉基准｜0—4秒】
-采用极其逼真的东方武侠电影摄影质感，IMAX 70mm胶片摄影机质感，模拟ARRI Alexa 65的色彩科学与宽容度。
-
-暴雨倾盆，阴沉的天空，冷青灰色的环境光，湿润的石板地面，大量积水，远处模糊的山林与古代庭院建筑。
-
-真实的雨滴物理碰撞，雨水沿着斗笠边缘形成连续水线。女子脸部保留真实毛孔、细微伤痕与湿润皮肤反射，黑色皮革与织物具有真实重量和材质细节。
-
-采用高速摄影、子弹时间（Bullet Time）、极速拉远（Rapid Dolly Out）、环绕摄影（Orbit Shot）与精准动态跟焦，制造暴雨中极其强烈的空间压迫感。
-【二维水墨世界视觉基准｜4—20秒】
-完全转换为图2所呈现的纯二维中国传统手绘水墨武侠动画。
-
-大面积温暖的米白色宣纸，清晰细腻的纸张纤维纹理，浓墨、淡墨、焦墨、破墨、积墨、泼墨、枯笔飞白、湿墨晕染、工笔人物与写意山水相结合。
-
-整片世界只保留黑、白、灰与宣纸本身的微暖底色。
-
-背景采用极具东方意境的淡墨远山、层叠云雾、模糊墨竹与大片留白。地面由极淡的水墨倒影和横向笔触构成，具有真实的空间纵深。
-
-主角的五官、斗笠、长发、服装与短刀通过精致细腻的工笔线条描绘。刺客采用更加浓重、粗犷、具有力量感的黑色墨块与干笔勾勒。
-
-战斗采用高预算纯二维逐帧手绘动画，具有极其流畅的中国武术动作设计、粗细变化鲜明的毛笔线条、凌厉的残影帧（Afterimages）、形变帧（Smear Frames）、黑白冲击帧（Impact Frames）以及极具张力的广角透视。
-
-刀锋轨迹使用毛笔飞白表现，脚步落地形成墨水涟漪，重击产生放射状泼墨，人物高速移动时衣摆与长发自然延伸出干燥的墨线。
-
-必须具有真正的二维手绘水墨动画质感，禁止真人画面叠加水墨滤镜，禁止3D建模质感，禁止三维游戏CG，禁止彩色能量光效。
-【00:00—00:01.5】暴雨杀阵，子弹时间，极速拉远
-严格从图1开始。
-
-斗笠女子位于暴雨中的画面中央偏右位置，保持图1的反手持刀姿势，右臂横于胸前，刀尖斜指画面左下方。
-
-第0帧，女子的眼神突然向左上方移动，瞳孔微微收紧，察觉到四周正在逼近的杀气。
-
-她的右手五指瞬间握紧刀柄，手臂肌肉收紧，肩膀微微下沉，身体压低重心。
-
-摄影机以她的斗笠和眼睛为视觉锚点，迅速向后拉远，同时沿着她的身体进行小幅度高速环绕。
-
-镜头从面部中近景极速拉开至全身广角远景！
-
-随着镜头拉远，十二名全身黑衣的蒙面刺客突然从画面上方、左上方、右上方以及女子身后的高处同时凌空跃下！
-
-黑衣人从四面八方形成一个巨大的环形包围阵，所有人手持锋利钢刀，在空中摆出不同的俯冲劈砍姿势，衣摆、蒙面布带与刀刃在暴雨中猛烈甩动。
-
-短暂进入极具压迫感的子弹时间。
-
-半空中的雨滴近乎凝固，黑衣刺客正在从四周向下坠落，十几把银白色刀刃同时指向画面正中央的斗笠女子。
-
-摄影机快速穿梭于悬停的雨滴与刺客之间，形成极其强烈的空间纵深。
-
-女子处于包围圈中心，双脚稳稳踩在积水之中，只有斗笠边缘的雨水与黑色长发仍在轻微运动。
-
-音效： 密集暴雨声、刺客高速下落的破风声、衣料抽击声、刀刃轻微震鸣。进入子弹时间时，环境声音骤然压低。
-【00:01.5—00:04】旋身挥刀，泼墨破界
-时间瞬间恢复正常速度！
-
-第一批黑衣刺客从空中猛烈劈砍而下！
-
-斗笠女子右脚猛然碾踏地面积水，左脚滑步转向，腰胯带动肩膀与整个上半身高速旋转，右手反握短刀从胸前向身体外侧猛烈挥出！
-
-一道极其凌厉的360度旋身横斩！
-
-摄影机紧贴短刀刀锋同步环绕，真实的银色刀刃切开密集雨幕，积水被强大的旋转力量横向掀起。
-
-就在刀锋划过雨幕的瞬间，所有被刀锋触及的透明雨水突然转化为极其浓烈的纯黑色墨汁！
-
-一条巨大、厚重、充满毛笔飞白的黑色弧形墨浪沿着女子真实的挥刀轨迹向四周猛烈扩散！
-
-最靠近她的两名刺客被强大的横向冲击力掀飞，身体向两侧翻滚，其他刺客纷纷落入积水之中。
-
-摄影机沿着黑色墨浪高速旋转，一大团真实的浓墨迎面泼向摄影机镜头。
-
-2.5秒，黑色墨汁从左至右猛烈横扫整个画面！
-
-墨汁具有真实的液体黏性、大小不同的飞溅墨点、破碎的墨水边缘与极具力量感的毛笔笔锋。
-
-随着黑色墨浪掠过：
-- 真实的雨滴全部转化为宣纸上的黑色墨点。
-- 湿润的石板地面转化为淡墨绘制的水面。
-- 真实的山林与建筑迅速晕染成写意水墨远山。
-- 真人刺客逐渐解构为浓墨与飞白绘制的二维人物。
-- 斗笠女子从挥刀的右手开始，沿手臂、肩膀、脸部、长发与斗笠，连续转化为精致的二维工笔水墨人物。
-摄影机穿透迎面扑来的黑色墨汁，随后急速拉远。
-
-黑色墨浪散去，露出一张辽阔的米白色宣纸世界。
-
-女子依然位于画面中央，保持上一镜旋身挥刀的动作惯性，四周十几名刺客已经完全转化为黑色水墨人物。
-
-第4秒之前，真人世界必须彻底消失，画面已经100%进入纯二维中国水墨动画世界。
-
-音效： 脚掌踩爆积水的巨响、银色刀刃破空声、巨大水浪翻涌声、浓墨泼洒声、毛笔高速划过宣纸的撕裂声。
-【00:04—00:07】水墨围杀，近身连续反击
-进入纯二维水墨世界后，立即展开极其激烈的多人近身格斗。
-
-24mm超广角低机位环绕摄影，摄影机以斗笠女子为中心高速环绕。
-
-左侧一名黑衣刺客双手持刀从上方猛烈劈下，右侧另一名刺客同时持剑向前突刺。
-
-女子身体骤然向下压低，斗笠边缘几乎擦着两把交错的刀刃掠过。
-
-她右手反握短刀向上格挡，金属碰撞的瞬间炸开一道锐利的黑白色放射状墨迹。
-
-女子顺势贴近左侧刺客，左手扣住对方持刀手腕，身体快速旋转，肩膀猛然向前撞击！
-
-黑衣刺客整个人向后倒飞，在宣纸地面上连续翻滚，拖出一条极其粗犷的湿墨痕迹。
-
-右侧刺客再次挥刀横扫。
-
-女子双膝弯曲，身体向后极限下腰，刀锋紧贴斗笠上方掠过。
-
-她左手撑地，腰腹猛然发力，双腿完成一道高速回旋扫堂腿，将右侧刺客的双腿扫离地面。
-
-摄影机贴地跟随女子旋转的身体，刺客翻滚的躯体从镜头正上方飞过。
-
-女子借助旋转惯性站起，右手短刀立即向身后反手格挡，精准接住第三名刺客从背后偷袭的刀锋！
-
-连续三次攻防必须一气呵成，动作之间没有任何停顿。
-
-每一次刀刃碰撞产生极短的黑白冲击帧，随后恢复原本的宣纸水墨色调。
-【00:07—00:10】贴地滑步，穿梭刀阵
-摄影机迅速切入贴地低机位，紧贴宣纸地面向前高速移动。
-
-四名黑衣刺客从前后左右同时冲向女子，两把长刀横向封锁上方，另外两把钢刀从下方交叉斩来！
-
-女子猛然向前加速，最后一步突然压低重心，身体贴近地面高速滑行。
-
-她从两名刺客交叉挥舞的刀锋下方穿过，右手短刀紧贴宣纸地面划过，在身后留下一道极其锐利、连续不断的黑色毛笔长线。
-
-摄影机位于她正前方极速后退，斗笠、锐利双眼、反握的短刀与向后飞扬的长发占据画面中心。
-
-经过两名刺客之间的瞬间，她身体猛然旋转，右臂向外展开，完成一道低位半圆形扫斩。
-
-巨大的弧形飞白笔锋在地面瞬间展开！
-
-两名刺客被扫得双脚离地，分别向画面左右两侧翻飞，身体在高速透视中从摄影机两侧掠过。
-
-女子滑行结束时左脚猛然踩地，身体迅速弹起。
-
-一名刺客迎面冲来，双手高举长刀。
-
-女子借助对方前冲的力量，左手按住对方肩膀，身体凌空翻越其头顶，落在对方身后。
-
-落地的瞬间猛然回身肘击！
-
-黑衣刺客被击飞至画面前景，砸在宣纸地面上，炸开一团巨大的浓墨。
-
-镜头利用飞溅的墨点完成快速遮挡转场。
-【00:10—00:13】绝顶轻功，凌空旋身斩
-黑色墨点散开。
-
-摄影机切换至仰拍广角镜头。
-
-三名刺客同时从不同方向跃起，手中的钢刀从高空向下劈砍，形成一个正在收紧的三角形包围。
-
-女子突然踏住一名刚刚冲来的刺客肩膀，脚尖借力，身体极速向上弹射！
-
-脚下炸开一道巨大的圆形墨水涟漪。
-
-她的黑色衣摆、腰带、长发与斗笠系带因上升惯性向下方猛烈展开，整个身体在空中形成极具东方武侠美感的腾跃姿态。
-
-摄影机紧追女子的上升轨迹，从下方快速穿越刺客之间的空隙，随后围绕她进行180度高速环绕。
-
-女子在空中收紧双腿，身体沿纵轴高速旋转，右手短刀向外伸展。
-
-一道极其干净的圆形毛笔飞白斩击环在空中形成！
-
-黑色墨环具有清晰的书法笔锋，外沿浓墨饱满，内部保留锐利的宣纸白色留白，细小墨滴沿离心方向疯狂甩出。
-
-三名空中刺客的刀刃与女子短刀连续碰撞！
-
-第一名刺客的钢刀被向上挑飞。
-
-第二名刺客被女子凌空侧踢击退，身体横向飞出。
-
-第三名刺客从背后突刺，女子在半空中收腹转腰，反手挥刀将其武器拨开，随后借力翻身，向地面极速俯冲。
-
-摄影机同步翻滚，原本位于下方的宣纸地面迅速迎面放大。
-【00:13—00:16.5】落地爆墨，高速连续追击
-斗笠女子从高空猛烈坠落，单膝触地，右手短刀顺势向地面斩下！
-
-接触瞬间插入连续4帧黑白手绘冲击帧。
-
-第一帧，纯白宣纸背景与漆黑人物剪影。
-
-第二帧，纯黑背景与白色刀锋线条。
-
-第三帧，锯齿状放射墨迹向四周炸开。
-
-第四帧，恢复正常水墨画面。
-
-轰！！！
-
-以刀尖为中心，一圈极其巨大的黑色墨浪向四面八方猛烈扩散，宣纸地面上的墨水如同受到冲击的湖面一般向外翻卷。
-
-距离最近的两名刺客被掀翻，身体在空中旋转，重重砸向远处。
-
-女子没有停留，立即从单膝姿势高速弹射而出。
-
-摄影机切换至侧面高速横移跟拍。
-
-她的身体化作一道锐利的黑色飞白，在三名迎面冲来的刺客之间高速穿梭。
-
-第一击，反手短刀向上挑开迎面劈来的钢刀，墨点向天空飞溅。
-
-第二击，侧身避开长剑突刺，左肩撞入对方身体，将其撞向画面左侧。
-
-第三击，身体高速旋转，右腿完成凌厉的回旋踢，将另一名刺客踢向画面右侧。
-
-每一次命中都产生短促的镜头震动与浓墨爆裂，使用极短的残影帧强化速度，人物真正接触的关键帧保持清晰锐利。
-
-前景不断有被击退的黑衣刺客从镜头前方横向飞过，形成强烈的纵深感。
-
-女子的斗笠始终保持稳定，斗笠下的双眼始终清晰可见。
-【00:16.5—00:19】终极泼墨回旋斩，一刀破围
-最后几名仍在战斗的黑衣刺客同时收紧包围圈。
-
-两名刺客从左右两侧贴地突进，一名刺客从正面高速劈砍，另一名刺客从女子后方凌空跃下。
-
-摄影机从高空垂直俯拍。
-
-米白色的宣纸世界中央，黑衣女子被四面八方的浓黑色人影围住，所有刀锋正同时向中心收拢。
-
-摄影机突然极速俯冲，直接推进至女子斗笠下方的眼睛。
-
-她双眼骤然收紧。
-
-周围的声音瞬间抽离0.2秒，只剩下一滴墨水落在宣纸上的轻响。
-
-女子右脚猛然踏地，身体压低，腰胯带动右肩高速转动。
-
-她将全部力量集中在右手短刀之上，完成一道极其迅猛、完整的360度旋身横斩！
-
-一刀破围！！！
-
-短刀划过的空间出现一道横贯整个画面的黑白色巨大毛笔笔锋！
-
-接触瞬间精确呈现连续6帧极其锐利的黑白极性冲击帧。
-
-两帧纯白背景上的黑色人物剪影，两帧纯黑背景上的白色刀刃轮廓，一帧爆炸状浓墨星芒，一帧恢复完整水墨画面。
-
-下一瞬间，巨大环形墨浪从女子身体周围猛烈爆发！
-
-浓墨、飞白、干笔、湿墨与无数大小不同的墨滴同时向画面左右两侧爆射，形成极具东方书法力量感的放射状构图。
-
-最靠近女子的四名刺客受到强烈冲击，身体分别向左前方、右前方以及摄影机方向猛烈倒飞。
-
-摄影机随着爆发产生强烈后坐力，随后极速向后拉远。
-
-两名刺客重重落在左右前景，另外两名刺客翻滚至画面底部边缘。后方的刺客踉跄着后退，有人单膝撑地，有人重新架起钢刀。
-
-所有飞溅的黑色墨水都来自这一次真实挥刀的运动方向，墨迹不能完全遮挡女子身体。
-【00:19—00:20】收刀立势，精准衔接尾帧
-摄影机结束高速拉远，逐渐稳定在正面平视全景。
-
-严格向图2的最终画面构图收束。
-
-斗笠女子站在画面正中央，双腿分开，膝盖微屈，重心稳定。
-
-她借助上一记旋身斩结束时的惯性，将右手短刀自然转为正握，右臂向画面右侧伸展，刀尖斜指右上方，身体微微侧转，头部转向画面左侧，眼神凌厉地观察另一侧的敌人。
-
-黑色长发与斗笠系带向左侧飘动，黑色衣摆随最后一道冲击波逐渐回落。
-
-画面左前景和右前景分别倒着被击退的黑衣刺客，画面底部保留另外两名倒地刺客的局部身体。
-
-画面右侧中景，一名蒙面刺客仍然站立，手持长剑指向女子。
-
-左侧后方，一名刺客屈膝持刀准备再次进攻，远处还有几名被击退的淡墨人影。
-
-巨大的黑色泼墨笔触从女子脚下向左右两侧展开，墨滴悬落，背景是淡墨山峰、灰色云雾与大面积宣纸留白。
-
-最后0.4秒保留细微的长发飘动、衣摆回落与墨点自然晕染。
-
-第20秒精准抵达图2所呈现的构图、人物姿势、斗笠造型、刀锋方向、刺客位置、墨迹分布与黑白水墨画风。
-
-画面自然结束，不切黑，不返回真人世界，不增加其他剧情。
-【音频与音效】
-原生电影级立体声。严格禁止背景音乐、管弦乐、配乐、对白、旁白、歌词以及无意义的人声。
-- 0—1.5秒： 密集暴雨声、斗笠滴水声、黑衣人凌空坠落的破风声、钢刀震鸣声。
-- 1.5—4秒： 脚掌踩爆积水、短刀挥砍、水浪翻涌、浓墨泼洒与毛笔高速划过宣纸的声音。
-- 4—10秒： 清脆密集的金属碰撞、衣袖抽击、近身格斗闷响、刀锋从左右声道快速掠过的呼啸声。
-- 10—13秒： 轻功腾跃的空气爆破声、凌空旋转的风压声、连续三次刀刃碰撞声。
-- 13—16.5秒： 落地的低频冲击、墨水炸裂、连续的肘击与踢击声、急促而清晰的脚步声。
-- 16.5—19秒： 大招释放前极短的声学真空，随后出现极其锐利的刀锋切割声，延迟0.15秒爆发巨大的低频冲击轰鸣与泼墨声。
-- 19—20秒： 声音逐渐收敛，只保留衣摆摩擦、远处风声、一声清脆的刀刃余震与墨水滴落声。
-【负面提示词与强制约束】
-严格保持首帧与尾帧中的同一名斗笠女子，禁止改变五官、年龄、脸型、发型、服装以及武器造型。
-
-禁止斗笠脱落、斗笠变形、斗笠消失、主角分身、主角变成男性、凭空增加其他女性角色。
-
-女子全程只有一柄短刀，禁止武器复制、万剑归宗、飞剑、长柄武器、现代枪械、彩色魔法、激光、蓝色能量刀气。
-
-黑衣刺客必须从四面八方的高空跃下，禁止开场就全部站在地面，禁止整齐排队攻击，禁止围观等待，禁止刺客互相打斗。
-
-第4秒之前必须完成全部水墨转换。第4秒至第20秒严格保持纯二维手绘中国水墨动画，禁止重新变回真人，禁止进入彩色动漫世界。
-
-禁止水墨滤镜、三维人物模型、游戏CG质感、塑料皮肤、廉价粒子特效、过度运动模糊、无意义慢动作、持续摆拍、攻击落空却产生爆炸、人物漂浮、肢体融合、身体穿模、血腥肢解。
-
-禁止分屏、漫画边框、文字、字幕、数字、对话框、标志、水印与额外印章。
-
-全片核心要求：暴雨真人开场，十二名黑衣刺客从四周凌空围杀，女子一刀挥出漫天浓墨，4秒内彻底进入二维水墨世界，随后16秒持续高强度中国武术群战。刀锋即笔锋，雨水化浓墨，招招具有真实攻防与物理反馈，最终一刀破围，精准落在指定水墨尾帧。
-
+```text
 制作一支15秒、16:9横屏、24fps、电影级东方武侠动作短片。采用首尾帧生成模式，严格以上方水墨图片作为第0帧，下方真人暴雨图片作为第15秒的最终画面。
 
 延续上一场尚未结束的激烈战斗。头戴黑色斗笠的女子身处纯二维中国传统水墨画世界，周围已经倒下数名黑衣刺客，其余蒙面刺客仍然手持钢刀，从四面八方发动猛烈围攻。
@@ -809,7 +488,7 @@
 
 ## 幻影刀锋
 
-[←](README.md#ink) · [@hxhxhx0916](https://x.com/hxhxhx0916/status/2134872249501188405) · [原词](https://x.com/hxhxhx0916/status/2134872253871555007) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2134872249501188405)
+[←](README.md#ink) · [@hxhxhx0916](https://x.com/hxhxhx0916/status/2134872249501188405) · [原词](https://x.com/hxhxhx0916/status/2134872253871555007) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2134872249501188405) · 2 张角色图
 
 ```text
 【核心制作任务】
@@ -1413,7 +1092,7 @@ ARRI Alexa 35电影摄影光影质感，结合高级数字绘画艺术表现。
 
 ## 争抢最后一块饼干
 
-[←](README.md#ink) · [@caravfxaigc](https://x.com/caravfxaigc/status/2133382421525532695) · [原词](https://x.com/caravfxaigc/status/2133421633159487687) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133382421525532695) · 首帧
+[←](README.md#ink) · [@caravfxaigc](https://x.com/caravfxaigc/status/2133382421525532695) · [原词](https://x.com/caravfxaigc/status/2133421633159487687) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133382421525532695) · 首帧＋3 张参考图
 
 ```text
 {{Image 1}} 为视频第一帧，创作一部45秒、32镜、16:9横屏的纯二维手绘动作喜剧短片《就剩一粒》。家里的阿比西尼亚猫和哈士奇为最后一粒小零食大打出手，从客厅一路扭打出窗，横跨太平洋和北美大陆，打到纽约。正要打出世界末日般的最后一击，忽然听到家门开锁，两只瞬间收手，原路狂飙回家，并排坐得端端正正，等主人开门喂饭。此时，开场被它们弹起来的那一粒零食才刚刚落地。
@@ -1554,7 +1233,7 @@ ARRI Alexa 35电影摄影光影质感，结合高级数字绘画艺术表现。
 
 ## 一乘寺之战
 
-[←](README.md#ink) · [@AIC_Hugo](https://x.com/AIC_Hugo/status/2133834658768929130) · [原词](https://x.com/AIC_Hugo/status/2133834661512011941) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133834658768929130) · 首帧
+[←](README.md#ink) · [@AIC_Hugo](https://x.com/AIC_Hugo/status/2133834658768929130) · [原词](https://x.com/AIC_Hugo/status/2133834661512011941) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133834658768929130)
 
 ```text
 SCENE CONTEXT
@@ -1712,7 +1391,7 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 
 ## 涂鸦墙
 
-[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133147380900102155) · [原词](https://x.com/chigua8888ai/status/2133147519098265992) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133147380900102155) · 首帧
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133147380900102155) · [原词](https://x.com/chigua8888ai/status/2133147519098265992) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133147380900102155)
 
 ```text
 SCENE CONTEXT
@@ -1792,7 +1471,7 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 ## 湖面上的鹅
 
-[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) · [原词](https://x.com/chigua8888ai/status/2133156477305282644) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133156348649247097) · 首帧
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) · [原词](https://x.com/chigua8888ai/status/2133156477305282644) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133156348649247097)
 
 ```text
 STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one crisp shadow tone. Backgrounds like shan-shui scrolls: jade and teal mountains in soft watercolour, bands of white mist, turquoise water planes edged with gold-ochre rim lines, vermilion maples. Hand-animated elements: water as translucent turquoise with white highlight lines; fire as orange-yellow flame tongues with red-orange outlines curling into spirals; steam as cream puffs with thin brown outlines. Every hit gets black ink speed strokes and ink splatter; the strongest hits get inverted black-and-white impact frames. Sakuga on twos at 12 drawings per second, ones on the fastest strikes, smears, a held pose before each strike. Flowing continuous action: long fluid shots, every cut lands on a movement and carries it into the next shot. Palette: turquoise, jade, gold ochre, cream, vermilion. 16:9, wide compositions with lots of sky.
@@ -1866,7 +1545,7 @@ POSITIVE CONSTRAINTS: Asymmetric thirds and diagonal lines of action. Natural an
 
 ## 面摊推车
 
-[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133113043861348408) · [原词](https://x.com/chigua8888ai/status/2133113351622517024) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133113043861348408) · 首帧
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133113043861348408) · [原词](https://x.com/chigua8888ai/status/2133113351622517024) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2133113043861348408)
 
 ```text
 SCENE CONTEXT
@@ -2304,7 +1983,7 @@ No music. No speech.
 
 ## 绿电与橙焰
 
-[←](README.md#ink) · [@itxabdullaa](https://x.com/itxabdullaa/status/2134586680753713246) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134586680753713246) · 首帧
+[←](README.md#ink) · [@itxabdullaa](https://x.com/itxabdullaa/status/2134586680753713246) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2134586680753713246)
 
 ```text
 45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light, film grain. Muted teal-grey winter with vivid green lightning and orange fire.
@@ -2420,7 +2099,7 @@ AVOID. Photorealism, 3D look, digital motion blur, looping walk cycle, drone sho
 
 ## 火种落地
 
-[←](README.md#ink) · [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · [原词](https://x.com/itsPixieVerse/status/2132963377429524949) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132963372715188392) · 首帧
+[←](README.md#ink) · [@itsPixieVerse](https://x.com/itsPixieVerse/status/2132963372715188392) · [原词](https://x.com/itsPixieVerse/status/2132963377429524949) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2132963372715188392) · 首尾帧
 
 ```text
 Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
@@ -2447,7 +2126,7 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 ## 风中肖像
 
-[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132877236353278294) · [原词](https://x.com/chigua8888ai/status/2132877509951922645) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2132877236353278294) · 首帧
+[←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132877236353278294) · [原词](https://x.com/chigua8888ai/status/2132877509951922645) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/pencil-sketch.md#p-2132877236353278294)
 
 ```text
 SCENE CONTEXT
@@ -2513,7 +2192,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 ## 青橙配色的冬日对峙
 
-[←](README.md#ink) · [@jemachristian](https://x.com/jemachristian/status/2133571254758396269) · [原词](https://x.com/jemachristian/status/2133571393442766979) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133571254758396269) · 首帧
+[←](README.md#ink) · [@jemachristian](https://x.com/jemachristian/status/2133571254758396269) · [原词](https://x.com/jemachristian/status/2133571393442766979) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133571254758396269)
 
 ```text
 30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrounds, soft volumetric light, light film grain. Muted teal-grey winter afternoon where only the green lightning and orange fire are vivid. Multi-shot with hard cuts.
@@ -2638,7 +2317,7 @@ Sound follows distance. Close pawbeats, wool brushing wood, sheep bells and High
 
 ## 水彩手舞
 
-[←](README.md#short) · [@N1n3VASthR33H](https://x.com/N1n3VASthR33H/status/2135155442867446131) · [原词](https://x.com/N1n3VASthR33H/status/2135155884934500586) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135155442867446131) · 首帧
+[←](README.md#short) · [@N1n3VASthR33H](https://x.com/N1n3VASthR33H/status/2135155442867446131) · [原词](https://x.com/N1n3VASthR33H/status/2135155884934500586) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135155442867446131) · 角色图
 
 ```text
 Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animation with delicate dark ink outlines, soft textured watercolor and gouache brushwork, cool diffused lighting, crisp glossy highlights, and exquisite hand-drawn animation.
@@ -2844,7 +2523,7 @@ A Japanese winter folktale in layered woodblock prints, warm amber interiors, sn
 
 ## 画家与蓝鸟
 
-[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133969427590987921) · [原词](https://x.com/chigua8888ai/status/2133969542913437798) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133969427590987921)
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133969427590987921) · [原词](https://x.com/chigua8888ai/status/2133969542913437798) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133969427590987921) · 首帧
 
 ```text
 Continue seamlessly from the supplied image.
@@ -2914,7 +2593,7 @@ No dialogue. No narration.
 
 ## 小女孩与云
 
-[←](README.md#ink) · [@Stellakjbk](https://x.com/Stellakjbk/status/2133087312791982447) · [原词](https://x.com/Stellakjbk/status/2133087610113523961) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133087312791982447) · 首帧
+[←](README.md#ink) · [@Stellakjbk](https://x.com/Stellakjbk/status/2133087312791982447) · [原词](https://x.com/Stellakjbk/status/2133087610113523961) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2133087312791982447)
 
 ```text
 全局设定： 画面风格为细腻日系手绘水彩动画，透明水彩叠色与钢笔线稿，带有柔和纸张纹理与树叶斑驳碎光，空气中漂浮着发光微尘。 角色特征保持一致：少女米娅（深色卷发高髻系朱红发带，面带雀斑，身穿青绿刺绣外套与奶白衣袖）、白猫（戴橙色领巾）、小乌云（靛蓝色棉絮形态，尾部有V形缺口，两枚白色发光圆眼）。 全片无文字、无字幕、无水印，动作与运镜平滑流畅。 
@@ -2946,7 +2625,7 @@ Create a complete original 45-second widescreen 16:9 hand-painted anime short ca
 
 ## 引水渠上的猎鹰
 
-[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2135527719760965766) · [原词](https://x.com/chigua8888ai/status/2135527833984536620) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135527719760965766)
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2135527719760965766) · [原词](https://x.com/chigua8888ai/status/2135527833984536620) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/painterly-illustrated.md#p-2135527719760965766) · 6 张参考图
 
 ```text
 One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows, hints of oil bristle texture in the steel, wind and street mist, plane changes defined with light not outlines. Warm skin and acting of @图片 5. From a low angle looking UP from the viaduct wall we rise above the parapet. Freckled green cloaked mage @图片 3 in a dead run smashes a flying chunk of stone with a flick of amber lightning. The little brown falcon @图片 2 springs from his RIGHT gauntlet and folds its wings for a steep dive from the bridge. Follow the falcon in tight aerial formation BELOW the arches, past fluttering scrolls to the wooden passenger gondola @图片 4 suspended and STUCK under the bridge. An animated empty suit of heavy plate @图片 6 is climbing through a window. A split-second glimpse of frightened passengers through glass. Bank fast through the air with the falcon's talons RIPPING the last armored glove from the sill. The whole knight falls away into the abyss. The bird wheels up with a powerful wingbeat and we rocket past the hanging cables toward the rooftop again. Plunging parallax, legible action, crisp silhouettes, no dialogue or captions.
@@ -3085,7 +2764,7 @@ No music. Ambience: roaring fire, crumbling brick, distant sirens that never arr
 
 ## 坠落的瞬间
 
-[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2132817039484235870) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132817039484235870) · 首帧
+[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2132817039484235870) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132817039484235870)
 
 ```text
 Title: THE HOLLOW DROP
@@ -3513,7 +3192,7 @@ Overall: one unbroken take, no cuts; the camera moves smoothly to follow the act
 
 ## 码头搬运工
 
-[←](README.md#manga) · [@Adam38363368936](https://x.com/Adam38363368936/status/2132856256323076269) · [原词](https://x.com/Adam38363368936/status/2132856261251399920) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132856256323076269) · 首帧
+[←](README.md#manga) · [@Adam38363368936](https://x.com/Adam38363368936/status/2132856256323076269) · [原词](https://x.com/Adam38363368936/status/2132856261251399920) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2132856256323076269)
 
 ```text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。

@@ -6,9 +6,11 @@
 
 <a id="words"></a>
 
-## 可以复制的官方指令
+## 可灵官方提示词
 
-这些是**教学示例**。下方广告与样片另列，官方没有提供它们与这些指令逐条对应的记录。
+以下是官方示例，未附对应的成片。前两组提供中英文版本。
+
+<a id="official-0"></a>
 
 ### 古埃及金字塔 · 文生视频　[官方中英文原词](https://github.com/klingai-tech/skills/blob/fe15662b9d06d031f66bb421cacd4d3e9460df13/SKILL.md#L239-L240)
 
@@ -20,6 +22,8 @@
 Use Kling 4.5 Preview to create a cinematic explainer on the ancient Egyptian pyramids with narration, music, and SFX.
 ```
 
+<a id="official-1"></a>
+
 ### 穿搭展示 · 自带一张照片　[官方中英文原词](https://github.com/klingai-tech/skills/blob/fe15662b9d06d031f66bb421cacd4d3e9460df13/SKILL.md#L239-L240)
 
 ```text
@@ -30,17 +34,23 @@ Use Kling 4.5 Preview to create a cinematic explainer on the ancient Egyptian py
 Use Kling 4.5 Preview to turn my uploaded outfit photo into a natural, realistic UGC video in a modern home.
 ```
 
+<a id="official-2"></a>
+
 ### 冲浪跟拍 · 先试构图　[官方示例](https://github.com/klingai-tech/skills/blob/fe15662b9d06d031f66bb421cacd4d3e9460df13/api-examples.md#L160-L171)
 
 ```text
 暮色海边跟拍冲浪者，海浪拍岸
 ```
 
+<a id="official-3"></a>
+
 ### 首尾帧推进 · 自带两张图　[官方示例](https://github.com/klingai-tech/skills/blob/fe15662b9d06d031f66bb421cacd4d3e9460df13/api-examples.md#L164-L171)
 
 ```text
 镜头平稳推进
 ```
+
+<a id="official-4"></a>
 
 ### 两镜之间接动作　[可灵通用分镜模板](https://github.com/klingai-tech/workbuddy-plugin/blob/444d602aa839eb8bb455f38e7f09a5e2a0e53481/skills/kling-ai-generate-video/references/motion-and-shots.md#L96-L112)
 
@@ -51,6 +61,8 @@ Use Kling 4.5 Preview to turn my uploaded outfit photo into a natural, realistic
 镜头 2 — <时长>：<取景>；<新的叙事任务>；<主体动作>；<镜头动作>。
 连续性：保留<锚点>；通过<匹配/动作/画面方向>转场。
 ```
+
+<a id="official-5"></a>
 
 ### 玻璃瓶广告　[通用写法示例](https://github.com/klingai-tech/workbuddy-plugin/blob/444d602aa839eb8bb455f38e7f09a5e2a0e53481/skills/kling-ai-generate-video/references/motion-and-shots.md#L114-L120)
 

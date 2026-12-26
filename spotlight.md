@@ -6,7 +6,7 @@
 
 ## 鹰眼对峙
 
-[←](README.md#picks) · [@Skyebrows](https://x.com/Skyebrows/status/2133264283098362262) · [原词](https://x.com/Skyebrows/status/2133266486248800715) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133264283098362262) · 首帧
+[←](README.md#picks) · [@Skyebrows](https://x.com/Skyebrows/status/2133264283098362262) · [原词](https://x.com/Skyebrows/status/2133266486248800715) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133264283098362262) · 首帧设定图
 
 ```text
 45 seconds of ferocious theatrical Japanese fight sakuga. ABSOLUTELY NO MUSIC. SFX ONLY. Hyper-elastic squash and stretch, outrageous physical exaggeration, relentless acceleration, extraordinary traversal and inventive combat. After the opening, invent the exchanges and transitions freely.
@@ -68,7 +68,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 ## 八十年代的复古画面
 
-[←](README.md#story) · [@techhalla](https://x.com/techhalla/status/2132623978258923588) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588)
+[←](README.md#story) · [@techhalla](https://x.com/techhalla/status/2132623978258923588) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588) · 首帧
 
 ```text
 Genre: Retro-futuristic coming-of-age, magical realism, musical fantasy
@@ -612,7 +612,7 @@ She still has an entire other side to listen to.
 
 ## 厨房大乱斗
 
-[←](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132308542375837805) · [原词](https://x.com/GlitterPixely/status/2132308546289119370) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132308542375837805)
+[←](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132308542375837805) · [原词](https://x.com/GlitterPixely/status/2132308546289119370) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132308542375837805) · 首帧
 
 ```text
 {
@@ -799,7 +799,7 @@ EXCLUDE: music, musical instruments, spoken words, on-screen text, captions, log
 
 ## 仪式与意外来客
 
-[←](README.md#story) · [@techhalla](https://x.com/techhalla/status/2132687098834829537) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-the-last-summoning-cosmic-horror-ritual-34829537)
+[←](README.md#story) · [@techhalla](https://x.com/techhalla/status/2132687098834829537) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-the-last-summoning-cosmic-horror-ritual-34829537) · 首帧
 
 ```text
 Genre: Cinematic dark fantasy, cosmic horror
@@ -1098,7 +1098,7 @@ The entire sequence is built around a progressive transfer of power. The necroma
 
 <a id="p-2132268398503772345"></a>
 
-## 黄夹克与蝙蝠
+## 黄夹克女孩与棒球棍
 
 [←](README.md#manga) · [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132268398503772345)
 
@@ -1235,7 +1235,7 @@ The entire sequence is built around a progressive transfer of power. The necroma
 
 <a id="p-2131699087586328885"></a>
 
-## 雨水与慢动作
+## 咖啡座反击
 
 [←](README.md#battle) · [@agi_aibusi](https://x.com/agi_aibusi/status/2131699087586328885) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885)
 
@@ -1299,7 +1299,7 @@ The viewer must feel growing anger at the man's harassment and admiration for he
 
 ## 淹水的机房教堂
 
-[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2134064397677219878) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134064397677219878) · 首帧
+[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2134064397677219878) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134064397677219878)
 
 ```text
 FLOODED SERVER CATHEDRAL — BRICK PROTOCOL
@@ -1431,7 +1431,7 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 ## 三名女剑客的片头
 
-[←](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132486054884122638) · [原词](https://x.com/GlitterPixely/status/2132486059233517797) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132486054884122638)
+[←](README.md#picks) · [@GlitterPixely](https://x.com/GlitterPixely/status/2132486054884122638) · [原词](https://x.com/GlitterPixely/status/2132486059233517797) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132486054884122638) · 首帧
 
 ```text
 {

@@ -6,7 +6,7 @@
 
 ## 同一参考板里的四位主角
 
-[←](README.md#sport) · [@yzr_koba](https://x.com/yzr_koba/status/2132732393937125448) · [原词](https://x.com/yzr_koba/status/2132732400354386158) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132732393937125448) · 首帧
+[←](README.md#sport) · [@yzr_koba](https://x.com/yzr_koba/status/2132732393937125448) · [原词](https://x.com/yzr_koba/status/2132732400354386158) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132732393937125448) · 首帧设定图
 
 ```text
 @ image_1 is a reference board for this film, not a scene of it. It is on screen for the first frame only. On the very next frame there is a hard cut straight into Shot 1 below. Reproduce the finished film that the board's materials describe — do not animate the board itself. After the first frame the board, its white ground, its panel edges and its captions are gone for good.
@@ -82,7 +82,7 @@ Exactly four heroes and one golem. Each is a single continuous instance for the 
 
 ## 月光卧室摔跤
 
-[←](README.md#sport) · [@ai_am_furufuru](https://x.com/ai_am_furufuru/status/2135341067650343118) · [原词](https://x.com/ai_am_furufuru/status/2135342040275697790) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135341067650343118) · 首帧
+[←](README.md#sport) · [@ai_am_furufuru](https://x.com/ai_am_furufuru/status/2135341067650343118) · [原词](https://x.com/ai_am_furufuru/status/2135342040275697790) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135341067650343118)
 
 ```text
 SCENE CONTEXT
@@ -293,7 +293,7 @@ Animated primarily on twos at 12 unique drawings per second, switching to ones a
 
 ## 穹顶下的五人舞台
 
-[←](README.md#sport) · [@Ukiyo_il](https://x.com/Ukiyo_il/status/2134426199623717084) · [原词](https://x.com/Ukiyo_il/status/2134426203830567022) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2134426199623717084) · 首帧
+[←](README.md#sport) · [@Ukiyo_il](https://x.com/Ukiyo_il/status/2134426199623717084) · [原词](https://x.com/Ukiyo_il/status/2134426203830567022) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2134426199623717084) · 首帧设定图
 
 ```text
 REFERENCE SHEET. The first frame is not part of the film: it is a reference sheet. The sheet is silent and is not shown: the film begins on the very next frame with a hard cut to shot 1, full frame, and never shows the sheet or its panels again. The panels are design reference only. People and places look exactly like their panels. Poses, framing and action come only from the text. All timings count from the cut.
@@ -894,7 +894,7 @@ Negative:
 
 ## 追赶火花
 
-[←](README.md#sport) · [@kaizenbuild](https://x.com/kaizenbuild/status/2134181464866435359) · [原词](https://x.com/kaizenbuild/status/2134181545631998344) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134181464866435359) · 首帧
+[←](README.md#sport) · [@kaizenbuild](https://x.com/kaizenbuild/status/2134181464866435359) · [原词](https://x.com/kaizenbuild/status/2134181545631998344) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134181464866435359) · 首帧 · 在可灵里设 32 秒、16∶9
 
 ```text
 {
@@ -1050,9 +1050,13 @@ Negative:
 
 <a id="p-2132500884760486032"></a>
 
-## 运动线条
+## 血管里的追逐战
 
 [←](README.md#sport) · [@KEETY2591756](https://x.com/KEETY2591756/status/2132500884760486032) · [原词](https://x.com/KEETY2591756/status/2132500889726505082) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132500884760486032) · 首帧
+
+每段都带上同一份角色设定和作画要求。
+
+**血管里的追逐 · 15 秒**
 
 ```text
 添付画像から2Dアニメスタイルで動画化。内容は下記で絵のスタイルは手書き風で荒々しく。輪郭線が走り出すような印象に。カメラアングルは下記の他に、極端なローアングル、極端なハイアングルを繰り返して飽きさせないように。
@@ -1088,6 +1092,7 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 所有动作必须具有明确的重量感、惯性、加速度和空间连续性。
 保持角色面部与身体结构清晰，背景在超高速运动时转化为具有手绘笔触的彩色流线。
 全程纯2D动画表现，追求极高密度的原创动作作画与令人震撼的视觉冲击。
+
 ② 前半 0～15秒
 【第一章：血色洪流】
 15秒，高速奇幻动作战斗动画。
@@ -1141,6 +1146,71 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 两人同时被乳白色洪流吞没。
 整个画面迅速过曝，彻底转化为纯白色空间。
 以充满强烈白光的画面结束，为下一段战斗自然衔接。
+
+ネガティブ：
+禁止3D CG渲染，禁止真人电影风格，禁止写实摄影，禁止游戏过场动画质感，禁止塑料质感，禁止廉价AI动画风格。
+禁止角色变脸，禁止角色年龄改变，禁止服装改变，禁止恶魔与天使的角色特征互换。
+禁止恶魔的VR眼镜消失，禁止VR眼镜变成普通眼镜，禁止露出恶魔的双眼，禁止白色侧面外壳改变颜色。
+禁止恶魔角消失，禁止黑色羽毛翅膀变成蝙蝠翅膀，禁止天使的白色翅膀变成黑色。
+禁止多余的手臂、腿部、手指和翅膀，禁止身体结构错误，禁止角色融合，禁止角色穿模。
+禁止角色长时间静止，禁止僵硬飞行，禁止简单图片平移，禁止PPT式动画，禁止仅仅依靠镜头缩放表现动作。
+禁止持续慢动作，禁止无意义的镜头抖动，禁止过度运动模糊，禁止角色主体失焦。
+禁止血液变成普通的清水，禁止红细胞变成普通红色气球，禁止白细胞变成普通白色石头。
+所有血液飞溅均来自人体内部原有的血液环境。
+禁止人物肢体断裂，禁止开放性伤口，禁止内脏破裂。
+禁止新增人物，禁止画面出现文字、字幕、旁白、水印和LOGO。
+作画は、
+【最高优先级：极限手绘作画表现】
+追求日本剧场版动画中最具爆发力的神级动作原画表现。
+在高速动作的瞬间，允许角色轮廓产生极短暂的夸张拉伸与透视变形，随后立即恢复准确的人体比例。
+大量使用手绘拖影、残像、飞白、粗糙铅笔线、狂野的墨水笔触、未完全闭合的动态轮廓线、极端鱼眼透视和强烈的画面压缩感。
+动作爆发时，背景可以瞬间简化为纯白、纯黑、鲜红色或者密集的放射状手绘速度线。
+斩击光效必须具有手绘动画独特的不规则形状与锋利笔触，具有粗细变化和自然消散的尾迹。
+风压必须清晰可见，如同大量凌乱的白色线条在角色周围爆炸般扩散。
+血液飞沫必须具有大小不一、形状不规则、充满方向性的手绘表现。
+让角色不断冲出画面边缘，再从意想不到的角度重新进入画面。
+镜头大胆、疯狂、自由，动作充满重量、弹性与爆发力。
+极短暂的寂静之后立即爆发更加猛烈的高速动作。
+每一秒都具有令人惊讶的视觉变化，每一个关键动作都可以成为一张具有艺术表现力的动画原画。
+```
+
+**血流上的倒影 · 15 秒**
+
+```text
+添付画像から2Dアニメスタイルで動画化。内容は下記で絵のスタイルは手書き風で荒々しく。輪郭線が走り出すような印象に。カメラアングルは下記の他に、極端なローアングル、極端なハイアングルを繰り返して飽きさせないように。
+① 共通プロンプト（全パートに使用）
+日本顶级剧场版2D手绘动画，16:9宽银幕构图，极高质量的传统赛璐璐动画，精美细腻的角色作画，充满爆发力的动作原画，锐利而富有变化的手绘轮廓线，电影级光影表现。
+整体风格严格参考上传的图片，保持完全一致的角色设计、人体比例、服装细节、色彩风格与机械质感。
+【主要角色A：黑翼恶魔】
+黑色短发的日本成年男性，略微凌乱的黑发，头顶长着两只黑色弯曲的小恶魔角，佩戴着黑色正面、白色侧面外壳、黑色固定头带的VR头戴式眼镜。
+VR眼镜始终完整遮挡双眼，绝对不能摘下。
+身穿白色长袖商务衬衫、深红色领带、黑色西装长裤、黑色皮鞋，背部长着一对巨大的黑色羽毛翅膀。
+保留参考图中黑色双头长柄武器的外观设计。
+他的领带、衬衫、黑发以及翅膀上的每一层羽毛都会受到高速气流的影响。
+【主要角色B：白翼天使】
+与黑翼恶魔拥有相似的面部轮廓、身材比例和年龄的日本成年男性，银白色凌乱短发，头顶悬浮着纤细的金色光环。
+佩戴纯白色VR眼镜，身穿白色商务衬衫、白色西装长裤、白色皮鞋以及浅金色领带。
+背部长着巨大而华丽的纯白色羽毛翅膀，周围漂浮着金色光粒与白色羽毛。
+拥有与恶魔形成视觉对称的银白色幻想武器。
+两人如同同一个人的光明与黑暗分身。
+【世界观】
+整个故事发生在人体内部的微观世界。
+巨大的血管如同深不见底的地下峡谷，半透明、湿润、具有生命脉动的粉红色血管壁，纵横交错的毛细血管，奔腾咆哮的鲜红色血液洪流。
+无数巨大红细胞如同双面凹陷的红色圆盘，在血液中翻滚、旋转、互相碰撞。
+体积更加巨大的乳白色白细胞，拥有柔软、不规则、颗粒状的半透明表面。
+血液拥有强烈的流动性、黏稠感、镜面反射以及鲜红色高光。
+整个空间没有固定的上下方向，角色可以自由飞行、悬浮、俯冲、旋转，在血液洪流之间高速移动。
+【动作与摄影风格】
+超高速、极端动态透视、疯狂的摄影机运动、强烈的空间纵深感。
+采用日本手绘动画特有的高速作画技术。
+大量使用手绘速度线、风压线、动态残影、瞬间拉伸变形、夸张透视、冲击帧、黑白闪帧、手绘斩击光效、飞溅的血液、羽毛、碎片和不规则笔触。
+通过高速运动与极短暂的静止形成强烈节奏反差。
+摄影机自由穿梭于两名角色之间，快速改变正面、背面、侧面、俯视、仰视和倾斜构图。
+大胆使用180度环绕、360度翻滚、超低空贴面追踪、极近距离面部特写以及突然拉远的超大全景。
+所有动作必须具有明确的重量感、惯性、加速度和空间连续性。
+保持角色面部与身体结构清晰，背景在超高速运动时转化为具有手绘笔触的彩色流线。
+全程纯2D动画表现，追求极高密度的原创动作作画与令人震撼的视觉冲击。
+
 ③ 中盤 15～30秒
 【第二章：镜面血流与黑暗深渊】
 15秒，延续上一段动画最后的纯白色画面。
@@ -1205,6 +1275,71 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 无数红细胞、白细胞、黑白羽毛与血液微粒漂浮在两人之间。
 摄影机缓慢靠近两人之间的中心位置。
 突然，双方同时消失，只留下两圈巨大的空气冲击波。
+
+ネガティブ：
+禁止3D CG渲染，禁止真人电影风格，禁止写实摄影，禁止游戏过场动画质感，禁止塑料质感，禁止廉价AI动画风格。
+禁止角色变脸，禁止角色年龄改变，禁止服装改变，禁止恶魔与天使的角色特征互换。
+禁止恶魔的VR眼镜消失，禁止VR眼镜变成普通眼镜，禁止露出恶魔的双眼，禁止白色侧面外壳改变颜色。
+禁止恶魔角消失，禁止黑色羽毛翅膀变成蝙蝠翅膀，禁止天使的白色翅膀变成黑色。
+禁止多余的手臂、腿部、手指和翅膀，禁止身体结构错误，禁止角色融合，禁止角色穿模。
+禁止角色长时间静止，禁止僵硬飞行，禁止简单图片平移，禁止PPT式动画，禁止仅仅依靠镜头缩放表现动作。
+禁止持续慢动作，禁止无意义的镜头抖动，禁止过度运动模糊，禁止角色主体失焦。
+禁止血液变成普通的清水，禁止红细胞变成普通红色气球，禁止白细胞变成普通白色石头。
+所有血液飞溅均来自人体内部原有的血液环境。
+禁止人物肢体断裂，禁止开放性伤口，禁止内脏破裂。
+禁止新增人物，禁止画面出现文字、字幕、旁白、水印和LOGO。
+作画は、
+【最高优先级：极限手绘作画表现】
+追求日本剧场版动画中最具爆发力的神级动作原画表现。
+在高速动作的瞬间，允许角色轮廓产生极短暂的夸张拉伸与透视变形，随后立即恢复准确的人体比例。
+大量使用手绘拖影、残像、飞白、粗糙铅笔线、狂野的墨水笔触、未完全闭合的动态轮廓线、极端鱼眼透视和强烈的画面压缩感。
+动作爆发时，背景可以瞬间简化为纯白、纯黑、鲜红色或者密集的放射状手绘速度线。
+斩击光效必须具有手绘动画独特的不规则形状与锋利笔触，具有粗细变化和自然消散的尾迹。
+风压必须清晰可见，如同大量凌乱的白色线条在角色周围爆炸般扩散。
+血液飞沫必须具有大小不一、形状不规则、充满方向性的手绘表现。
+让角色不断冲出画面边缘，再从意想不到的角度重新进入画面。
+镜头大胆、疯狂、自由，动作充满重量、弹性与爆发力。
+极短暂的寂静之后立即爆发更加猛烈的高速动作。
+每一秒都具有令人惊讶的视觉变化，每一个关键动作都可以成为一张具有艺术表现力的动画原画。
+```
+
+**心脏前的决战 · 15 秒**
+
+```text
+添付画像から2Dアニメスタイルで動画化。内容は下記で絵のスタイルは手書き風で荒々しく。輪郭線が走り出すような印象に。カメラアングルは下記の他に、極端なローアングル、極端なハイアングルを繰り返して飽きさせないように。
+① 共通プロンプト（全パートに使用）
+日本顶级剧场版2D手绘动画，16:9宽银幕构图，极高质量的传统赛璐璐动画，精美细腻的角色作画，充满爆发力的动作原画，锐利而富有变化的手绘轮廓线，电影级光影表现。
+整体风格严格参考上传的图片，保持完全一致的角色设计、人体比例、服装细节、色彩风格与机械质感。
+【主要角色A：黑翼恶魔】
+黑色短发的日本成年男性，略微凌乱的黑发，头顶长着两只黑色弯曲的小恶魔角，佩戴着黑色正面、白色侧面外壳、黑色固定头带的VR头戴式眼镜。
+VR眼镜始终完整遮挡双眼，绝对不能摘下。
+身穿白色长袖商务衬衫、深红色领带、黑色西装长裤、黑色皮鞋，背部长着一对巨大的黑色羽毛翅膀。
+保留参考图中黑色双头长柄武器的外观设计。
+他的领带、衬衫、黑发以及翅膀上的每一层羽毛都会受到高速气流的影响。
+【主要角色B：白翼天使】
+与黑翼恶魔拥有相似的面部轮廓、身材比例和年龄的日本成年男性，银白色凌乱短发，头顶悬浮着纤细的金色光环。
+佩戴纯白色VR眼镜，身穿白色商务衬衫、白色西装长裤、白色皮鞋以及浅金色领带。
+背部长着巨大而华丽的纯白色羽毛翅膀，周围漂浮着金色光粒与白色羽毛。
+拥有与恶魔形成视觉对称的银白色幻想武器。
+两人如同同一个人的光明与黑暗分身。
+【世界观】
+整个故事发生在人体内部的微观世界。
+巨大的血管如同深不见底的地下峡谷，半透明、湿润、具有生命脉动的粉红色血管壁，纵横交错的毛细血管，奔腾咆哮的鲜红色血液洪流。
+无数巨大红细胞如同双面凹陷的红色圆盘，在血液中翻滚、旋转、互相碰撞。
+体积更加巨大的乳白色白细胞，拥有柔软、不规则、颗粒状的半透明表面。
+血液拥有强烈的流动性、黏稠感、镜面反射以及鲜红色高光。
+整个空间没有固定的上下方向，角色可以自由飞行、悬浮、俯冲、旋转，在血液洪流之间高速移动。
+【动作与摄影风格】
+超高速、极端动态透视、疯狂的摄影机运动、强烈的空间纵深感。
+采用日本手绘动画特有的高速作画技术。
+大量使用手绘速度线、风压线、动态残影、瞬间拉伸变形、夸张透视、冲击帧、黑白闪帧、手绘斩击光效、飞溅的血液、羽毛、碎片和不规则笔触。
+通过高速运动与极短暂的静止形成强烈节奏反差。
+摄影机自由穿梭于两名角色之间，快速改变正面、背面、侧面、俯视、仰视和倾斜构图。
+大胆使用180度环绕、360度翻滚、超低空贴面追踪、极近距离面部特写以及突然拉远的超大全景。
+所有动作必须具有明确的重量感、惯性、加速度和空间连续性。
+保持角色面部与身体结构清晰，背景在超高速运动时转化为具有手绘笔触的彩色流线。
+全程纯2D动画表现，追求极高密度的原创动作作画与令人震撼的视觉冲击。
+
 ④ ラストバトル 30～45秒
 【第三章：心脏之上的最终决战】
 15秒，整部动画最疯狂、最华丽、作画密度最高的最终高潮。
@@ -1276,6 +1411,7 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 伴随最后一次巨大的心跳，画面瞬间切黑。
 留下强烈的悬念。
 禁止出现任何文字、字幕和片尾标志。
+
 ネガティブ：
 禁止3D CG渲染，禁止真人电影风格，禁止写实摄影，禁止游戏过场动画质感，禁止塑料质感，禁止廉价AI动画风格。
 禁止角色变脸，禁止角色年龄改变，禁止服装改变，禁止恶魔与天使的角色特征互换。
@@ -1468,7 +1604,7 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 
 ## 披萨和汉堡对决
 
-[←](README.md#sport) · [@Just_sharon7](https://x.com/Just_sharon7/status/2135012307361202675) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135012307361202675) · 首帧
+[←](README.md#sport) · [@Just_sharon7](https://x.com/Just_sharon7/status/2135012307361202675) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2135012307361202675) · 参考视频
 
 ```text
 Style: High-budget Japanese action anime, hand-drawn 2D animation, 24fps, cinematic combat choreography.
@@ -1935,7 +2071,7 @@ Leave out: subtitles, on-screen text, slow motion, fades other than the last cut
 
 ## 泳池水汽
 
-[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133085384133521698) · [原词](https://x.com/chigua8888ai/status/2133085552169865577) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133085384133521698) · 首帧
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133085384133521698) · [原词](https://x.com/chigua8888ai/status/2133085552169865577) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133085384133521698)
 
 ```text
 SCENE CONTEXT
@@ -2013,7 +2149,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 ## 胶片格之间的自行车
 
-[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133129661739839793) · [原词](https://x.com/chigua8888ai/status/2133129855457972487) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133129661739839793) · 首帧
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133129661739839793) · [原词](https://x.com/chigua8888ai/status/2133129855457972487) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133129661739839793)
 
 ```text
 SCENE CONTEXT
@@ -2251,7 +2387,7 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 
 ## 猫眼视角
 
-[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132891576611545104) · [原词](https://x.com/chigua8888ai/status/2132891823865844081) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132891576611545104) · 首帧
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132891576611545104) · [原词](https://x.com/chigua8888ai/status/2132891823865844081) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132891576611545104)
 
 ```text
 SCENE CONTEXT
@@ -2480,7 +2616,7 @@ No dialogue, no subtitles, no glossy modern anime aesthetic, no CGI, no photorea
 
 ## 古堡降雪
 
-[←](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2133155560715637228) · [原词](https://x.com/Mayz1169/status/2133155826454216833) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133155560715637228) · 首帧
+[←](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2133155560715637228) · [原词](https://x.com/Mayz1169/status/2133155826454216833) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133155560715637228)
 
 ```text
 Japanese TV anime, clean cel shading, crisp thin lineart, night, heavy snowfall, gothic castle courtyard with stone arches, wall lanterns and a frozen fountain, navy and ice-blue palette. Start exactly from the first frame: the red-haired woman on the left and the blonde witch girl on the right, side by side. Two characters only: the red-haired woman (single red braid over her shoulder, golden ringed eyes, white shirt, black tie, long black coat) and the blonde witch girl (golden-blonde very long straight hair, silver-grey eyes, Slytherin uniform: black robe with green lining, grey vest, green-silver striped tie, grey pleated skirt). Keep both designs identical in every shot. No blood, no gore, no injuries shown. Dialogue in English, calm and short. Hard cuts, no white flash, no whip pans.
@@ -2639,7 +2775,7 @@ Starts with an exact wide cinematic establishing shot matching the reference ima
 
 ## 神社与水中金鱼
 
-[←](README.md#sport) · [@neco1751662](https://x.com/neco1751662/status/2131687577413714171) · [原词](https://x.com/neco1751662/status/2131687580085444699) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2131687577413714171)
+[←](README.md#sport) · [@neco1751662](https://x.com/neco1751662/status/2131687577413714171) · [原词](https://x.com/neco1751662/status/2131687580085444699) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2131687577413714171) · 首帧
 
 ```text
 劇場版ハイクオリティ日本アニメーション。2D手描き作画、繊細でシャープな輪郭線、セルルック、圧倒的な作画枚数による滑らかな高速アクション。大胆なパース、ダイナミックなカメラワーク、緩急のある映画的なカット割り。16:9。
@@ -2750,7 +2886,7 @@ The film should feel like a premium romantic anime celebrating love, teamwork, h
 
 ## 冰淇淋融化
 
-[←](README.md#short) · [@MariaHayesAI](https://x.com/MariaHayesAI/status/2133397462413201561) · [原词](https://x.com/MariaHayesAI/status/2133397714671169569) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133397462413201561)
+[←](README.md#short) · [@MariaHayesAI](https://x.com/MariaHayesAI/status/2133397462413201561) · [原词](https://x.com/MariaHayesAI/status/2133397714671169569) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133397462413201561) · 2 张角色图
 
 ```text
 10秒間、縦画面9:16、24fps。最高峰の日本劇場版バトルアニメーションを制作する。
@@ -2990,7 +3126,7 @@ End with the feeling that the destination doesn't matter when you're traveling w
 
 ## 从踢腿切到烘干机
 
-[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133226514930102705) · [原词](https://x.com/chigua8888ai/status/2133226681574068571) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133226514930102705)
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133226514930102705) · [原词](https://x.com/chigua8888ai/status/2133226681574068571) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133226514930102705) · 首帧
 
 ```text
 15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. Left: older woman, swept silver hair, dark sunglasses, lavender tracksuit, long pearls. Right: big man, blue pompadour, green-white checks, blue sneakers, ONE lidded white coffee cup. Preserve both designs, weight and proportions in every shot.
@@ -3018,7 +3154,7 @@ Fast physical comedy. Crisp contacts and recovery, elastic cloth, grounded feet.
 
 ## 围栏旁接球
 
-[←](README.md#sport) · [@itsPolloAI](https://x.com/itsPolloAI/status/2133935162119561501) · [原词](https://x.com/itsPolloAI/status/2133935165944775088) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133935162119561501) · 首帧
+[←](README.md#sport) · [@itsPolloAI](https://x.com/itsPolloAI/status/2133935162119561501) · [原词](https://x.com/itsPolloAI/status/2133935165944775088) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133935162119561501)
 
 ```text
 Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocking. Animate from frame one. No opening establishing shot, no titles or dialogue. Use extreme wide-angle foreshortening, brief hand-drawn smear poses at peak speed and crisp readable silhouettes. Hard cuts on movement. No 3D rendering, text, logos or slow intro.

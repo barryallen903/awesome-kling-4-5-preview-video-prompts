@@ -402,7 +402,7 @@ Jazz Funk式交叉步。
 
 ## 与巴哥犬打拳
 
-[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134796129053397277) · [原词](https://x.com/chigua8888ai/status/2134796299874841026) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2134796129053397277)
+[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2134796129053397277) · [原词](https://x.com/chigua8888ai/status/2134796299874841026) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2134796129053397277) · 首帧
 
 ```text
 嚴格以提供的圖片作為動畫第一幀與唯一角色造型參考，30秒，16:9橫幅，15個連續動態鏡頭。高爆發力的二維手繪格鬥動畫，融合荒誕肢體喜劇、極端卡通物理、誇張魚眼透視、瘋狂彈性形變與高速近身格鬥。
@@ -662,7 +662,7 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 
 ## 爵士列车
 
-[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132988638179029061) · [原词](https://x.com/chigua8888ai/status/2132988947659985151) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132988638179029061) · 首帧
+[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132988638179029061) · [原词](https://x.com/chigua8888ai/status/2132988947659985151) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132988638179029061)
 
 ```text
 TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph poles under a white sky. The train is alive: the locomotive at its front has two round eyes in its headlamps and puffs smoke rings; its wheels stretch into ovals as they roll; the three boxcars behind it hump up and down one after another like a caterpillar. Far ahead on screen-right stands a flat-topped rock with a small black tunnel mouth.
@@ -710,7 +710,7 @@ KEEP: black-and-white rubber-hose cartoon look in every shot, no colour, no 3D; 
 
 ## 漫画格漏水
 
-[←](README.md#picks) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133202525713310067) · [原词](https://x.com/chigua8888ai/status/2133202708538794063) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133202525713310067) · 首帧
+[←](README.md#picks) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133202525713310067) · [原词](https://x.com/chigua8888ai/status/2133202708538794063) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133202525713310067)
 
 ```text
 SCENE CONTEXT
@@ -1008,7 +1008,7 @@ The emotional progression should be urgency, surprise, fear, comedy, acceptance,
 
 ## 复古太空追逐
 
-[←](README.md#manga) · [@TopviewAIhq](https://x.com/TopviewAIhq/status/2133886894555779500) · [原词](https://x.com/TopviewAIhq/status/2133887035614371859) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133886894555779500) · 首帧
+[←](README.md#manga) · [@TopviewAIhq](https://x.com/TopviewAIhq/status/2133886894555779500) · [原词](https://x.com/TopviewAIhq/status/2133887035614371859) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133886894555779500)
 
 ```text
 A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the cockpit, setting up a closing payoff planted in the opening second. No subtitles, no title cards, no dialogue. Keep the sense of speed and spatial clarity razor-sharp—strictly hand-drawn 2D animation, zero 3D game rendering or photorealistic CGI.
@@ -1042,7 +1042,7 @@ Audio: a tight, driving string score, close-up cockpit resonance, metallic cable
 
 ## 八角笼比赛
 
-[←](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · [原词](https://x.com/MANISH1027512/status/2132747963575533665) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132747960882807076) · 首帧
+[←](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132747960882807076) · [原词](https://x.com/MANISH1027512/status/2132747963575533665) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132747960882807076) · 首尾帧
 
 ```text
 45秒，9:16。成年职业选手的精彩综合格斗表演赛，二维彩色剧画体育动画，精准可控的竞技动作，干净利落。沿用首尾原画的两名原创选手、墨线、冷白顶光、暗红弹性地垫、八角围网与软包立柱。两人各自穿完整的专业运动服，手臂护具与护腿清楚。广角镜头贴近拳脚，放大迎面扑来的拳套和护腿，镜头从交错的护臂间穿过，顺着出招方向切换机位。侧闪抢位，格挡后立即突进，反击在对手收招前插入。关键碰撞处闪过一两帧朱红与青白的干刷墨迹，随即恢复原画质感。全片只有这两位选手。
@@ -1084,7 +1084,7 @@ Audio: a tight, driving string score, close-up cockpit resonance, metallic cable
 
 ## 硫黄色的天空
 
-[←](README.md#manga) · [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC/status/2133187686122799361) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133187686122799361)
+[←](README.md#manga) · [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC/status/2133187686122799361) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133187686122799361) · 首帧
 
 ```text
 STYLE & VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cross-hatched shadows, raw brushwork textures, toxic sulfuric-yellow backlit sky, crimson mist, and splatter accents of the starting frame. Blend tactile comic-book cel shading with explosive Madhouse Studio Sakuga choreography, violent smear frames, severe fisheye perspective distortion, and stark black-and-white / burnt-amber impact frames. Relentless 3D-space camera movement with zero static holds. No on-screen text, no captions, no subtitles.
@@ -1161,7 +1161,7 @@ TALK. 无对白，无字幕，无文字。
 
 ## 折纸青蛙
 
-[←](README.md#short) · [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) · [原词](https://x.com/Bert45492176/status/2133951689770295442) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2133951528029639024)
+[←](README.md#short) · [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) · [原词](https://x.com/Bert45492176/status/2133951689770295442) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2133951528029639024) · 画风参考图
 
 ```text
 生成一段15秒的高品质二维手绘荒诞喜剧动画，主题为《奶蛙瘦了》，16:9横屏，24fps。
@@ -1489,7 +1489,7 @@ AUDIO: no music. Steel tables scraping, a stool falling, trays crashing, pans cl
 
 ## 墨水耗尽
 
-[←](README.md#manga) · [@openart_ai](https://x.com/openart_ai/status/2133342568356433974) · [原词](https://x.com/openart_ai/status/2133343103885205823) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133342568356433974)
+[←](README.md#manga) · [@openart_ai](https://x.com/openart_ai/status/2133342568356433974) · [原词](https://x.com/openart_ai/status/2133343103885205823) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133342568356433974) · 首帧
 
 ```text
 OUT OF INK. Exactly 30 seconds. A hand-drawn manga chase in which a courier outruns the ink drawing her. Sena discovers she can leave the panel, but so can the wolf. The only way to stop it is to change the shape of the page.
@@ -1610,7 +1610,7 @@ The camera settles into a low-angle hero shot, Santa’s white hair and fur-trim
 
 ## 月夜木刻对决
 
-[←](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132761462506663976) · [原词](https://x.com/MANISH1027512/status/2132761465056870567) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132761462506663976) · 首帧
+[←](README.md#manga) · [@MANISH1027512](https://x.com/MANISH1027512/status/2132761462506663976) · [原词](https://x.com/MANISH1027512/status/2132761465056870567) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2132761462506663976) · 首尾帧
 
 ```text
 45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。

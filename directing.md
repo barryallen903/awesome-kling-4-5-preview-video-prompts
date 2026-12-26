@@ -102,9 +102,9 @@ IMAX电影级变形宽银幕调度：贴身手持肉搏跟拍、90度垂直上�
 
 <a id="p-2134639518481588382"></a>
 
-## 石林追逐的首尾帧
+## 森林公园的石阶追逐
 
-[←](README.md#battle) · [@SherechoZhe](https://x.com/SherechoZhe/status/2134639518481588382) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-forest-chase-storyboard-test-with-midjourney-v9-and-kling-4-5-81588382) · 首尾帧
+[←](README.md#battle) · [@SherechoZhe](https://x.com/SherechoZhe/status/2134639518481588382) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-forest-chase-storyboard-test-with-midjourney-v9-and-kling-4-5-81588382)
 
 ```text
 【整体视觉风格】
@@ -338,7 +338,7 @@ NO BGM — no background music of any kind. No score, no soundtrack, no instrume
 
 ## 双人对峙到交锋
 
-[←](README.md#battle) · [@IqrasaifiAI](https://x.com/IqrasaifiAI/status/2136042974261993975) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-frieren-versus-sung-jinwoo-61993975)
+[←](README.md#battle) · [@IqrasaifiAI](https://x.com/IqrasaifiAI/status/2136042974261993975) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-frieren-versus-sung-jinwoo-61993975) · 2 张角色图
 
 ```text
 High-budget 2D anime action, cel shading with bold ink outlines, painterly
@@ -588,9 +588,9 @@ Sound: soft lounge ambience, ice clinking in the glass, the robe swishing, foots
 
 <a id="p-2135331423481676177"></a>
 
-## 两张人物设定图与场景图
+## 梵高与特斯拉的麦田对决
 
-[←](README.md#story) · [@yeshanghui](https://x.com/yeshanghui/status/2135331423481676177) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-van-gogh-vs-tesla-fight-prompt-for-kling-4-5-with-reference-sheets-81676177)
+[←](README.md#story) · [@yeshanghui](https://x.com/yeshanghui/status/2135331423481676177) · [▶ 31秒](https://x.com/yeshanghui/status/2135250206295998464) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-van-gogh-vs-tesla-fight-prompt-for-kling-4-5-with-reference-sheets-81676177) · 首帧＋2 张角色图
 
 ```text
 【参考图与首帧】

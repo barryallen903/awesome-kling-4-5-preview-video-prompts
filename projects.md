@@ -21,7 +21,7 @@
 | [国风神话场面](directing.md#p-2134215963264659636) | [@TanLuAI](https://x.com/TanLuAI/status/2134215963264659636) | 参考首帧 | 社区收录 |
 | [雨水与慢动作](spotlight.md#p-2131699087586328885) | [@agi_aibusi](https://x.com/agi_aibusi/status/2131699087586328885) | 慢动作 | 社区收录 |
 | [石林追逐的首尾帧](directing.md#p-2134639518481588382) | [@SherechoZhe](https://x.com/SherechoZhe/status/2134639518481588382) | 首尾帧 | 社区收录 |
-| [两张人物设定图与场景图](directing.md#p-2135331423481676177) | [@yeshanghui](https://x.com/yeshanghui/status/2135331423481676177) | 两张人物图与场景图 | 社区收录 |
+| [梵高与特斯拉的麦田对决](directing.md#p-2135331423481676177) | [@yeshanghui](https://x.com/yeshanghui/status/2135331423481676177) | 两张人物图与场景图 | 社区收录 |
 | [对称构图的科幻喜剧](directing.md#p-2131894892901355572) | [@plasm0](https://x.com/plasm0/status/2131894892901355572) | 固定机位 | 社区收录 |
 | [落日海岸的复古追车](directing.md#p-2135178562038628806) | [@janmexico](https://x.com/janmexico/status/2135178562038628806) | 追车 | 社区收录 |
 | [数码产品的失重拆装](directing.md#p-2135072892421361799) | [@janmexico](https://x.com/janmexico/status/2135072892421361799) | 产品特写 | 社区收录 |
