@@ -1,8 +1,25 @@
 # Awesome Kling 4.5 Preview Video Prompts
 
-**226 组提示词与分镜**　点图或标题读原词，点 ▶ 看作品。　[按风格找](prompts.md) · [抖音与 B 站](chinese.md) · [更多作品](live.md)
+[**47 部故事片**](stories.md)　[**31 条短镜头**](shorts.md)　[方棏木公开课](shorts.md#fang)　[可灵官方](official.md)　[抖音高赞](chinese.md#hits)
+
+点图读分镜或原词，点 ▶ 看作品。画廊 226 组，另有 8 份[创作者手稿与节选](originals.md)。
+
+[小羊的 18 段原词](originals.md#sheep) · [海港追逐的 19 组分镜](originals.md#harbor) · [八段斗诗](originals.md#poem) · [参考图怎么放](official.md#assets)
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="itokiri.md"><img src="https://i.ytimg.com/vi/MSP-4RSH1dY/hqdefault.jpg" alt="ITOKIRI" width="100%"></a><br><a href="itokiri.md"><b>ITOKIRI</b></a><br><sub><a href="https://www.youtube.com/watch?v=MSP-4RSH1dY">▶ 4:17</a> · 15 场原词导航</sub></td>
+<td width="33%" valign="top"><a href="stories.md#cn-endings"><img src="https://i2.hdslb.com/bfs/archive/f847887b9268ea5ceb40b17dddf87dccae6ad493.jpg" alt="归去来兮" width="100%"></a><br><a href="stories.md#cn-endings"><b>归去来兮</b></a><br><sub><a href="https://www.bilibili.com/video/BV1gWUWzREMW/">▶ 07:11</a> · 承诺与回扣</sub></td>
+<td width="33%" valign="top"><a href="stories.md#intl-the-fifth-seal"><img src="https://i.ytimg.com/vi/-gmB_YU1Om8/hqdefault.jpg" alt="THE FIFTH SEAL" width="100%"></a><br><a href="stories.md#intl-the-fifth-seal"><b>THE FIFTH SEAL</b></a><br><sub><a href="https://www.youtube.com/watch?v=-gmB_YU1Om8">▶ 5:01</a> · 六张参考图</sub></td>
+</tr>
+</table>
+
+<details>
+<summary>展开画廊目录</summary>
 
 [精选 12](#picks) · [动作与追车 9](#speed) · [剧情与表演 7](#story) · [产品与转场 6](#product) · [水墨与手绘 28](#ink) · [立体与写实 31](#volume) · [对决与追逐 29](#battle) · [日常与运动 43](#sport) · [奇幻与冒险 28](#world) · [漫画与复古 22](#manga) · [定格与动效 11](#motion)
+
+</details>
 
 <a id="picks"></a>
 
