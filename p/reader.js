@@ -28,7 +28,7 @@ function rowOk(c,v){return Array.isArray(v)&&v.length===1+(c.parts?.length||0)&&
 async function fetchRow(c,partial){
  const [a,b]=c.at,controller=new AbortController(),timer=setTimeout(()=>controller.abort(),partial?12000:28000);
  try{
-  const r=await fetch(data.words,{credentials:'omit',signal:controller.signal,headers:partial?{Range:'bytes='+a+'-'+b}:{}});
+  const r=await fetch(data.words,{credentials:'omit',signal:controller.signal,priority:'high',headers:partial?{Range:'bytes='+a+'-'+b}:{}});
   if(!r.ok)throw Error('unavailable');
   let row;
   if(r.status===206){
@@ -129,7 +129,7 @@ function shareBtn(c){
 // Only near-screen posters are mounted. All cards share one active motion preview.
 const touch=()=>matchMedia('(hover:none),(pointer:coarse)').matches;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const light=()=>reduced.matches||navigator.connection?.saveData||/^(slow-)?2g$/.test(navigator.connection?.effectiveType||'');
+const light=()=>reduced.matches||navigator.connection?.saveData||/^(?:slow-2g|2g|3g)$/.test(navigator.connection?.effectiveType||'');
 
 let playing=null,waiting=null,previewJob=0;
 function dispose(node){
@@ -147,6 +147,8 @@ function stopPreview(){
  current.wrap.classList.remove('showing','buffering');current.wrap.update?.();
  if(current.el){current.el.onerror=current.el.onplaying=current.el.onloadeddata=current.el.onload=current.el.onended=null;dispose(current.el)}
 }
+// Only verified backups up to 2.5 MiB qualify for autoplay.
+const smallBackups=new Set(["https://video.twimg.com/amplify_video/2132484703873638400/vid/avc1/482x270/ICSf9EREHV7yHwhp.mp4?tag=29","https://video.twimg.com/amplify_video/2132815699219525632/vid/avc1/320x360/1z1xzd7f6FlAKaCw.mp4?tag=29","https://video.twimg.com/amplify_video/2133013491309260800/vid/avc1/474x270/AISmQ24tzwCgsEVq.mp4?tag=29","https://video.twimg.com/amplify_video/2133263372632440832/vid/avc1/480x270/TxxRgtPLzNUiCeV1.mp4?tag=29","https://video.twimg.com/amplify_video/2133356408125239296/vid/avc1/320x362/O9lke60il7eAYGEx.mp4?tag=29"]);
 function preview(wrap,force=false){
  if(!wrap||!wrap.isConnected||document.hidden||(!force&&light())||playing?.wrap===wrap)return;
  const c=wrap.record;if(!c?.m||c.off)return;
@@ -154,14 +156,15 @@ function preview(wrap,force=false){
  if(rect.bottom<=12||rect.top>=innerHeight-12)return;
  stopPreview();
  wrap.classList.add('buffering');
- const run=playing={wrap},movies=[c.m,c.fallback].filter(Boolean);
- if(wrap.id==='sample'&&movies.length>1&&movies[1].startsWith('https://video.twimg.com/')&&!/\.mp4(?:[?#]|$)/i.test(movies[0]))movies.reverse();
+ const run=playing={wrap},movies=[c.m,(force||smallBackups.has(c.fallback))?c.fallback:null].filter(Boolean);
+ // Try the lightweight preview first. An explicit replay can use the original clip.
+ if(force&&movies.length>1&&movies[1].startsWith('https://video.twimg.com/')&&!/\.mp4(?:[?#]|$)/i.test(movies[0]))movies.reverse();
  wrap.update?.();
  function play(i){
   if(playing!==run)return;
   if(i>=movies.length){stopPreview();if(wrap.id==='sample'){notice(tr('预览未载入'));wrap.update?.()}else c.off=true;return}
   const u=movies[i],isFilm=/\.mp4(?:\?|#|$)/i.test(u),full=isFilm&&(c.remote||u.startsWith('https://video.twimg.com/'));
-  if(full&&touch()&&!force&&wrap.id!=='sample'){stopPreview();return}
+  if(!force&&touch()&&wrap.id!=='sample'&&full&&(!c.lite||i!==0)){stopPreview();return}
   const v=draw(isFilm?'video':'img','motion');run.el=v;
   v.setAttribute('aria-hidden','true');v.setAttribute('tabindex','-1');
   const active=()=>playing===run&&run.el===v;
@@ -172,6 +175,7 @@ function preview(wrap,force=false){
   const show=()=>{
    if(!active())return;
    clearTimeout(run.expire);
+   const toast=$('#toast');if(wrap.id==='sample'&&toast?.textContent===tr('预览未载入')){toast.textContent='';clearTimeout(toastUntil)}
    const ratio=isFilm?v.videoWidth/v.videoHeight:v.naturalWidth/v.naturalHeight;
    v.classList.toggle('narrow',ratio<1.35);
    v.classList.add('seen');wrap.classList.remove('buffering');wrap.classList.add('showing');
@@ -185,7 +189,7 @@ function preview(wrap,force=false){
    v.onended=()=>{if(active())stopPreview()};v.loop=!full;
    wrap.append(v);
    v.src=u+(full?'#t=0,5':'');
-   v.play().catch(e=>{if(!active())return;if(e.name==='NotAllowedError')stopPreview();else fail()})
+   v.play().catch(e=>{if(!active())return;if(e.name==='NotAllowedError'&&!/\.(?:webp|gif)(?:[?#]|$)/i.test(movies[i+1]||''))stopPreview();else fail()})
   }else{
    v.alt='';v.decoding='async';v.referrerPolicy='no-referrer';v.onload=show;
    wrap.append(v);v.src=u
@@ -194,7 +198,7 @@ function preview(wrap,force=false){
  play(0)
 }
 function schedule(wrap,ms){
- if(!wrap||!wrap.record?.m||wrap.record.off||waiting===wrap||playing?.wrap===wrap||light())return;
+ if(!wrap||!wrap.record?.m||wrap.record.off||wrap.record.manual||waiting===wrap||playing?.wrap===wrap||light())return;
  stopPreview();waiting=wrap;
  previewJob=setTimeout(()=>{waiting=null;preview(wrap);wrap.update?.()},ms)
 }
@@ -211,6 +215,9 @@ function mountPoster(wrap){
  }
  function get(src,alt){
   if(removed||done)return;
+  if((src===c.fallback&&!smallBackups.has(src))||(light()&&(src===c.m||src===c.fallback||(c.freeze&&(!c.still||alt))))){
+   if(alt)backupFailed=true;else{firstFailed=true;backup()}lost();return
+  }
   const im=new Image();ids.push(im);im.alt=title(c);im.decoding='async';im.referrerPolicy='no-referrer';im.className='poster';
   if(wrap.quick)im.fetchPriority='high';
   im.onerror=()=>{if(removed||done)return;if(alt)backupFailed=true;else{firstFailed=true;backup()}lost()};
@@ -262,7 +269,10 @@ function makeSample(c){
 
 const main=$('#body'),wordRows=new Map(),c=data.card,book=data.repo+'/blob/main/'+c.href;
 let toastUntil;
-if(c.inline)wordRows.set(c.id,c.inline);
+const sourceWords=Array.from(main.querySelectorAll('pre'),p=>p.textContent);
+if(rowOk(c,sourceWords))wordRows.set(c.id,sourceWords);
+else if(c.inline)wordRows.set(c.id,c.inline);
+const originalTitle=document.title;
 function remember(c,parts){
  if(!rowOk(c,parts))throw Error('row');
  wordRows.set(c.id,parts);
@@ -282,7 +292,18 @@ async function renderReader(){
  const id=++renderId;
  const last=$('#sample');
  if(last){stopPreview();last.cleanup?.();last.remove()}
- document.documentElement.lang=en?'en':'zh-CN';document.title=title(c)+' · '+data.title+' '+tr('视频提示词');
+ document.documentElement.lang=en?'en':'zh-CN';document.title=en?title(c)+' · '+data.title+' '+(c.img?'video prompt':'video exercise'):originalTitle;
+ const hint=$('#insight'),dir=$('#dir'),related=$('#next');
+ if(hint){const idea=hint.querySelector('span');idea.textContent=en?idea.dataset.en:idea.dataset.zh}
+ if(dir){dir.href='../explore.html'+(en?'?lang=en':'');dir.textContent=en?'Browse by scene':'作品目录'}
+ if(related){
+  related.setAttribute('aria-label',en?'Related prompts':'接着看');
+  related.querySelector('strong').textContent=en?'See also':'接着看';
+  for(const a of related.querySelectorAll('a')){
+   a.textContent=en?a.dataset.en:a.dataset.zh;
+   const u=new URL(a.href);if(en)u.searchParams.set('lang','en');else u.searchParams.delete('lang');a.href=u.href
+  }
+ }
  $('#lang').textContent=en?'中文':'EN';$('#lang').setAttribute('aria-label',en?'切换到中文':'Switch to English');
  $('#title').textContent=title(c);
  const home=data.home+(en?'?lang=en':'');
@@ -292,7 +313,7 @@ async function renderReader(){
  $('#star').title=en?'Star this repository on GitHub':'去 GitHub 收藏这个库';
  const meta=$('#meta'),add=node=>{if(meta.childNodes.length)meta.append(' · ');meta.append(node)};
  meta.replaceChildren();if(c.post)add(link('@'+c.by,c.post));if(c.source&&c.source!==c.post)add(link(tr(c.kind||'原帖'),c.source));else if(c.kind)add(tr(c.kind));
- if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need)add(c.frameSource?link(tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
+ if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need)add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
  $('#note').textContent=tr(c.note);$('#note').hidden=!c.note;
  const head=draw('div');head.id='tools';const actions=()=>{head.replaceChildren(draw('strong','',tr(c.first||'提示词')),shareBtn(c),copyBtn(c))};
  actions();const busy=draw('p','input-note',tr('载入原词…'));busy.setAttribute('role','status');
@@ -317,5 +338,13 @@ $('#lang').onclick=()=>{en=!en;const next=new URL(location.href);if(en)next.sear
 window.addEventListener('pagehide',stopPreview);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopPreview()});
 window.addEventListener('scroll',()=>{const f=$('#sample');if(f&&(playing||waiting)){const r=f.getBoundingClientRect();if(r.bottom<=16||r.top>=innerHeight-16)stopPreview()}},{passive:true});
-reduced.addEventListener?.('change',()=>{if(reduced.matches)stopPreview()});
+function mediaChanged(){
+ if(light())stopPreview();
+ for(const wrap of [$('#sample')]){
+  if(!wrap?.record?.freeze||!wrap.cleanup||wrap.classList.contains("loaded"))continue;
+  wrap.cleanup();mountPoster(wrap)
+ }
+}
+reduced.addEventListener?.('change',mediaChanged);
+navigator.connection?.addEventListener?.('change',mediaChanged);
 renderReader();
