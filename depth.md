@@ -6,7 +6,7 @@
 
 ## 族长与扇子
 
-[←](README.md#volume) · [@Nicuks_](https://x.com/Nicuks_/status/2134562368688734439) · [原词 1](https://x.com/Nicuks_/status/2134562374241898852) [原词 2](https://x.com/Nicuks_/status/2134562378683695298) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2134562368688734439)
+[←](README.md#volume) · [@Nicuks_](https://x.com/Nicuks_/status/2134562368688734439) · [原词 1](https://x.com/Nicuks_/status/2134562374241898852) [原词 2](https://x.com/Nicuks_/status/2134562378683695298) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2134562368688734439)
 
 ```text
 A 45-second 2.5D Japanese anime martial-arts story: 36 shots joined by hard cuts. An adult woman, the head of an old and powerful clan, is alone in her office at night when a rival clan's men break in; she outfights them all with a black iron war fan and wins. Clean, stylized action, like a martial-arts dance.
@@ -904,7 +904,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 ## 五种武侠风格
 
-[←](README.md#volume) · [@yanchuanlab](https://x.com/yanchuanlab/status/2133156069723541762) · [原词](https://x.com/yanchuanlab/status/2133156072739217441) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133156069723541762)
+[←](README.md#volume) · [@yanchuanlab](https://x.com/yanchuanlab/status/2133156069723541762) · [原词](https://x.com/yanchuanlab/status/2133156072739217441) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133156069723541762)
 
 **五种武侠风格 · 画面**
 
@@ -1257,7 +1257,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 ## 从漫画格进入球场
 
-[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133103559634026663) · [原词](https://x.com/chigua8888ai/status/2133103792300445947) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133103559634026663)
+[←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133103559634026663) · [原词](https://x.com/chigua8888ai/status/2133103792300445947) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2133103559634026663)
 
 ```text
 15-second continuous 2D anime sports action sequence, 16:9, 24 fps. A one-on-one street football duel that never stops while the world is destroyed around it, switching between HYPER-SATURATED colour anime and a LIVING BLACK-AND-WHITE MANGA PAGE. In colour, the city collapses around the court: buildings fall, cars and a bus drop from the sky, the ground splits. On the manga page, a giant ink monster tears through the panels, chasing the players and flooding the page with black. The two players ignore it all and keep playing; every strike of the ball makes the destruction bigger. It opens cold on a flash-forward hook of the climax. Every switch between colour and manga is a seamless camera transition: pulling back until the colour frame becomes a manga panel, diving into a panel until it floods with colour, a page turn, or a push through the ball. Never a plain cut. Something epic is happening in every single shot. GEOGRAPHY LOCK: the striker always attacks LEFT TO RIGHT, the goal is always on the right, the ink monster always comes from the left.

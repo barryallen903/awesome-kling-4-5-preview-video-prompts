@@ -1299,7 +1299,7 @@ The viewer must feel growing anger at the man's harassment and admiration for he
 
 ## 淹水的机房教堂
 
-[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2134064397677219878) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134064397677219878)
+[←](README.md#manga) · [@abulu8](https://x.com/abulu8/status/2134064397677219878) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/stop-motion-puppets.md#p-2134064397677219878)
 
 ```text
 FLOODED SERVER CATHEDRAL — BRICK PROTOCOL

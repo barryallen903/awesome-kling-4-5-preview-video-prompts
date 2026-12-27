@@ -1416,7 +1416,7 @@ THEATRICAL ANIME AERIAL DRAMA。総尺45秒、アスペクト比1:1。人が乗�
 
 ## 冰封婚礼
 
-[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133138718173376674) · [原词](https://x.com/chigua8888ai/status/2133138893658849467) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133138718173376674)
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133138718173376674) · [原词](https://x.com/chigua8888ai/status/2133138893658849467) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133138718173376674)
 
 ```text
 SCENE CONTEXT
@@ -1569,7 +1569,7 @@ Generate a continuous, unbroken 45-second high-octane 2D anime rooftop duel in 1
 
 ## 闪电穿过玻璃森林
 
-[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132953602885124531) · [原词](https://x.com/chigua8888ai/status/2132953790349492649) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132953602885124531)
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132953602885124531) · [原词](https://x.com/chigua8888ai/status/2132953790349492649) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132953602885124531)
 
 ```text
 SCENE CONTEXT
@@ -1647,7 +1647,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 ## 万物化沙
 
-[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133165305426001960) · [原词](https://x.com/chigua8888ai/status/2133165458081878062) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133165305426001960)
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133165305426001960) · [原词](https://x.com/chigua8888ai/status/2133165458081878062) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133165305426001960)
 
 ```text
 SCENE CONTEXT
@@ -1723,7 +1723,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 ## 金光与活水
 
-[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133218093677834297) · [原词](https://x.com/chigua8888ai/status/2133218254852431874) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133218093677834297)
+[←](README.md#world) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133218093677834297) · [原词](https://x.com/chigua8888ai/status/2133218254852431874) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133218093677834297)
 
 ```text
 SCENE CONTEXT
@@ -1974,7 +1974,7 @@ sharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling
 
 ## 翡翠色的竹海
 
-[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132833585975669019) · [原词](https://x.com/Mayz1169/status/2132834230661210316) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132833585975669019)
+[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132833585975669019) · [原词](https://x.com/Mayz1169/status/2132834230661210316) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132833585975669019)
 
 ```text
 2D hand-drawn Japanese anime feature-film style. Characters drawn with fine sketchy graphite-like hatching inside cloth folds and hair (many thin parallel pencil strokes, slightly rough, visible construction lines), soft blush on cheeks, flat cel colours. Backgrounds are hyper-detailed painterly gouache: dense bamboo leaves, ferns and moss rendered stroke by stroke, almost tactile. Saturated jade and emerald greens dominate, drifting white mist is the second colour, the only accent is vermilion orange (#E64B22). During the fastest motion, frames break into smear frames where the figure and the bamboo dissolve into flat painted leaf-shaped brush patches; speed-line motion blur streaks. The heaviest hits become a full-frame black-and-white manga ink-splash impact frame with radial speed lines. Shallow depth-of-field close-ups with soft bokeh. Rapid editing: about 35 cuts in the first 20 seconds (0.4-1.2s each): extreme close-ups of blades, sandals and gripping hands, low shots skimming the ground, high overhead wides with the hero tiny. Then pacing slows to long held close-ups and slow push-ins, and the light drains from bright noon to deep teal darkness.
@@ -2054,7 +2054,7 @@ Thunder, heavy rain, metallic sword clashes, electrical discharges, powerful cin
 
 ## 青铜巨人
 
-[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132829918279159961) · [原词](https://x.com/Mayz1169/status/2132830264904826992) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132829918279159961)
+[←](README.md#world) · [@Mayz1169](https://x.com/Mayz1169/status/2132829918279159961) · [原词](https://x.com/Mayz1169/status/2132830264904826992) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2132829918279159961)
 
 ```text
 2D hand-drawn Japanese anime feature-film fight sequence. Flat cel shading with clean, confident ink lines of varying weight; painterly gouache backgrounds of a vast grassland with bright lime yellow-green grass and drifting cloud shadows. Cinematic TV-anime action editing: hard cuts every 1-2 seconds during the fighting, but deliberate stillness before the big moments. Smear frames, speed lines, flying grass blades and dirt chunks. All effects are drawn as flat 2D animation: the swordswoman's power is razor-thin golden sword light; the giant's power is glowing molten-orange cracks.
@@ -2289,7 +2289,7 @@ Cinematic sound effects, rain, electricity, rushing water and one deep temple be
 
 ## 元素对撞
 
-[←](README.md#world) · [@dewisdom_](https://x.com/dewisdom_/status/2133532670135013536) · [原词](https://x.com/dewisdom_/status/2133532670973948162) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133532670135013536)
+[←](README.md#world) · [@dewisdom_](https://x.com/dewisdom_/status/2133532670135013536) · [原词](https://x.com/dewisdom_/status/2133532670973948162) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133532670135013536)
 
 ```text
 A 45 second 2D anime elemental duel in premium sakuga style: sharp line art, cel shading, smooth fluid high frame rate animation, smear frames, speed lines, impact frames. Nonstop, high intensity combat from the first frame to the last, no pauses.

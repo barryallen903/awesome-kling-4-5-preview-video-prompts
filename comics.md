@@ -662,7 +662,7 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 
 ## 爵士列车
 
-[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132988638179029061) · [原词](https://x.com/chigua8888ai/status/2132988947659985151) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132988638179029061)
+[←](README.md#manga) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132988638179029061) · [原词](https://x.com/chigua8888ai/status/2132988947659985151) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2132988638179029061)
 
 ```text
 TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph poles under a white sky. The train is alive: the locomotive at its front has two round eyes in its headlamps and puffs smoke rings; its wheels stretch into ovals as they roll; the three boxcars behind it hump up and down one after another like a caterpillar. Far ahead on screen-right stands a flat-topped rock with a small black tunnel mouth.
@@ -710,7 +710,7 @@ KEEP: black-and-white rubber-hose cartoon look in every shot, no colour, no 3D; 
 
 ## 漫画格漏水
 
-[←](README.md#picks) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133202525713310067) · [原词](https://x.com/chigua8888ai/status/2133202708538794063) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133202525713310067)
+[←](README.md#picks) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133202525713310067) · [原词](https://x.com/chigua8888ai/status/2133202708538794063) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/manga-graphic-novel.md#p-2133202525713310067)
 
 ```text
 SCENE CONTEXT
@@ -1008,7 +1008,7 @@ The emotional progression should be urgency, surprise, fear, comedy, acceptance,
 
 ## 复古太空追逐
 
-[←](README.md#manga) · [@TopviewAIhq](https://x.com/TopviewAIhq/status/2133886894555779500) · [原词](https://x.com/TopviewAIhq/status/2133887035614371859) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133886894555779500)
+[←](README.md#manga) · [@TopviewAIhq](https://x.com/TopviewAIhq/status/2133886894555779500) · [原词](https://x.com/TopviewAIhq/status/2133887035614371859) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/retro-cel-vintage.md#p-2133886894555779500)
 
 ```text
 A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the cockpit, setting up a closing payoff planted in the opening second. No subtitles, no title cards, no dialogue. Keep the sense of speed and spatial clarity razor-sharp—strictly hand-drawn 2D animation, zero 3D game rendering or photorealistic CGI.

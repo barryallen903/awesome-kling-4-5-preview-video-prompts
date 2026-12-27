@@ -6,7 +6,7 @@
 
 ## 科学家对决
 
-[←](README.md#battle) · [@Lishiye24](https://x.com/Lishiye24/status/2134860792038322576) · [原词](https://x.com/Lishiye24/status/2134861695558570285) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134860792038322576)
+[←](README.md#battle) · [@Lishiye24](https://x.com/Lishiye24/status/2134860792038322576) · [原词](https://x.com/Lishiye24/status/2134861695558570285) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134860792038322576)
 
 ```text
 横版16:9，45秒完整连续叙事，24fps动画观感，纯文生视频直出。科学家巅峰对决《牛顿VS门捷列夫》，万有引力大战元素周期律。极具荒诞反差、疯狂力量感、科学幻想与毁天灭地视觉奇观的日本二维手绘热血格斗动画短片。
@@ -3643,7 +3643,7 @@ No dialogue, narration, or music. Shot numbers, timestamps, and chapter titles a
 
 ## 港口上方的切磋
 
-[←](README.md#battle) · [@jiguangshe](https://x.com/jiguangshe/status/2133806302027722926) · [原词](https://x.com/jiguangshe/status/2133806557305676195) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133806302027722926)
+[←](README.md#battle) · [@jiguangshe](https://x.com/jiguangshe/status/2133806302027722926) · [原词](https://x.com/jiguangshe/status/2133806557305676195) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133806302027722926)
 
 ```text
 一、画面与节奏
@@ -3741,7 +3741,7 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 
 ## 一拳穿山
 
-[←](README.md#battle) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133236409612095576) · [原词](https://x.com/chigua8888ai/status/2133237095464583509) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133236409612095576)
+[←](README.md#battle) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133236409612095576) · [原词](https://x.com/chigua8888ai/status/2133237095464583509) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133236409612095576)
 
 ```text
 SCENE CONTEXT
@@ -4060,7 +4060,7 @@ Style: crisp line art, rich cel shading, dramatic rim lighting in neon pink and 
 
 ## 浮石竞技场
 
-[←](README.md#battle) · [@Adam38363368936](https://x.com/Adam38363368936/status/2132860033197322737) · [原词](https://x.com/Adam38363368936/status/2132860039589421082) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132860033197322737)
+[←](README.md#battle) · [@Adam38363368936](https://x.com/Adam38363368936/status/2132860033197322737) · [原词](https://x.com/Adam38363368936/status/2132860039589421082) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132860033197322737)
 
 ```text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -4107,7 +4107,7 @@ Audio: Rapid boot strikes on stone, wind rush, whistling projectiles, cracking t
 
 ## 双人屋顶交手
 
-[←](README.md#short) · [@0xForce_](https://x.com/0xForce_/status/2133391146415989115) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133391146415989115)
+[←](README.md#short) · [@0xForce_](https://x.com/0xForce_/status/2133391146415989115) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133391146415989115)
 
 ```text
 Anime fight, high-budget cinematic animation, continuing from the first frame. Night rooftop, full moon, heavy rain, neon city skyline behind. Naruto on the left wreathed in blue chakra, Ichigo on the right with red-black reiatsu, Zangetsu on his shoulder. Their energy surges and the falling rain slows to a near stop around them. Both vanish in a burst of speed. Shockwave rings crack the wet concrete as they collide mid-air, Zangetsu against kunai, sparks and slow-motion water spray. Ichigo slices a shadow clone in half and it poofs into smoke. The real Naruto drops from above with a spinning blue Rasengan while Ichigo swings a black-red Getsuga crescent. The two attacks collide in a blue-black explosion that vaporizes the rain in a circle, the camera shaking hard. Smoke clears, both skid back bruised and grinning, locking eyes. Fast camera movement, dynamic angles, consistent character designs and outfits, smooth fluid motion, no text, no subtitles.

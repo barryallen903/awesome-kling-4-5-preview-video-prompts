@@ -82,7 +82,7 @@ Exactly four heroes and one golem. Each is a single continuous instance for the 
 
 ## 月光卧室摔跤
 
-[←](README.md#sport) · [@ai_am_furufuru](https://x.com/ai_am_furufuru/status/2135341067650343118) · [原词](https://x.com/ai_am_furufuru/status/2135342040275697790) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135341067650343118)
+[←](README.md#sport) · [@ai_am_furufuru](https://x.com/ai_am_furufuru/status/2135341067650343118) · [原词](https://x.com/ai_am_furufuru/status/2135342040275697790) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2135341067650343118)
 
 ```text
 SCENE CONTEXT
@@ -2071,7 +2071,7 @@ Leave out: subtitles, on-screen text, slow motion, fades other than the last cut
 
 ## 泳池水汽
 
-[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133085384133521698) · [原词](https://x.com/chigua8888ai/status/2133085552169865577) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133085384133521698)
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133085384133521698) · [原词](https://x.com/chigua8888ai/status/2133085552169865577) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133085384133521698)
 
 ```text
 SCENE CONTEXT
@@ -2149,7 +2149,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 ## 胶片格之间的自行车
 
-[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133129661739839793) · [原词](https://x.com/chigua8888ai/status/2133129855457972487) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133129661739839793)
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133129661739839793) · [原词](https://x.com/chigua8888ai/status/2133129855457972487) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133129661739839793)
 
 ```text
 SCENE CONTEXT
@@ -2387,7 +2387,7 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 
 ## 猫眼视角
 
-[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132891576611545104) · [原词](https://x.com/chigua8888ai/status/2132891823865844081) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132891576611545104)
+[←](README.md#sport) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132891576611545104) · [原词](https://x.com/chigua8888ai/status/2132891823865844081) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2132891576611545104)
 
 ```text
 SCENE CONTEXT
@@ -2616,7 +2616,7 @@ No dialogue, no subtitles, no glossy modern anime aesthetic, no CGI, no photorea
 
 ## 古堡降雪
 
-[←](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2133155560715637228) · [原词](https://x.com/Mayz1169/status/2133155826454216833) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133155560715637228)
+[←](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2133155560715637228) · [原词](https://x.com/Mayz1169/status/2133155826454216833) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133155560715637228)
 
 ```text
 Japanese TV anime, clean cel shading, crisp thin lineart, night, heavy snowfall, gothic castle courtyard with stone arches, wall lanterns and a frozen fountain, navy and ice-blue palette. Start exactly from the first frame: the red-haired woman on the left and the blonde witch girl on the right, side by side. Two characters only: the red-haired woman (single red braid over her shoulder, golden ringed eyes, white shirt, black tie, long black coat) and the blonde witch girl (golden-blonde very long straight hair, silver-grey eyes, Slytherin uniform: black robe with green lining, grey vest, green-silver striped tie, grey pleated skirt). Keep both designs identical in every shot. No blood, no gore, no injuries shown. Dialogue in English, calm and short. Hard cuts, no white flash, no whip pans.
@@ -3154,7 +3154,7 @@ Fast physical comedy. Crisp contacts and recovery, elastic cloth, grounded feet.
 
 ## 围栏旁接球
 
-[←](README.md#sport) · [@itsPolloAI](https://x.com/itsPolloAI/status/2133935162119561501) · [原词](https://x.com/itsPolloAI/status/2133935165944775088) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133935162119561501)
+[←](README.md#sport) · [@itsPolloAI](https://x.com/itsPolloAI/status/2133935162119561501) · [原词](https://x.com/itsPolloAI/status/2133935165944775088) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133935162119561501)
 
 ```text
 Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocking. Animate from frame one. No opening establishing shot, no titles or dialogue. Use extreme wide-angle foreshortening, brief hand-drawn smear poses at peak speed and crisp readable silhouettes. Hard cuts on movement. No 3D rendering, text, logos or slow intro.
