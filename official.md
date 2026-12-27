@@ -8,7 +8,7 @@
 
 ## 可灵官方提示词
 
-以下是官方示例，未附对应的成片。前两组提供中英文版本。
+9 组官方示例，不附成片。前两组有中英文原词。最后三组来自可灵 4.5 Preview 插件，见[机甲落地](#official-6)、[雨后咖啡馆](#official-7)和[日出海岸](#official-8)。
 
 <a id="official-0"></a>
 
@@ -71,6 +71,36 @@ Use Kling 4.5 Preview to turn my uploaded outfit photo into a natural, realistic
 ```
 
 最后两条来自可灵的通用运镜指南。复制上面内容时保留[官方开源文档许可](sources.md#kling-mit)。
+
+<a id="official-6"></a>
+
+### 机甲砸地，镜头冲近 · 30 秒 · 1080p　[官方指令](https://github.com/klingai-dev/chatgpt-plugin/blob/92b07ed736fce88a67a7f3977468f03a703f1b09/plugins/Kling%20AI/README.md#L58)
+
+可灵插件的中文指令。30 秒和 1080p 是这条示例的设置。
+
+```text
+使用可灵 4.5 Preview 生成一段 30 秒、1080p 电影感视频：机甲战士从高空重砸地面，冲击波瞬间震开碎石与尘雾，镜头快速推近，充满力量感。
+```
+
+<a id="official-7"></a>
+
+### 雨后滑向咖啡馆 · 30 秒 · 1080p　[官方指令全文](https://github.com/klingai-dev/chatgpt-plugin/blob/98b68559b6044d1b0d72bfb1a8ba5282210e803b/README.md#L66)
+
+摘录官方英文指令中的画面描述。示例用 30 秒、1080p。
+
+```text
+a warmly lit café after the rain as the camera slowly glides along the wet pavement toward the door.
+```
+
+<a id="official-8"></a>
+
+### 日出时海浪拍岸 · 未指定时长　[官方指令全文](https://github.com/klingai-dev/antigravity-plugin/blob/cce6d1928230f324ef8eab2bd03370cf36d4c6cc/README.md#L61)
+
+摘录画面描述。原指令还要求助手先列出参数，确认后再生成。
+
+```text
+waves breaking against a rocky coast at sunrise
+```
 
 <a id="assets"></a>
 

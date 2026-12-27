@@ -6,7 +6,7 @@
 
 ## 科学家对决
 
-[←](README.md#battle) · [@Lishiye24](https://x.com/Lishiye24/status/2134860792038322576) · [原词](https://x.com/Lishiye24/status/2134861695558570285) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134860792038322576)
+[←](README.md#battle) · [@Lishiye24](https://x.com/Lishiye24/status/2134860792038322576) · [原词](https://x.com/Lishiye24/status/2134861695558570285) · [构图参考，可选](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134860792038322576) · 纯文生，无需上传首帧
 
 ```text
 横版16:9，45秒完整连续叙事，24fps动画观感，纯文生视频直出。科学家巅峰对决《牛顿VS门捷列夫》，万有引力大战元素周期律。极具荒诞反差、疯狂力量感、科学幻想与毁天灭地视觉奇观的日本二维手绘热血格斗动画短片。
@@ -1424,7 +1424,7 @@ No character redesigns, no costume changes, no extra limbs, no duplicated weapon
 
 <a id="p-2133423441613337021"></a>
 
-## 狼群交锋
+## 兄弟在父亲墓前决斗
 
 [←](README.md#battle) · [@caravfxaigc](https://x.com/caravfxaigc/status/2133423441613337021) · [原词](https://x.com/caravfxaigc/status/2133424947741782423) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2133423441613337021)
 
@@ -4082,7 +4082,7 @@ Style: crisp line art, rich cel shading, dramatic rim lighting in neon pink and 
 
 ## 天际线前的格挡
 
-[←](README.md#battle) · [@AI_with_Antonio](https://x.com/AI_with_Antonio/status/2133468096828518484) · [原词](https://x.com/AI_with_Antonio/status/2133468180647424160) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133468096828518484)
+[←](README.md#battle) · [@AI_with_Antonio](https://x.com/AI_with_Antonio/status/2133468096828518484) · [原词](https://x.com/AI_with_Antonio/status/2133468180647424160) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel.md#p-2133468096828518484) · 预览 1 分 17 秒，原词只写其中 6 秒的格挡动作
 
 ```text
 6s, 16:9, high-budget theatrical Japanese anime (Makoto Shinkai sky luminosity meets ufotable action choreography), crisp dark ink linework & cel shading, raw diegetic audio (no music).

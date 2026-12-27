@@ -1469,7 +1469,7 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 <a id="p-2133156348649247097"></a>
 
-## 湖面上的鹅
+## 白鹅护蛋战巨蜥
 
 [←](README.md#ink) · [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) · [原词](https://x.com/chigua8888ai/status/2133156477305282644) · [收录页 · 首帧参考](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/chinese-ink-wash.md#p-2133156348649247097)
 

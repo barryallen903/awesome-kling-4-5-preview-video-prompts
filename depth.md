@@ -1741,7 +1741,7 @@ AUDIO: deep sub-bass rumble, grinding metal, car alarms, shattering glass, creak
 
 <a id="p-2132962137832321255"></a>
 
-## 指挥家出场
+## 地铁站的幽灵列车员
 
 [←](README.md#short) · [@chigua8888ai](https://x.com/chigua8888ai/status/2132962137832321255) · [原词](https://x.com/chigua8888ai/status/2132962300692930947) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2-5d-hybrid.md#p-2132962137832321255)
 

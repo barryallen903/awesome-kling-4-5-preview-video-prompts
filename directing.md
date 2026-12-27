@@ -410,7 +410,7 @@ photorealism, text, subtitles, watermarks.
 
 <a id="p-2132859394400383027"></a>
 
-## 三十九镜水墨长卷
+## 精灵王与魔君的水墨对决
 
 [←](README.md#battle) · [@pt5films](https://x.com/pt5films/status/2132859394400383027) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027) · 首尾帧
 
@@ -857,7 +857,7 @@ NO BGM — no background music of any kind. No score, no soundtrack, no instrume
 
 <a id="p-2133366746136383917"></a>
 
-## 一个响指换十四个地点
+## 跟着响指切换十四个镜头
 
 [←](README.md#picks) · [@janmexico](https://x.com/janmexico/status/2133366746136383917) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-one-man-14-emotions-14-places-in-one-take-36383917)
 
@@ -894,7 +894,7 @@ tone only. Nothing musical anywhere at any point.
 
 <a id="p-2134816208264253913"></a>
 
-## 雨夜夜市的十四道小吃
+## 14 镜逛东京雨夜市集
 
 [←](README.md#product) · [@janmexico](https://x.com/janmexico/status/2134816208264253913) · [社区整理](https://github.com/cnych/awesome-kling-4.5/blob/main/works/prompts.md#x-45-second-rainy-neon-night-market-street-food-sequence-from-one-kling-64253913)
 

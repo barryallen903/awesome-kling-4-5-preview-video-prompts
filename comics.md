@@ -1159,7 +1159,7 @@ TALK. 无对白，无字幕，无文字。
 
 <a id="p-2133951528029639024"></a>
 
-## 折纸青蛙
+## 青蛙瘦成了纸片
 
 [←](README.md#short) · [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) · [原词](https://x.com/Bert45492176/status/2133951689770295442) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/cartoon-flat.md#p-2133951528029639024) · 画风参考图
 

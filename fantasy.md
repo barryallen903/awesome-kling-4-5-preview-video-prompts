@@ -564,7 +564,7 @@ All chapter titles, shot numbers, and timestamps are strictly production instruc
 
 ## 奇幻交锋
 
-[←](README.md#world) · [@shiyou27700](https://x.com/shiyou27700/status/2132838572491452649) · [原词](https://x.com/shiyou27700/status/2132839117331534232) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132838572491452649) · 2 段视频＋角色、武器、场景图
+[←](README.md#world) · [@shiyou27700](https://x.com/shiyou27700/status/2132838572491452649) · [原词](https://x.com/shiyou27700/status/2132839117331534232) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132838572491452649) · 45 秒片段词。需要两段视频、角色、武器、场景图和开场构图参考。
 
 ```text
 Create a 45-second high-end Japanese hand-drawn 2D anime fantasy gunfight sequence, 24fps, 16:9 widescreen.

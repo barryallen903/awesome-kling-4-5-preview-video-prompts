@@ -894,13 +894,12 @@ Negative:
 
 ## 追赶火花
 
-[←](README.md#sport) · [@kaizenbuild](https://x.com/kaizenbuild/status/2134181464866435359) · [原词](https://x.com/kaizenbuild/status/2134181545631998344) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134181464866435359) · 首帧 · 在可灵里设 32 秒、16∶9
+[←](README.md#sport) · [@kaizenbuild](https://x.com/kaizenbuild/status/2134181464866435359) · [原词](https://x.com/kaizenbuild/status/2134181545631998344) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2134181464866435359) · 首帧 · 在可灵里选 32 秒、16∶9。先用 480p 试稿，再出 1080p。复制区已去掉这行参数。
 
 ```text
 {
  "meta": {
  "model": "Kling 4.5 (image-to-video from a single first frame >>)",
- "app_settings_not_in_prompt": "Duration 32 s, 16:9, draft 480p then 1080p — set these in the app, not in the prompt",
  "language": "English"
  },
  "story": "On a Tokyo rooftop, Kiiro idly plays with a tiny spark of yellow light; EME pounces on it and knocks him backward off the ledge; she leaps after him in alarm, but he rights himself on the glass facade, and EME runs off with his spark in her mouth. A huge chase through the city and the crowds follows, a yellow light chasing a green light, Kiiro never quite catching her, until EME misses a jump and falls, and Kiiro dives to catch her, ending in a big hug in the middle of a crowded crossing.",
@@ -3228,7 +3227,7 @@ Lighting: cool blue moonlight with warm orange lantern accents. Sound: sword cla
 
 <a id="p-2132826368547451054"></a>
 
-## 逃走的鱼
+## 橘猫沿街追鱼
 
 [←](README.md#sport) · [@Mayz1169](https://x.com/Mayz1169/status/2132826368547451054) · [原词](https://x.com/Mayz1169/status/2132826611779096858) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-2.md#p-2132826368547451054)
 
@@ -3348,7 +3347,7 @@ An original 2D anime action scene, hand-drawn cel animation look like a high-bud
 
 <a id="p-2133055684690186464"></a>
 
-## 赶不上吉他演出
+## 吉他手差点迟到
 
 [←](README.md#sport) · [@katamaris4ever](https://x.com/katamaris4ever/status/2133055684690186464) · [收录页](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/categories/2d-anime-cel-part-3.md#p-2133055684690186464)
 

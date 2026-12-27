@@ -16,15 +16,15 @@
 | [月光卧室摔跤](animated.md#p-2135341067650343118) | [@ai_am_furufuru](https://x.com/ai_am_furufuru/status/2135341067650343118) | 赛璐璐动画 · 首帧参考 · 多镜头 | 作者回复 |
 | [穹顶下的五人舞台](animated.md#p-2134426199623717084) | [@Ukiyo_il](https://x.com/Ukiyo_il/status/2134426199623717084) | 赛璐璐动画 · 首帧参考 · 多镜头 | 作者回复 |
 | [时空双兽](fantasy.md#p-2135337223889486062) | [@Mayz1169](https://x.com/Mayz1169/status/2135337223889486062) | 赛璐璐动画 · 首帧参考 · 多镜头 | 作者回复 |
-| [科学家对决](action.md#p-2134860792038322576) | [@Lishiye24](https://x.com/Lishiye24/status/2134860792038322576) | 赛璐璐动画 · 首帧参考 · 对白 | 作者回复 |
+| [科学家对决](action.md#p-2134860792038322576) | [@Lishiye24](https://x.com/Lishiye24/status/2134860792038322576) | 赛璐璐动画 · 纯文生 · 无对白 | 作者回复 |
 | [水淹鸟居下的交锋](action.md#p-2133971421349237104) | [@charltontechie](https://x.com/charltontechie/status/2133971421349237104) | 赛璐璐动画 · 首帧参考 · 对白 | 作者回复 |
 | [圣诞老人反击](animated.md#p-2135401229341564928) | [@AIReelofficial](https://x.com/AIReelofficial/status/2135401229341564928) | 赛璐璐动画 · 多镜头 | 原帖文字 |
 | [双剑客交手](action.md#p-2132274677225816255) | [@shiyou27700](https://x.com/shiyou27700/status/2132274677225816255) | 赛璐璐动画 · 多镜头 | 作者回复 |
 | [银发近景](animated.md#p-2135022518264369295) | [@johnAGI168](https://x.com/johnAGI168/status/2135022518264369295) | 赛璐璐动画 · 对白 | 作者回复 |
 | [铜钟上的决斗](action.md#p-2133473521313661030) | [@trendyvers](https://x.com/trendyvers/status/2133473521313661030) | 赛璐璐动画 · 首帧参考 · 多镜头 | 作者回复 |
-| [狼群交锋](action.md#p-2133423441613337021) | [@caravfxaigc](https://x.com/caravfxaigc/status/2133423441613337021) | 赛璐璐动画 · 对白 · 多镜头 | 作者回复 |
+| [兄弟在父亲墓前决斗](action.md#p-2133423441613337021) | [@caravfxaigc](https://x.com/caravfxaigc/status/2133423441613337021) | 赛璐璐动画 · 对白 · 多镜头 | 作者回复 |
 | [两种进化形态](fantasy.md#p-2133874438185828515) | [@Mayz1169](https://x.com/Mayz1169/status/2133874438185828515) | 赛璐璐动画 · 首帧参考 · 对白 | 作者回复 |
-| [奇幻交锋](fantasy.md#p-2132838572491452649) | [@shiyou27700](https://x.com/shiyou27700/status/2132838572491452649) | 赛璐璐动画 · 首帧参考 · 多镜头 | 作者回复 |
+| [奇幻交锋](fantasy.md#p-2132838572491452649) | [@shiyou27700](https://x.com/shiyou27700/status/2132838572491452649) | 45 秒片段 · 需视频和图 | 作者回复 |
 | [追赶火花](animated.md#p-2134181464866435359) | [@kaizenbuild](https://x.com/kaizenbuild/status/2134181464866435359) | 赛璐璐动画 · 首帧参考 · JSON | 作者回复 |
 | [幕末对决](action.md#p-2134587750842237260) | [@caravfxaigc](https://x.com/caravfxaigc/status/2134587750842237260) | 赛璐璐动画 · 对白 · 多镜头 | 作者回复 |
 | [江户街灯下的对决](action.md#p-2133128052402233847) | [@Genzoh1](https://x.com/Genzoh1/status/2133128052402233847) | 赛璐璐动画 · 首帧参考 · 多镜头 | 作者回复 |
@@ -98,11 +98,11 @@
 | [武士猫与浣熊忍者](animated.md#p-2133934063111283042) | [@awesome_visuals](https://x.com/awesome_visuals/status/2133934063111283042) | 赛璐璐动画 · 多镜头 | 作者回复 |
 | [一扇窗里的五十年](animated.md#p-2134027236022108249) | [@chigua8888ai](https://x.com/chigua8888ai/status/2134027236022108249) | 赛璐璐动画 · 对白 · 多镜头 | 作者回复 |
 | [月下屋顶跳跃与剑舞](action.md#p-2132741513516089743) | [@CrazyKaomei](https://x.com/CrazyKaomei/status/2132741513516089743) | 赛璐璐动画 · 首帧参考 · 对白 | 作者回复 |
-| [逃走的鱼](animated.md#p-2132826368547451054) | [@Mayz1169](https://x.com/Mayz1169/status/2132826368547451054) | 赛璐璐动画 · 多镜头 | 作者回复 |
+| [橘猫沿街追鱼](animated.md#p-2132826368547451054) | [@Mayz1169](https://x.com/Mayz1169/status/2132826368547451054) | 赛璐璐动画 · 多镜头 | 作者回复 |
 | [午夜神社](fantasy.md#p-2133224033013596546) | [@xueyu1125](https://x.com/xueyu1125/status/2133224033013596546) | 赛璐璐动画 · 首帧参考 · 对白 | 作者回复 |
 | [水淹神殿里的魔法](fantasy.md#p-2132638873675354459) | [@openart_ai](https://x.com/openart_ai/status/2132638873675354459) | 赛璐璐动画 · 多镜头 | 作者回复 |
 | [浮石竞技场](action.md#p-2132860033197322737) | [@Adam38363368936](https://x.com/Adam38363368936/status/2132860033197322737) | 赛璐璐动画 · 首帧参考 · 对白 | 作者回复 |
-| [天际线前的格挡](action.md#p-2133468096828518484) | [@AI_with_Antonio](https://x.com/AI_with_Antonio/status/2133468096828518484) | 赛璐璐动画 · 对白 | 作者回复 |
+| [天际线前的格挡](action.md#p-2133468096828518484) | [@AI_with_Antonio](https://x.com/AI_with_Antonio/status/2133468096828518484) | 6 秒片段 · 对白 | 作者回复 |
 | [排球的关键一分](animated.md#p-2133033394015506567) | [@moelabs_dev](https://x.com/moelabs_dev/status/2133033394015506567) | 赛璐璐动画 | 作者回复 |
 | [元素对撞](fantasy.md#p-2133532670135013536) | [@dewisdom_](https://x.com/dewisdom_/status/2133532670135013536) | 赛璐璐动画 · 首帧参考 | 作者回复 |
 | [隐士和灯笼](animated.md#p-2135862737435795870) | [@chigua8888ai](https://x.com/chigua8888ai/status/2135862737435795870) | 赛璐璐动画 | 作者回复 |
@@ -110,7 +110,7 @@
 | [少年动画开场](animated.md#p-2133121244732285409) | [@pochire_ai5](https://x.com/pochire_ai5/status/2133121244732285409) | 赛璐璐动画 · 多镜头 | 原帖文字 |
 | [双人屋顶交手](action.md#p-2133391146415989115) | [@0xForce_](https://x.com/0xForce_/status/2133391146415989115) | 赛璐璐动画 · 首帧参考 | 原帖文字 |
 | [一粒稻谷引发的争夺](animated.md#p-2133934955957027278) | [@lzzczcc](https://x.com/lzzczcc/status/2133934955957027278) | 赛璐璐动画 · 对白 | 原帖文字 |
-| [赶不上吉他演出](animated.md#p-2133055684690186464) | [@katamaris4ever](https://x.com/katamaris4ever/status/2133055684690186464) | 赛璐璐动画 · 对白 | 原帖文字 |
+| [吉他手差点迟到](animated.md#p-2133055684690186464) | [@katamaris4ever](https://x.com/katamaris4ever/status/2133055684690186464) | 赛璐璐动画 · 对白 | 原帖文字 |
 | [双人异能对峙](action.md#p-2135498502587486261) | [@miso_bits](https://x.com/miso_bits/status/2135498502587486261) | 赛璐璐动画 | 原帖文字 |
 | [涩谷站救援](action.md#p-2135776625014821195) | [@miso_bits](https://x.com/miso_bits/status/2135776625014821195) | 赛璐璐动画 | 原帖文字 |
 | [重看阿拉莫广场](animated.md#p-2133539628183392595) | [@denizofficialk](https://x.com/denizofficialk/status/2133539628183392595) | 赛璐璐动画 | 原帖文字 |
@@ -147,7 +147,7 @@
 | [黄夹克与蝙蝠](spotlight.md#p-2132268398503772345) | [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) | 平面卡通 · JSON · 对白 | 原帖文字 |
 | [与巴哥犬打拳](comics.md#p-2134796129053397277) | [@chigua8888ai](https://x.com/chigua8888ai/status/2134796129053397277) | 平面卡通 | 作者回复 |
 | [爵士列车](comics.md#p-2132988638179029061) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132988638179029061) | 平面卡通 · 首帧参考 · 多镜头 | 作者回复 |
-| [折纸青蛙](comics.md#p-2133951528029639024) | [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) | 平面卡通 · 对白 · 多镜头 | 作者回复 |
+| [青蛙瘦成了纸片](comics.md#p-2133951528029639024) | [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) | 平面卡通 · 无对白 · 多镜头 | 作者回复 |
 | [码头滑板](comics.md#p-2132900304123494466) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132900304123494466) | 平面卡通 · 多镜头 | 作者回复 |
 | [动态圣诞贺卡](comics.md#p-2133679882261479835) | [@AibeginnerR8](https://x.com/AibeginnerR8/status/2133679882261479835) | 平面卡通 · 首帧参考 · 对白 | 作者回复 |
 
@@ -173,7 +173,7 @@
 | [竹林水墨刀光](art.md#p-2135379989914951799) | [@TanLuAI](https://x.com/TanLuAI/status/2135379989914951799) | 水墨 · 首帧参考 · 对白 | 正文和回复 |
 | [幻影刀锋](art.md#p-2134872249501188405) | [@hxhxhx0916](https://x.com/hxhxhx0916/status/2134872249501188405) | 水墨 · 对白 | 作者回复 |
 | [暴风里折断的伞](art.md#p-2133118215920464217) | [@VoxcatAI](https://x.com/VoxcatAI/status/2133118215920464217) | 水墨 · 对白 · 多镜头 | 作者回复 |
-| [湖面上的鹅](art.md#p-2133156348649247097) | [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) | 水墨 · 首帧参考 · 多镜头 | 作者回复 |
+| [白鹅护蛋战巨蜥](art.md#p-2133156348649247097) | [@chigua8888ai](https://x.com/chigua8888ai/status/2133156348649247097) | 水墨 · 首帧参考 · 多镜头 | 作者回复 |
 | [水墨龙出场](art.md#p-2132846705657971043) | [@liyue_ai](https://x.com/liyue_ai/status/2132846705657971043) | 水墨 · 对白 · 多镜头 | 作者回复 |
 | [宋画里的山水动起来](spotlight.md#p-2133357152974844198) | [@vastxie](https://x.com/vastxie/status/2133357152974844198) | 水墨 · 30 秒连续长镜头 · 四段动作 | 作者回复 |
 | [泼墨武打](art.md#p-2133001613572964843) | [@samdychan](https://x.com/samdychan/status/2133001613572964843) | 水墨 · 首帧参考 | 作者回复 |
@@ -188,7 +188,7 @@
 | [五种武侠风格](depth.md#p-2133156069723541762) | [@yanchuanlab](https://x.com/yanchuanlab/status/2133156069723541762) | 2.5D · 首帧参考 · 对白 | 作者回复 |
 | [黄昏除魔](spotlight.md#p-2131720079981310390) | [@towya_aillust](https://x.com/towya_aillust/status/2131720079981310390) | 2.5D · 首帧参考 · 多镜头 | 作者回复 |
 | [从漫画格进入球场](depth.md#p-2133103559634026663) | [@chigua8888ai](https://x.com/chigua8888ai/status/2133103559634026663) | 2.5D · 首帧参考 · 多镜头 | 作者回复 |
-| [指挥家出场](depth.md#p-2132962137832321255) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132962137832321255) | 2.5D · 多镜头 | 作者回复 |
+| [地铁站的幽灵列车员](depth.md#p-2132962137832321255) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132962137832321255) | 2.5D · 多镜头 | 作者回复 |
 | [画出来的近身交锋](depth.md#p-2134287326411161969) | [@Andikur_x](https://x.com/Andikur_x/status/2134287326411161969) | 2.5D · 多镜头 | 作者回复 |
 | [走廊里的画风切换](depth.md#p-2132944486389133557) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132944486389133557) | 2.5D | 作者回复 |
 | [兰若寺月色](depth.md#p-2135194109706994092) | [@Jackie1101081](https://x.com/Jackie1101081/status/2135194109706994092) | 2.5D · 对白 · 多镜头 | 原帖文字 |

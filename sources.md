@@ -26,6 +26,8 @@
 
 [KLING AI 开源文档](https://github.com/klingai-tech/skills) · [官方指令和样片](official.md#words)
 
+[ChatGPT 与 Codex 插件](https://github.com/klingai-dev/chatgpt-plugin) · [Antigravity 插件](https://github.com/klingai-dev/antigravity-plugin)。机甲一例保留整句，咖啡馆和海岸两例只摘录画面描述。下列许可覆盖相应的插件文档。
+
 ```text
 MIT License
 

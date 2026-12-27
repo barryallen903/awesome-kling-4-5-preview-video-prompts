@@ -18,7 +18,7 @@
 <tr>
 <td width="33%" valign="top"><a href="comics.md#p-2132882778773770691"><img src="https://pbs.twimg.com/amplify_video_thumb/2132882641640976384/img/puav3GhNFUH19wRE.jpg" alt="后视镜里的追逐" width="100%"></a><br><a href="comics.md#p-2132882778773770691"><b>后视镜里的追逐</b></a><br><sub><a href="https://x.com/chigua8888ai/status/2132882778773770691">▶ 15 秒</a> · <a href="https://x.com/chigua8888ai/status/2132882778773770691">@chigua8888ai</a></sub></td>
 <td width="33%" valign="top"><a href="art.md#p-2133969427590987921"><img src="https://pbs.twimg.com/amplify_video_thumb/2133969314453880832/img/3WWalAkYUeyceNdr.jpg" alt="画家与蓝鸟" width="100%"></a><br><a href="art.md#p-2133969427590987921"><b>画家与蓝鸟</b></a><br><sub><a href="https://x.com/chigua8888ai/status/2133969427590987921">▶ 10 秒</a> · <a href="https://x.com/chigua8888ai/status/2133969427590987921">@chigua8888ai</a></sub></td>
-<td width="33%" valign="top"><a href="comics.md#p-2133951528029639024"><img src="https://pbs.twimg.com/amplify_video_thumb/2133950455617306624/img/-wto0rsD22qbBUcQ.jpg" alt="折纸青蛙" width="100%"></a><br><a href="comics.md#p-2133951528029639024"><b>折纸青蛙</b></a><br><sub><a href="https://x.com/Bert45492176/status/2133951528029639024">▶ 15 秒</a> · <a href="https://x.com/Bert45492176/status/2133951528029639024">@Bert45492176</a></sub></td>
+<td width="33%" valign="top"><a href="comics.md#p-2133951528029639024"><img src="https://pbs.twimg.com/amplify_video_thumb/2133950455617306624/img/-wto0rsD22qbBUcQ.jpg" alt="青蛙瘦成了纸片" width="100%"></a><br><a href="comics.md#p-2133951528029639024"><b>青蛙瘦成了纸片</b></a><br><sub><a href="https://x.com/Bert45492176/status/2133951528029639024">▶ 15 秒</a> · <a href="https://x.com/Bert45492176/status/2133951528029639024">@Bert45492176</a></sub></td>
 </tr>
 </table>
 
@@ -101,7 +101,7 @@
 | 15 秒 | [现实程序](art.md#p-2133277732591264110) | [@Gdgtify](https://x.com/Gdgtify/status/2133277732591264110) | 动态图形 · 对白 |
 | 15 秒 | [丢失的风铃](depth.md#p-2134624236287492391) | [@HeyAbhishek](https://x.com/HeyAbhishek/status/2134624236287492391) | 风格化三维 · 首帧参考 · 多镜头 |
 | 15 秒 | [会飞的校车](depth.md#p-2132935891509493864) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132935891509493864) | 风格化三维 · 多镜头 |
-| 15 秒 | [指挥家出场](depth.md#p-2132962137832321255) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132962137832321255) | 2.5D · 多镜头 |
+| 15 秒 | [地铁站的幽灵列车员](depth.md#p-2132962137832321255) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132962137832321255) | 2.5D · 多镜头 |
 | 15 秒 | [萨克斯的黄色飘带](animated.md#p-2132909073549115633) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132909073549115633) | 赛璐璐动画 · 多镜头 |
 | 15 秒 | [屋顶赛跑](animated.md#p-2132917980594164050) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132917980594164050) | 赛璐璐动画 · 多镜头 |
 | 15 秒 | [画出来的近身交锋](depth.md#p-2134287326411161969) | [@Andikur_x](https://x.com/Andikur_x/status/2134287326411161969) | 2.5D · 多镜头 |
@@ -111,7 +111,7 @@
 | 15 秒 | [码头滑板](comics.md#p-2132900304123494466) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132900304123494466) | 平面卡通 · 多镜头 |
 | 15 秒 | [后视镜里的追逐](comics.md#p-2132882778773770691) | [@chigua8888ai](https://x.com/chigua8888ai/status/2132882778773770691) | 复古动画 · 多镜头 |
 | 15 秒 | [最后一辆车](comics.md#p-2133835626000576978) | [@maell55](https://x.com/maell55/status/2133835626000576978) | 复古动画 · 多镜头 |
-| 15 秒 | [折纸青蛙](comics.md#p-2133951528029639024) | [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) | 平面卡通 · 对白 · 多镜头 |
+| 15 秒 | [青蛙瘦成了纸片](comics.md#p-2133951528029639024) | [@Bert45492176](https://x.com/Bert45492176/status/2133951528029639024) | 平面卡通 · 无对白 · 多镜头 |
 | 15 秒 | [从踢腿切到烘干机](animated.md#p-2133226514930102705) | [@chigua8888ai](https://x.com/chigua8888ai/status/2133226514930102705) | 赛璐璐动画 · 多镜头 |
 | 15 秒 | [白衣剑修](depth.md#p-2135025358126866864) | [@TheMeng123](https://x.com/TheMeng123/status/2135025358126866864) | 风格化三维 · 首帧参考 · 对白 |
 | 15 秒 | [积木堡垒攻防](art.md#p-2133715266555003382) | [@hairytinkl2929](https://x.com/hairytinkl2929/status/2133715266555003382) | 像素与体素 |

@@ -26,11 +26,11 @@
 | [落日海岸的复古追车](directing.md#p-2135178562038628806) | [@janmexico](https://x.com/janmexico/status/2135178562038628806) | 追车 | 社区收录 |
 | [数码产品的失重拆装](directing.md#p-2135072892421361799) | [@janmexico](https://x.com/janmexico/status/2135072892421361799) | 产品特写 | 社区收录 |
 | [双人对峙到交锋](directing.md#p-2136042974261993975) | [@IqrasaifiAI](https://x.com/IqrasaifiAI/status/2136042974261993975) | 双人动作 | 社区收录 |
-| [水墨画面的三十九个镜头](directing.md#p-2132859394400383027) | [@pt5films](https://x.com/pt5films/status/2132859394400383027) | 首尾帧 | 社区收录 |
-| [一个响指换十四个地点](directing.md#p-2133366746136383917) | [@janmexico](https://x.com/janmexico/status/2133366746136383917) | 转场 | 社区收录 |
+| [精灵王与魔君的水墨对决](directing.md#p-2132859394400383027) | [@pt5films](https://x.com/pt5films/status/2132859394400383027) | 首尾帧 | 社区收录 |
+| [跟着响指切换十四个镜头](directing.md#p-2133366746136383917) | [@janmexico](https://x.com/janmexico/status/2133366746136383917) | 转场 | 社区收录 |
 | [雨夜双车追逐](directing.md#p-2134454031758115252) | [@janmexico](https://x.com/janmexico/status/2134454031758115252) | 双车追逐 | 社区收录 |
 | [雨夜餐桌的对白](directing.md#p-2132188893336183266) | [@LudovicCreator](https://x.com/LudovicCreator/status/2132188893336183266) | 对白 | 社区收录 |
-| [雨夜夜市的十四道小吃](directing.md#p-2134816208264253913) | [@janmexico](https://x.com/janmexico/status/2134816208264253913) | 食物特写 | 社区收录 |
+| [14 镜逛东京雨夜市集](directing.md#p-2134816208264253913) | [@janmexico](https://x.com/janmexico/status/2134816208264253913) | 食物特写 | 社区收录 |
 | [超自然骑手](directing.md#p-2133888342060343722) | [@itxsarmadd](https://x.com/itxsarmadd/status/2133888342060343722) | 骑行追逐 | 社区收录 |
 | [竖屏运动相机](directing.md#p-2131273255348523365) | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru/status/2131273255348523365) | 竖屏 9∶16 | 社区收录 |
 | [冬季风暴里的救生艇](directing.md#p-2132219829042258103) | [@HBCoop_](https://x.com/HBCoop_/status/2132219829042258103) | 动态手持 | 社区收录 |
