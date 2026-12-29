@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>访问统计设置 · 提示词画廊</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101112;color:#f2f4f0;font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif}
+main{margin:clamp(28px,9vh,124px) auto;padding:0 25px;max-width:690px}header{display:flex;justify-content:space-between;gap:12px;align-items:center}
+header span{font-size:14px;letter-spacing:1.2px}h1{font-size:clamp(26px,5vw,36px);margin:38px 0 0;letter-spacing:-.03em}
+a{color:#d6fc77;text-underline-offset:.28em}p{color:#c1c5c2;margin:.8em 0}div{border-block:1px solid #343837;margin-top:26px;padding:24px 0}
+h2{margin:0;color:#dbff8f;font-size:21px}button{font:inherit;cursor:pointer;color:inherit;border:1px solid #565952;background:#1d211e;border-radius:9px;padding:8px 16px}header button{font-size:14px;padding:4px 14px}
+button:disabled{opacity:.6;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #d6fc77;outline-offset:5px}
+small{display:block;font-size:14px;line-height:1.7;margin:14px 0;color:#adb0af}footer{margin:25px 0;display:flex;gap:25px;flex-wrap:wrap}
+</style>
+</head>
+<body><main>
+<header><span>KLING　/　ASTRA</span><button id="lang" type="button">EN</button></header>
+<h1 id="h">访问统计设置</h1>
+<p id="scope">三个提示词画廊共用这项设置。它只影响当前浏览器，不用登录。</p>
+<p id="what">我们按北京时间统计每天有多少浏览器到访、多少浏览器成功复制提示词，以及复制了几次。每天更换随机编号，同一浏览器在同一天只算一次。</p>
+<p id="why">统计请求只发送画廊代号、日期、随机编号和事件标记。不会读取剪贴板，不发送提示词、搜索词或页面网址。统计库不保存 IP 地址，网络服务商会处理连接所需的信息。</p>
+<div><h2 role="status" id="status"></h2><small id="tip"></small>
+<button id="toggle" type="button"></button><small id="changes"></small></div>
+<footer><a id="back" href="./">回到画廊</a><a hidden id="report" rel="noreferrer" href="https://prompt-gallery-daily-k63.regal-tiger-8806.chatgpt.site/">回到统计看板</a></footer>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), key='pg-count-off-v1';
+const url=new URL(location.href);let en=url.searchParams.get('lang')==='en';
+const openGallery=url.hash==='#owner-home';
+const auto=(openGallery||url.hash==='#owner')&&window.self===window.top;let off=false,ok=true;
+try{
+ if(auto){localStorage.setItem(key,'1');$('#report').hidden=false;history.replaceState(null,'',location.pathname+location.search)}
+ off=localStorage.getItem(key)==='1';
+}catch{ok=false}
+if(auto&&openGallery&&off)location.replace(en?'./?lang=en':'./');
+const fixed=!!(navigator.globalPrivacyControl || navigator.doNotTrack==='1');
+function draw() {
+ const t=(a,b)=>en?b:a,txt=(id,a,b)=>$(id).textContent=t(a,b);
+ document.documentElement.lang=en?'en':'zh-CN';
+ txt('#lang','EN','中文');txt('#h','访问统计设置','Visitor statistics');
+ txt('#scope','三个提示词画廊共用这项设置。它只影响当前浏览器，不用登录。','This setting applies to all three prompt galleries in this browser. No sign-in needed.');
+ txt('#what','我们按北京时间统计每天有多少浏览器到访、多少浏览器成功复制提示词，以及复制了几次。每天更换随机编号，同一浏览器在同一天只算一次。','We count daily browsers, browsers that successfully copied a prompt and total copies. Random browser identifiers rotate at midnight Beijing time.');
+ txt('#why','统计请求只发送画廊代号、日期、随机编号和事件标记。不会读取剪贴板，不发送提示词、搜索词或页面网址。统计库不保存 IP 地址，网络服务商会处理连接所需的信息。','The request includes a gallery code, date, random ID and event marker. We never read your clipboard or send prompts, search terms or page URLs. Our statistics database stores no IP addresses. Network providers process connection metadata.');
+ $('#status').textContent=!ok?t('浏览器未开放存储，已停止统计','Storage unavailable. Counting is off.'):fixed?t('已按浏览器隐私设置停止统计','Your browser requests no tracking.'):off?t('这个浏览器已排除','This browser is excluded'):t('这个浏览器参与统计','This browser is included');
+ txt('#tip','排除后，在这里访问三个画廊或复制提示词都不再计数。更换浏览器或清理网站数据后，请重新设置。','Excluding this browser stops future visit and copy counts. Repeat after clearing site data or switching browsers.');
+ $('#toggle').textContent=off?t('重新参与统计','Include this browser'):t('排除这个浏览器','Exclude this browser');
+ $('#toggle').disabled=!ok||fixed;
+ txt('#changes','设置从现在起生效，不更改过去的汇总数字。','Changes apply going forward. Past totals stay unchanged.');
+ txt('#back','回到画廊','Back to gallery');$('#back').href=en?'./?lang=en':'./';txt('#report','回到统计看板','Back to dashboard');
+}
+$('#lang').onclick=()=>{en=!en;draw()};
+$('#toggle').onclick=()=>{try{if(off)localStorage.removeItem(key);else localStorage.setItem(key,'1');off=localStorage.getItem(key)==='1'}catch{ok=false}draw()};
+window.addEventListener('pageshow',()=>{try{off=localStorage.getItem(key)==='1'}catch{ok=false}draw()});
+window.addEventListener('storage',e=>{if(e.key===key||e.key===null){off=localStorage.getItem(key)==='1';draw()}});
+draw();
+</script></body></html>

@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#111213">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' https: data:; base-uri 'none'; form-action 'none'; connect-src 'self'; media-src https:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' https: data:; base-uri 'none'; form-action 'none'; connect-src 'self' https://prompt-gallery-daily-k63.regal-tiger-8806.chatgpt.site/collect; media-src https:">
 <title>可灵 4.5 视频提示词 · 221 个作品与 9 组官方示例 | Kling 4.5</title>
 <link rel="sitemap" type="application/xml" href="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/sitemap.xml">
 <meta name="description" content="海水从一格漫画漏进下一格，这个镜头怎么写？看 221 个作品和 9 组官方提示词。230 Kling 4.5 prompts.">
@@ -141,7 +141,7 @@ html[lang=en] nav{gap:18px}
 <div id="blank" hidden><span>没找到匹配的提示词</span><button id="reset">看全部</button></div>
 <noscript><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts#readme">在 GitHub 看图和提示词 ↗</a></noscript>
 </main>
-<footer><a id="directory" href="explore.html">作品目录</a><a id="credits" target="_blank" rel="noopener noreferrer" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/blob/main/sources.md">来源与署名 ↗</a><a id="contribute" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/issues" rel="noopener noreferrer" target="_blank">补充提示词 ↗</a></footer>
+<footer><a id="directory" href="explore.html">作品目录</a><a id="credits" target="_blank" rel="noopener noreferrer" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/blob/main/sources.md">来源与署名 ↗</a><a id="contribute" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/issues" rel="noopener noreferrer" target="_blank">补充提示词 ↗</a><a href="privacy.html" id="pg-privacy">统计设置</a></footer>
 <dialog aria-labelledby="title" id="reader">
 <div class="head"><div class="label"><h2 id="title"></h2><div class="by" id="meta"></div></div><div id="tools"></div><button type="button" class="x" id="close" aria-label="关闭"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
 <div id="body"></div>
@@ -198,6 +198,7 @@ function setLanguage(){
 
  $('#close').setAttribute('aria-label',tr('关闭'));$('.gh').title=en?'Star this repository on GitHub':'去 GitHub 收藏这个库';$('.gh').setAttribute('aria-label',$('.gh').title);
  $('#blank span').textContent=tr('没找到匹配的提示词');$('#reset').textContent=tr('看全部');
+ const privacy=$('#pg-privacy');if(privacy){privacy.textContent=en?'Privacy':'统计设置';privacy.href='privacy.html'+(en?'?lang=en':'')}
  const dir=$('#directory');dir.textContent=en?'Browse by scene':'作品目录';dir.href='explore.html'+(en?'?lang=en':'');
  $('#credits').textContent=tr('来源与署名 ↗');$('#contribute').textContent=tr('补充提示词 ↗');
  nav.setAttribute('aria-label',tr('分类'));wall.setAttribute('aria-label',tr('提示词'));
@@ -325,13 +326,14 @@ function copyBtn(c,which=0,custom=null){
  function status(g,s){b.replaceChildren(icon(g),document.createTextNode(s))}
  status('copy',caption);
  b.setAttribute('aria-label',en?'Copy '+title(c)+(lbl?' · '+tr(lbl):'')+' prompt':'复制'+c.t+(lbl?' · '+lbl:'')+'的提示词');
- b.addEventListener('click',async()=>{
+ b.addEventListener('click',async(copyEvent)=>{
   if(busy)return;
   busy=true;b.setAttribute('aria-busy','true');clearTimeout(timer);
   try{
    const txt=custom?custom():wordRows.get(c.id)?.[which]||words(c).then(row=>row[which]);
    if(typeof txt!=='string')b.textContent='…';
    if(await put(txt)){
+    try{window.pgCopyDone?.(copyEvent)}catch{}
     b.classList.add('done');status('done',tr('已复制'));
     copiedHint(lbl);
     timer=setTimeout(()=>{status('copy',caption);b.classList.remove('done')},1800);
@@ -816,6 +818,88 @@ category=routeCategory(url);
 indexCards(allCards);setLanguage();render();if(category)alignNav();fromHash();window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',restoreRoute);
 if(!ready)startCatalog();
 
+</script>
+
+<script>
+/* Minimal daily browser counts. No URLs, search terms, prompt text, clipboard data or cookies. */
+(() => {
+  'use strict';
+  const site = 'kling', target = 'https://prompt-gallery-daily-k63.regal-tiger-8806.chatgpt.site/collect';
+  const blockedKey = 'pg-count-off-v1', dailyKey = 'pg-visitor-day-v1';
+  const automated = /bot\b|crawler|spider|headless|lighthouse|preview|scrap(?:er|y)|slurp|curl\/|wget\/|python-|httpclient|phantomjs|playwright|puppeteer|selenium|pagespeed|facebookexternalhit|whatsapp\/|monitoring|bingpreview|bytespider|uptimerobot|petalbot|amazonbot|fetcher|scanbot|googleother|google-inspectiontool|weixinbot|embedly|datadog|axios\/|node-fetch|go-http-client|archive\.org|ia_archiver|cfnetwork.*bot/i;
+  if (location.origin !== 'https://barryallen903.github.io' || window.self !== window.top ||
+      navigator.webdriver || !navigator.userAgent || automated.test(navigator.userAgent) ||
+      navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
+  const excluded = () => { try {return localStorage.getItem(blockedKey)==='1'} catch {return true} };
+  if (excluded()) return;
+  const day = (delta=0) => new Date(Date.now()+delta+28800000).toISOString().slice(0,10);
+  const nonce = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), x=>x.toString(16).padStart(2,'0')).join('');
+  let todayDone='', pending='', timer=0, offset=0, pause=0;
+  const pauseKey='pg-retry-after-v1';
+  function coolDown(ms){
+    pause=Date.now()+ms;
+    try {sessionStorage.setItem(pauseKey,String(pause))}catch{}
+  }
+  try{const saved=Number(sessionStorage.getItem(pauseKey));if(saved>Date.now()&&saved<=Date.now()+900000)pause=saved}catch{}
+  function identify(d) {
+    const stored=localStorage.getItem(dailyKey)||'';
+    if(stored.slice(0,11)===d+'/' && /^[0-9a-f]{32}$/.test(stored.slice(11))) return stored.slice(11);
+    const v=nonce();
+    localStorage.setItem(dailyKey,d+'/'+v);
+    return v
+  }
+  async function send(copy=false) {
+    if(Date.now()<pause || excluded() || document.prerendering || (!copy && document.visibilityState !== 'visible'))return;
+    const d=day(offset), mark='pg-seen-v1-'+site;
+    if(!copy && (todayDone===d || pending===d || localStorage.getItem(mark)===d))return;
+    if(!copy)pending=d;
+    try {
+      const visitor=navigator.locks?.request ? await navigator.locks.request(dailyKey,()=>identify(d)) : identify(d);
+      const slot=copy?nonce():'v';
+      const payload={day:d,site,visitor,slot};
+      // Idempotent retry: the same copy slot cannot be counted twice.
+      for(let attempt=0;attempt<2;attempt++){
+        if(excluded())return;
+        try{
+          const res=await fetch(target,{method:'POST',body:JSON.stringify(payload),cache:'no-store',keepalive:true,
+            credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',mode:'cors',signal:window.AbortSignal?.timeout?.(6500)});
+          if(res.status===204) {
+            if(!excluded()) { todayDone=payload.day;localStorage.setItem(mark,payload.day) }
+            return
+          }
+          if(res.status===409 && attempt===0) {
+            const now=Number(await res.text());
+            if(!Number.isSafeInteger(now) || Math.abs(now-Date.now())>3*86400000)return;
+            offset=now-Date.now();payload.day=day(offset);payload.visitor=identify(payload.day);continue
+          }
+          if(res.status<500){
+            if([202,401,403,404,429].includes(res.status))coolDown(900000);
+            else coolDown(60000);
+            return;
+          }
+        }catch{}
+        if(!attempt)await new Promise(resolve=>setTimeout(resolve,1100));
+      }
+      coolDown(60000);
+    }finally {if(!copy)pending=''}
+  }
+  function visible() {
+    clearTimeout(timer);
+    if(document.visibilityState==='visible' && !document.prerendering)
+      timer=setTimeout(()=>{send().catch(()=>{})},1200);
+  }
+  function active(e) {
+    if(e.isTrusted && todayDone!==day(offset))send().catch(()=>{});
+  }
+  for(const type of ['pointerdown','keydown','wheel','touchstart'])
+    window.addEventListener(type,active,{capture:true,passive:true});
+  window.addEventListener('pageshow',visible);
+  document.addEventListener('visibilitychange',visible);
+  document.addEventListener('prerenderingchange',visible);
+  window.addEventListener('storage',e=>{if(e.key===blockedKey && !excluded())visible()});
+  window.pgCopyDone = e=>{ if(e?.isTrusted===true)send(true).catch(()=>{}); };
+  visible()
+})();
 </script>
 </body>
 </html>
