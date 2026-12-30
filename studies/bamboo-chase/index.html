@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101210">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; media-src 'self' blob:; img-src 'self' data:; form-action 'none'; object-src 'none'; base-uri 'none'; connect-src 'self' https://prompt-gallery-daily-k63.regal-tiger-8806.chatgpt.site/collect">
+<title>侠客行 · 竹林追车逐帧拉片｜可灵复刻提示词</title>
+<meta name="description" content="对照 Xshan-AIGC《侠客行》拆解竹林追车。12 段静音原片、94 个观察段、365 个动作节点、4 种复刻写法。按时间码定位、逐帧回看、复制提示词。均为个人推断。">
+<link rel="canonical" href="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta property="og:title" content="这一脚只用了四帧 ·《侠客行》拉片室">
+<meta property="og:type" content="website">
+<meta property="og:description" content="对着 Xshan-AIGC 的《侠客行》看动作、速度和分镜。12 段原片，每段 4 种复刻推断。">
+<meta property="og:url" content="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/">
+<meta property="og:image" content="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link href="screen.css" rel="stylesheet">
+<script defer src="scenes.js"></script>
+<script defer src="screen.js"></script>
+<script defer src="count.js"></script>
+</head>
+<body>
+<a class="skip" href="#studio">跳至播放器</a>
+<header class="head"><div class="wrap headerRow">
+<a class="brand" href="../../"><img alt="" width="30" height="25" src="mark.svg">可灵提示词</a><span class="slash">/</span><span class="breadcrumb">拉片室</span>
+<nav aria-label="专题"><a href="#gallery" id="goGallery"><i data-icon="grid"></i>选片</a><a href="lab.html"><i data-icon="compare"></i>飞踢盲测</a>
+<a href="#read" class="filesLink"><i data-icon="download"></i>资料</a>
+<a class="git" title="在 GitHub 阅读和收藏" aria-label="在 GitHub 阅读和收藏" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/tree/main/studies/bamboo-chase" target="_blank" rel="noopener"><i data-icon="git"></i></a></nav></div></header>
+<main class="wrap">
+<div class="mast">
+<div class="mastTop"><h1>侠客行</h1><span class="redSeal">拉片</span><span class="mastSub">竹林追车</span></div>
+<div class="credit"><a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1TZSYzjENX/">原片 · Xshan-AIGC <i data-icon="up"></i></a><span class="onPhone">复刻词是我的推断</span><span>03:39.40</span><span>25 FPS</span></div>
+</div>
+<noscript><p>逐帧播放器需要 JavaScript。可以<a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/tree/main/studies/bamboo-chase">直接到 GitHub 阅读全部提示词</a>。</p></noscript>
+<section class="workbench" id="studio" aria-label="看片对照">
+<div class="watch">
+<div class="shotTitle">
+<button id="choose" aria-label="打开切片目录"><span id="number">09</span><span class="total"> / 12</span><i data-icon="down"></i></button>
+<h2 id="name">借竹飞踢，镰刃回身</h2>
+<div class="move"><button id="prev" aria-label="上一段" title="上一段"><i data-icon="prev"></i></button><button id="next" aria-label="下一段" title="下一段"><i data-icon="next"></i></button></div>
+</div>
+<div class="frame" id="stage">
+<video id="film" muted playsinline preload="none" aria-label="《侠客行》静音切片"></video>
+<img src="frames/P09.webp" id="poster" alt="《侠客行》蓝靴横扫红巾刀客" width="960" height="540" fetchpriority="high">
+<button class="glass" id="surface" aria-label="播放切片"><span id="center"><i data-icon="play"></i></span></button>
+<div class="source"><a target="_blank" rel="noopener" id="origin" href="https://www.bilibili.com/video/BV1TZSYzjENX/" title="去 B 站看原片">原片　Xshan-AIGC <i data-icon="up"></i></a></div>
+<div id="spinner" hidden>载入切片…</div>
+<div class="vidError" id="failed" hidden>未能加载切片。<a id="openMP4" href="media/P09.mp4">打开视频文件 ↗</a><button id="retry">重试</button></div>
+<div class="player" id="player">
+<div class="scrub"><div class="line"><div id="meter"></div><div id="pins"></div></div><input id="seek" type="range" min="0" step="1" value="0" max="399" aria-label="段内逐帧定位"></div>
+<div class="playrow">
+<button id="play" title="播放 / 暂停（空格）" aria-label="播放"><i data-icon="play"></i></button>
+<output id="times"><b id="t">00:00.00</b><span> / </span><span id="len">00:16.00</span></output>
+<button id="back" aria-label="上一帧" title="上一帧（←）"><i data-icon="stepL"></i></button>
+<button id="forth" aria-label="下一帧" title="下一帧（→）"><i data-icon="stepR"></i></button>
+<div class="spacer"></div>
+<button id="loop" aria-pressed="false" title="循环本段" aria-label="循环本段"><i data-icon="loop"></i></button>
+<label class="rate"><span id="rs">1×</span><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label>
+<button id="full" aria-label="全屏" title="全屏"><i data-icon="full"></i></button></div>
+</div></div>
+<div class="strip" id="strip" aria-label="六个关键帧"></div>
+<div id="punch"><button id="hot" title="跳到关键帧"><i data-icon="aim"></i><span>05.40 一帧橙闪</span></button><p id="insight">靴底悬了 12 帧，横扫只用 4 帧，橙色只闪 1 帧。</p></div>
+</div>
+<div class="notebook">
+<div class="readbar"><div class="tabs" aria-label="阅读模式"><button class="selected" aria-pressed="true" id="showPrompt">复刻提示词<span class="tag">个人推断</span></button><button id="showShots" aria-pressed="false">分镜 <small id="nshots"></small></button></div>
+<div class="toolset">
+<button id="share" class="square" title="复制当前片段、格式与帧的链接" aria-label="复制定位链接"><i data-icon="link"></i></button>
+<button id="copy"><i data-icon="copy"></i><span>复制提示词</span></button></div></div>
+<div class="sheet">
+<div class="switch" id="switch" aria-label="切换提示词格式"><button data-fmt="A" aria-pressed="false"><b>A</b> 顺叙</button><button data-fmt="B" aria-pressed="true"><b>B</b> 时间轴</button><button data-fmt="C" aria-pressed="false"><b>C</b> 五栏分镜</button><button data-fmt="D" aria-pressed="false"><b>D</b> JSON</button></div>
+<div class="doc" id="doc" tabindex="0" aria-label="复刻提示词"></div>
+<div class="scrollHint" aria-hidden="true"></div>
+<div class="dock"><span id="note">我根据原片画面推断的复刻稿。</span><button id="sync" aria-pressed="true" title="播放时自动滚到对应文字"><i data-icon="sync"></i><span>跟随播放</span></button></div>
+</div>
+</div>
+</section>
+<div id="extras" hidden><span>车顶混战</span><button data-which="P07">完整段 25.04 秒</button><button data-which="P07A">拆拍 ① 15 秒</button><button data-which="P07B">拆拍 ② 15 秒</button></div>
+<details id="inspect"><summary><i data-icon="wave"></i><strong>逐帧看动作</strong><span id="frameCode">F3661</span><span id="action">木轮滚进画面</span><span class="spacer"></span><i data-icon="down"></i></summary>
+<div id="trace">
+<div class="plotHead"><strong id="shotInfo"></strong><span id="ft"></span></div>
+<div class="plot"><canvas id="graph" height="130" aria-label="相邻帧画内位移和亮度差趋势图，两条曲线各按本段最大值显示，点按定位"></canvas><div id="marker"></div></div>
+<div class="legend"><span class="g">画内位移 <b id="delta"></b></span><span class="y">亮度差 <b id="lum"></b></span><span id="state"></span><span>两条线各按本段峰值缩放</span><a target="_blank" rel="noopener" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/tree/main/studies/bamboo-chase/data">口径 ↗</a></div>
+<div id="bench"></div><p id="testWhat"></p><p id="editWhat"></p>
+<div id="under"><a id="markdown" target="_blank" rel="noopener" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/tree/main/studies/bamboo-chase">在 GitHub 看本段 ↗</a><a id="saveCut" download>保存静音切片 ↓</a><span>左右键逐帧 · 空格播放</span></div>
+</div></details>
+<section id="gallery">
+<div class="sectionTop"><h2>原片切片 <sup>12</sup></h2><span>静音 · 按原片顺序</span><button id="order" aria-pressed="false" title="只看动作密集的片段"><i data-icon="filter"></i>打斗片段</button></div>
+<div id="cards"><a href="?clip=P01&amp;format=B" data-which="P01" class="clip" aria-label="P01 倒挂束发，抬手取笠">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P01.webp" alt="倒挂束发，抬手取笠"><b>P01</b><span><i data-icon="play"></i>19.20s</span></div>
+ <h3>倒挂束发</h3><p>6 个镜段　·　25 个动作节点</p></a>
+<a href="?clip=P02&amp;format=B" data-which="P02" class="clip" aria-label="P02 两匹马，三路追兵">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P02.webp" alt="两匹马，三路追兵"><b>P02</b><span><i data-icon="play"></i>15.52s</span></div>
+ <h3>三路追兵</h3><p>7 个镜段　·　22 个动作节点</p></a>
+<a href="?clip=P03&amp;format=B" data-which="P03" class="clip" aria-label="P03 白眼预警，倒吊过车">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P03.webp" alt="白眼预警，倒吊过车"><b>P03</b><span><i data-icon="play"></i>17.64s</span></div>
+ <h3>倒吊过车</h3><p>5 个镜段　·　26 个动作节点</p></a>
+<a href="?clip=P04&amp;format=B" data-which="P04" class="clip" aria-label="P04 钩车踏链，飞叶引刀">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P04.webp" alt="钩车踏链，飞叶引刀"><b>P04</b><span><i data-icon="play"></i>16.08s</span></div>
+ <h3>飞叶引刀</h3><p>5 个镜段　·　24 个动作节点</p></a>
+<a href="?clip=P05&amp;format=B" data-which="P05" class="clip" aria-label="P05 锤头擦脸，竹梢反抽">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P05.webp" alt="锤头擦脸，竹梢反抽"><b>P05</b><span><i data-icon="play"></i>17.56s</span></div>
+ <h3>竹梢反抽</h3><p>8 个镜段　·　40 个动作节点</p></a>
+<a href="?clip=P06&amp;format=B" data-which="P06" class="clip" aria-label="P06 飞剑贴着马耳拦镰">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P06.webp" alt="飞剑贴着马耳拦镰"><b>P06</b><span><i data-icon="play"></i>16.44s</span></div>
+ <h3>马前拦镰</h3><p>8 个镜段　·　27 个动作节点</p></a>
+<a href="?clip=P07&amp;format=B" data-which="P07" class="clip" aria-label="P07 车脊上，一柄剑鞘撑起三个人的打戏">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P07.webp" alt="车脊上，一柄剑鞘撑起三个人的打戏"><b>P07</b><span><i data-icon="play"></i>25.04s</span></div>
+ <h3>车顶混战</h3><p>9 个镜段　·　48 个动作节点</p></a>
+<a href="?clip=P08&amp;format=B" data-which="P08" class="clip" aria-label="P08 车厢里的一声招呼">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P08.webp" alt="车厢里的一声招呼"><b>P08</b><span><i data-icon="play"></i>18.96s</span></div>
+ <h3>刀穿车顶</h3><p>7 个镜段　·　18 个动作节点</p></a>
+<a href="?clip=P09&amp;format=B" data-which="P09" class="clip" aria-label="P09 借竹飞踢，镰刃回身">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P09.webp" alt="借竹飞踢，镰刃回身"><b>P09</b><span><i data-icon="play"></i>16.00s</span></div>
+ <h3>借竹飞踢</h3><p>6 个镜段　·　30 个动作节点</p></a>
+<a href="?clip=P10&amp;format=B" data-which="P10" class="clip" aria-label="P10 剑尖救下车夫，缰绳却断了">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P10.webp" alt="剑尖救下车夫，缰绳却断了"><b>P10</b><span><i data-icon="play"></i>21.96s</span></div>
+ <h3>剑尖截镖</h3><p>10 个镜段　·　40 个动作节点</p></a>
+<a href="?clip=P11&amp;format=B" data-which="P11" class="clip" aria-label="P11 救走两个车夫，第一束丝却断了">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P11.webp" alt="救走两个车夫，第一束丝却断了"><b>P11</b><span><i data-icon="play"></i>17.04s</span></div>
+ <h3>飞身救人</h3><p>9 个镜段　·　29 个动作节点</p></a>
+<a href="?clip=P12&amp;format=B" data-which="P12" class="clip" aria-label="P12 两排竹子拉住一辆车">
+ <div class="still"><img width="960" height="540" loading="lazy" decoding="async" src="frames/P12.webp" alt="两排竹子拉住一辆车"><b>P12</b><span><i data-icon="play"></i>17.96s</span></div>
+ <h3>牵丝刹车</h3><p>14 个镜段　·　36 个动作节点</p></a>
+</div>
+</section>
+<section id="read"><div class="sectionTop"><h2>资料与对照</h2></div><div class="library">
+<a href="storyboard.pdf" target="_blank" rel="noopener"><i data-icon="book"></i><div><b>分镜手册</b><span>33 页 PDF · 速度与镜头</span></div><i data-icon="up"></i></a>
+<a href="prompt-kit.zip" download><i data-icon="download"></i><div><b>提示词与拉片表</b><span>全部写法 · 5,485 帧数据</span></div><i data-icon="download"></i></a>
+<a href="lab.html"><i data-icon="compare"></i><div><b>飞踢盲测</b><span>导入自己的生成结果，打乱对比</span></div><i data-icon="up"></i></a>
+</div>
+<details id="help"><summary>四种写法差在哪？<i data-icon="down"></i></summary><p>A 按镜头顺序写。B 在相同的动作文字前标时间。C 用五栏写清景别、运镜、人物站位和轴线，会比其他版本多些信息。D 把 B 排成 JSON，整段按文本使用。四种写法都还没有实测。</p><p>切片从零计时。最后一拍按建议生成时长向上凑到整秒，剪辑时对齐原片动作。P07 另附两条 15 秒拆拍稿，前一条用到第 12 秒，后一条从 1.96 秒接上。</p></details>
+</section>
+<footer><p>原片及画面归 <a href="https://www.bilibili.com/video/BV1TZSYzjENX/" target="_blank" rel="noopener">Xshan-AIGC《侠客行》↗</a>。我对着画面推断了动作和分镜，写成这组可灵复刻稿。原作实际使用的模型与提示词未确认。</p><div><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/blob/main/studies/bamboo-chase/SOURCES.md" target="_blank" rel="noopener">署名与参考</a><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/issues/new" target="_blank" rel="noopener">勘误与移除</a><a href="../../">可灵画廊 ↗</a></div></footer>
+</main>
+<dialog id="picker" aria-labelledby="pickTitle"><div class="pickTop"><h2 id="pickTitle">选择切片</h2><button aria-label="关闭目录" id="closePick"><i data-icon="x"></i></button></div><div id="menu"></div></dialog>
+<div role="status" id="toast" hidden></div>
+</body></html>

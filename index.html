@@ -123,7 +123,13 @@ html[lang=en] nav{gap:18px}
  #tail:has(+ #wall){padding:14px 8px;margin:-10px 0 18px;border:1px solid var(--edge);border-radius:8px;color:var(--text)}
  #tail .again{min-height:42px;padding:8px 13px}
 #textHint{color:var(--muted);font-size:14px;margin:-9px 0 18px}
- </style>
+ 
+#reel{display:flex;align-items:center;gap:14px;padding:9px 16px 9px 10px;border:1px solid #364030;background:#181d17;color:#e6ecde;border-radius:10px;margin:-5px 0 21px;line-height:1.55}
+#reel[hidden]{display:none}#reel img{width:93px;aspect-ratio:16/9;object-fit:cover;border-radius:5px;display:block}
+#reel strong{font-size:16px;line-height:1.4}#reel span{display:block;color:#b2bbaa;font-size:13px}#reel b{margin-left:auto;font-weight:600;font-size:14px;color:var(--hot);white-space:nowrap}#reel:hover{border-color:#8dab63}
+#reel:lang(en) .cn,#reel:not(:lang(en)) .en{display:none}
+@media(max-width:680px){#reel{padding:7px;gap:10px;margin:-5px 0 17px}#reel img{width:75px}#reel strong{font-size:14px}#reel span{font-size:11px}#reel b{font-size:0;padding-right:5px}#reel b:after{content:'↗';font-size:18px}}
+</style>
 </head>
 <body>
 <header>
@@ -135,6 +141,7 @@ html[lang=en] nav{gap:18px}
 </header>
 <main>
 <nav aria-label="分类" id="filters"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">精选</button><button type="button" aria-pressed="false">只用文字</button><button type="button" aria-pressed="false">15 秒以内</button><button type="button" aria-pressed="false">水墨与手绘</button><button type="button" aria-pressed="false">动作与追逐</button><button type="button" aria-pressed="false">剧情与表演</button><button type="button" aria-pressed="false">产品与转场</button><button type="button" aria-pressed="false">三维与写实</button><button type="button" aria-pressed="false">奇幻与冒险</button><button type="button" aria-pressed="false">日常与运动</button><button type="button" aria-pressed="false">漫画与复古</button><button type="button" aria-pressed="false">官方提示词</button></nav>
+<a id="reel" href="studies/bamboo-chase/"><img src="studies/bamboo-chase/thumb.jpg" width="93" height="52" alt=""><div class="cn"><strong>《侠客行》竹林追车 · 逐帧拉片</strong><span>原片 Xshan-AIGC · 12 段切片 · 4 种复刻推断</span></div><div class="en"><strong>Frame study · Bamboo chase</strong><span>Film by Xshan-AIGC · 12 clips · 4 inferred prompt styles · Chinese</span></div><b class="cn">看片与复制 ↗</b><b class="en">Open study ↗</b></a>
 <p id="textHint" hidden></p>
 <section aria-label="提示词" id="wall"><article class="boot"><a class="frame" href="p/one-door.html"><span class="cover">开一次门，换一个世界</span></a><div class="info"><div class="label"><b class="name">开一次门，换一个世界</b><span class="by">@eattheethos</span></div></div></article><article class="boot"><a class="frame" href="p/song-landscape.html"><span class="cover">宋画里的山水动起来</span></a><div class="info"><div class="label"><b class="name">宋画里的山水动起来</b><span class="by">@vastxie</span></div></div></article><article class="boot"><a class="frame" href="p/comic-leak.html"><span class="cover">漫画格漏水</span></a><div class="info"><div class="label"><b class="name">漫画格漏水</b><span class="by">@chigua8888ai</span></div></div></article></section>
 <div id="tail" aria-live="polite"></div>
@@ -766,6 +773,7 @@ function updateGrid(terms,reset){
  if(built<Math.min(results.length,12))appendBatch(12-built);else setTail()
 }
 function render(reset=true){
+ const reel=$('#reel');if(reel)reel.hidden=Boolean(search.value.trim()||(category&&category!=='battle'));
  const scoped=category===textOnly,hint=$('#textHint'),n=textIds.length;
  hint.hidden=!scoped;
  if(scoped)hint.textContent=en?'Try these '+n+' prompts without uploading images or videos.':'这 '+n+' 组原词不要求上传图片或视频。';

@@ -2,6 +2,11 @@
 
 221 组作品 · [9 组官方示例](official.md#words)　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/)　·　[English ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?lang=en)
 
+<a href="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/"><img src="./studies/bamboo-chase/cover.jpg" alt="《侠客行》竹林追车 · 逐帧拉片和复刻提示词，点此打开" width="100%"></a>
+
+[**《侠客行》 · 看片与复制 ↗**](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/)　·　[GitHub 图文版](studies/bamboo-chase/)　·　[分镜手册](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/storyboard.pdf)　·　[下载提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/prompt-kit.zip)  
+原片 [Xshan-AIGC](https://www.bilibili.com/video/BV1TZSYzjENX/)，提示词是我对照画面推断的复刻稿。
+
 [精选](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=picks) · [只用文字 · 20 组](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=text) · [15 秒以内](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=short) · [水墨与手绘](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=ink) · [动作与追逐](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=battle) · [剧情与表演](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=story) · [产品与转场](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=product) · [三维与写实](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=volume) · [奇幻与冒险](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=world) · [日常与运动](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=sport) · [漫画与复古](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=manga)
 
 <a id="picks"></a>
