@@ -1,10 +1,10 @@
 # 逐帧数据
 
-[12 段切片](clips.csv) · [94 个观察段](shots.csv) · [365 个动作节点](beats.csv) · [5,485 帧明细](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/data/frames.csv) · [下载表格和提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/prompt-kit.zip)
+[12 段切片](clips.csv) · [94 个观察段](shots.csv) · [365 个动作节点](beats.csv) · [5,485 帧明细](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/data/frames.csv)
 
 [在线拉片](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/)用 960×540 静音预览，测量值按原始 1280×720 画面计算。
 
-原片 [《侠客行》 · Xshan-AIGC](https://www.bilibili.com/video/BV1TZSYzjENX/)，画面与切片归原作者。这里的提示词是我对照成片推断的复刻稿，未获原作者确认，也没有跑模型验证。
+原片 [《侠客行》 · Xshan-AIGC](https://www.bilibili.com/video/BV1TZSYzjENX/)，画面与切片归原作者。提示词是我根据画面推断的复刻写法。
 
 原始横幅 1280×720，逐一解码 5,485 帧。选择 H.264 正片，独立的静态封面不计入。所有相邻显示时间戳相隔 40 毫秒，F0000 为起点，最后一帧 F5484 从 219.36 秒显示到 219.40 秒。秒数保留小数，四段时码的最后一组是帧（00 至 24）。表中“末帧”含该帧，“出点”是后一帧的起点。
 
@@ -25,4 +25,4 @@
 
 ## 剪辑与实测
 
-分段时长是剪辑方案。提示词末段适配整秒输入，剪回时依靠动作落点对齐。若生成文件帧率不同，把它放在 25 fps 时间线并保持正常播放时长，按时间核对。橙闪和黑白冲击建议在最终时间线上用替换帧完成，避免光流补间造成混色。四种对照写法尚未跑模型，不可据此推断哪一种更有效。
+分段时长是剪辑方案。提示词末段适配整秒输入，剪回时依靠动作落点对齐。若生成文件帧率不同，把它放在 25 fps 时间线并保持正常播放时长，按时间核对。橙闪和黑白冲击建议在最终时间线上用替换帧完成，避免光流补间造成混色。

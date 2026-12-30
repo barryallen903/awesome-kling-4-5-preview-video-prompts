@@ -65,7 +65,7 @@ function paintDoc(){
  $('showPrompt').classList.toggle('selected',!sh);$('showShots').classList.toggle('selected',sh);
  $('showPrompt').setAttribute('aria-pressed',!sh);$('showShots').setAttribute('aria-pressed',sh);
  $('switch').hidden=sh;$('copy').hidden=sh;
- $('note').textContent=sh?'镜头划分与动作节点均为我对成片的判断。':'我按画面推断的复刻稿，非作者原词。';
+ $('note').textContent=sh?'镜头划分与动作节点均为我对成片的判断。':'提示词是我根据画面推断的复刻写法。';
  $$('#switch button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fmt===k));
  doc.className='doc '+(sh?'shotDoc':'fmt'+k);
  doc.setAttribute('aria-label',sh?'分镜与动作节点':'复刻提示词 '+k+' 版');

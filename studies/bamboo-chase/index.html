@@ -21,6 +21,7 @@
 <script defer src="scenes.js"></script>
 <script defer src="screen.js"></script>
 <script defer src="count.js"></script>
+<style id="kitStyle">#authorKit{color:#c1c8bb;background:#161916;border-color:#363c35}#authorKit i:first-child{color:#aebba3}#authorKit[aria-disabled]{cursor:not-allowed}#authorKit[href]:hover{border-color:#748863;color:var(--h)}#authorKit[href]:hover i{color:var(--h)}</style>
 </head>
 <body>
 <a class="skip" href="#studio">跳至播放器</a>
@@ -128,12 +129,12 @@
 </section>
 <section id="read"><div class="sectionTop"><h2>资料与对照</h2></div><div class="library">
 <a href="storyboard.pdf" target="_blank" rel="noopener"><i data-icon="book"></i><div><b>分镜手册</b><span>33 页 PDF · 速度与镜头</span></div><i data-icon="up"></i></a>
-<a href="prompt-kit.zip" download><i data-icon="download"></i><div><b>提示词与拉片表</b><span>全部写法 · 5,485 帧数据</span></div><i data-icon="download"></i></a>
+<a id="authorKit" aria-disabled="true" role="link" aria-label="提示词与拉片表，已上锁"><i><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg></i><div><b>提示词与拉片表</b><span>仅限作者下载</span></div></a>
 <a href="lab.html"><i data-icon="compare"></i><div><b>飞踢盲测</b><span>导入自己的生成结果，打乱对比</span></div><i data-icon="up"></i></a>
 </div>
-<details id="help"><summary>四种写法差在哪？<i data-icon="down"></i></summary><p>A 按镜头顺序写。B 在相同的动作文字前标时间。C 用五栏写清景别、运镜、人物站位和轴线，会比其他版本多些信息。D 把 B 排成 JSON，整段按文本使用。四种写法都还没有实测。</p><p>切片从零计时。最后一拍按建议生成时长向上凑到整秒，剪辑时对齐原片动作。P07 另附两条 15 秒拆拍稿，前一条用到第 12 秒，后一条从 1.96 秒接上。</p></details>
+<details id="help"><summary>四种写法差在哪？<i data-icon="down"></i></summary><p>A 按镜头顺序写。B 在相同的动作文字前标时间。C 用五栏写清景别、运镜、人物站位和轴线，会比其他版本多些信息。D 把 B 排成 JSON，整段按文本使用。</p><p>切片从零计时。最后一拍按建议生成时长向上凑到整秒，剪辑时对齐原片动作。P07 另附两条 15 秒拆拍稿，前一条用到第 12 秒，后一条从 1.96 秒接上。</p></details>
 </section>
-<footer><p>原片及画面归 <a href="https://www.bilibili.com/video/BV1TZSYzjENX/" target="_blank" rel="noopener">Xshan-AIGC《侠客行》↗</a>。我对着画面推断了动作和分镜，写成这组可灵复刻稿。原作实际使用的模型与提示词未确认。</p><div><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/blob/main/studies/bamboo-chase/SOURCES.md" target="_blank" rel="noopener">署名与参考</a><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/issues/new" target="_blank" rel="noopener">勘误与移除</a><a href="../../">可灵画廊 ↗</a></div></footer>
+<footer><p>原片及画面归 <a href="https://www.bilibili.com/video/BV1TZSYzjENX/" target="_blank" rel="noopener">Xshan-AIGC《侠客行》↗</a>。我对着画面推断了动作和分镜，写成这组可灵复刻稿。</p><div><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/blob/main/studies/bamboo-chase/SOURCES.md" target="_blank" rel="noopener">署名与参考</a><a href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts/issues/new" target="_blank" rel="noopener">勘误与移除</a><a href="../../">可灵画廊 ↗</a></div></footer>
 </main>
 <dialog id="picker" aria-labelledby="pickTitle"><div class="pickTop"><h2 id="pickTitle">选择切片</h2><button aria-label="关闭目录" id="closePick"><i data-icon="x"></i></button></div><div id="menu"></div></dialog>
 <div role="status" id="toast" hidden></div>

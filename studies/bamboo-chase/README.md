@@ -1,10 +1,10 @@
 # 《侠客行》原片拉片与可灵复刻提示词
 
-原片 [《侠客行》 · Xshan-AIGC](https://www.bilibili.com/video/BV1TZSYzjENX/)，画面与切片归原作者。这里的提示词是我对照成片推断的复刻稿，未获原作者确认，也没有跑模型验证。
+原片 [《侠客行》 · Xshan-AIGC](https://www.bilibili.com/video/BV1TZSYzjENX/)，画面与切片归原作者。提示词是我根据画面推断的复刻写法。
 
 [![借竹飞踢，打开交互拉片室](./cover.jpg)](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/)
 
-**[在线逐帧看 ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/)**　·　[分镜手册 PDF](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/storyboard.pdf) · [打包下载提示词和数据](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/prompt-kit.zip) · [飞踢盲测](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/lab.html)
+**[在线逐帧看 ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/)**　·　[分镜手册 PDF](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/storyboard.pdf) · [飞踢盲测](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/lab.html)
 
 从第 9 段试起。蓝靴悬了 12 帧，横扫只用 4 帧。橙底亮起的那一帧，已经踢中了。点 [5.40 秒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P09&format=B&frame=3796)，前后各挪一帧就能看到。
 

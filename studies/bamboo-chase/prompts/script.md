@@ -1,6 +1,6 @@
 # 竹林追车 · 逐段复刻稿
 
-原片 [《侠客行》 · Xshan-AIGC](https://www.bilibili.com/video/BV1TZSYzjENX/)，画面与切片归原作者。这里的提示词是我对照成片推断的复刻稿，未获原作者确认，也没有跑模型验证。
+原片 [《侠客行》 · Xshan-AIGC](https://www.bilibili.com/video/BV1TZSYzjENX/)，画面与切片归原作者。提示词是我根据画面推断的复刻写法。
 
 [返回专题](../) · [打开交互版](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/)
 
@@ -10,7 +10,7 @@
 
 ## P01 · 倒挂束发，抬手取笠
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=0)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=0)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P01&format=B)　·　[四种写法](P01.md)
 
@@ -44,7 +44,7 @@
 
 ## P02 · 两匹马，三路追兵
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=19)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=19)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P02&format=B)　·　[四种写法](P02.md)
 
@@ -80,7 +80,7 @@
 
 ## P03 · 白眼预警，倒吊过车
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=34)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=34)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P03&format=B)　·　[四种写法](P03.md)
 
@@ -112,7 +112,7 @@
 
 ## P04 · 钩车踏链，飞叶引刀
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=52)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=52)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P04&format=B)　·　[四种写法](P04.md)
 
@@ -146,7 +146,7 @@
 
 ## P05 · 锤头擦脸，竹梢反抽
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=68)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=68)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P05&format=B)　·　[四种写法](P05.md)
 
@@ -184,7 +184,7 @@
 
 ## P06 · 飞剑贴着马耳拦镰
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=86)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=86)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P06&format=B)　·　[四种写法](P06.md)
 
@@ -222,7 +222,7 @@
 
 ## P07 · 车脊上，一柄剑鞘撑起三个人的打戏
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=102)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=102)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P07&format=B)　·　[四种写法](P07.md)
 
@@ -262,7 +262,7 @@
 
 ## P08 · 车厢里的一声招呼
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=127)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=127)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P08&format=B)　·　[四种写法](P08.md)
 
@@ -298,7 +298,7 @@
 
 ## P09 · 借竹飞踢，镰刃回身
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=146)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=146)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P09&format=B)　·　[四种写法](P09.md)
 
@@ -334,7 +334,7 @@
 
 ## P10 · 剑尖救下车夫，缰绳却断了
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=162)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=162)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P10&format=B)　·　[四种写法](P10.md)
 
@@ -376,7 +376,7 @@
 
 ## P11 · 救走两个车夫，第一束丝却断了
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=184)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=184)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P11&format=B)　·　[四种写法](P11.md)
 
@@ -414,7 +414,7 @@
 
 ## P12 · 两排竹子拉住一辆车
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=201)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=201)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P12&format=B)　·　[四种写法](P12.md)
 
@@ -454,7 +454,7 @@
 
 ## P07A · 贴脊避镰，单脚立鞘
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=102)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=102)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P07A&format=B)　·　[四种写法](P07A.md)
 
@@ -486,7 +486,7 @@
 
 ## P07B · 鞘上翻身，双刃交叉
 
-原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=112)　·　我按画面推断的复刻稿，非作者原词，尚未试跑。
+原片 [Xshan-AIGC《侠客行》](https://www.bilibili.com/video/BV1TZSYzjENX/?t=112)　·　提示词是我根据画面推断的复刻写法。
 
 [▶ 看切片，点时间码对照提示词](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/studies/bamboo-chase/?clip=P07B&format=B)　·　[四种写法](P07B.md)
 
