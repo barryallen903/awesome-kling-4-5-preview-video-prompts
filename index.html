@@ -144,6 +144,12 @@ html[lang=en] nav{gap:18px}
 #reel strong{font-size:16px;line-height:1.4}#reel span{display:block;color:#b2bbaa;font-size:13px}#reel b{margin-left:auto;font-weight:600;font-size:14px;color:var(--hot);white-space:nowrap}#reel:hover{border-color:#8dab63}
 #reel:lang(en) .cn,#reel:not(:lang(en)) .en{display:none}
 @media(max-width:680px){#reel{padding:7px;gap:10px;margin:-5px 0 17px}#reel img{width:75px}#reel strong{font-size:14px}#reel span{font-size:11px}#reel b{font-size:0;padding-right:5px}#reel b:after{content:'↗';font-size:18px}}
+/* Keep the whole setup visible on narrow cards. */
+.info .by{white-space:normal;overflow-wrap:anywhere;overflow:visible;line-height:1.5}
+.info .by span{display:inline-block;max-width:100%;white-space:normal;vertical-align:top}
+.info .by .setup-hint{display:block;color:#bfc9bb;font-size:12.5px}
+.info .by .setup-hint:before{content:none}
+.info .by .setup-hint:only-child{margin-top:1px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/","name":"可灵 4.5 视频提示词 · 221 个作品与 9 组官方示例 | Kling 4.5","description":"海水从一格漫画漏进下一格，这个镜头怎么写？看 221 个作品和 9 组官方提示词。230 Kling 4.5 prompts.","inLanguage":["zh-CN","en"],"image":"https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/p/social.jpg","hasPart":[{"@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/explore.html","name":"作品目录"},{"@type":"CollectionPage","url":"https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/en.html","inLanguage":"en","name":"Kling prompts for action, camera moves and transitions"}]}</script>
 </head>
@@ -310,11 +316,74 @@ function notice(str){
  const el=$('#toast');(dlg.open?dlg:document.body).append(el);el.textContent=str;clearTimeout(toastUntil);
  toastUntil=setTimeout(()=>{el.textContent=''},1650);
 }
+const prepByPage={
+ "one-door": [
+  "穿门长镜头分镜",
+  "Continuous doorway shot plan"
+ ],
+ "song-landscape": [
+  "只用文字",
+  "Text only"
+ ],
+ "comic-leak": [
+  "有首帧构图参考",
+  "Opening composition guide"
+ ],
+ "ink-duel": [
+  "真人照和水墨图作首尾帧",
+  "Photo and ink drawing as first and last frames"
+ ],
+ "kitchen": [
+  "首帧图 · 猫趴在女孩头上",
+  "Opening frame with a cat on her head"
+ ],
+ "eagle": [
+  "角色设定图作首帧",
+  "Character sheet as the first frame"
+ ],
+ "winter-town": [
+  "用绘本插画作首帧",
+  "Illustrated opening frame"
+ ],
+ "snap": [
+  "14 个镜头按响指切换",
+  "14 shots cut on finger snaps"
+ ],
+ "one-take": [
+  "走廊首帧图，不放尾帧",
+  "Corridor image, no end frame"
+ ],
+ "piano-guitar": [
+  "4 个镜头的转场分镜",
+  "Four-shot transition plan"
+ ],
+ "swords": [
+  "三位剑客同框的首帧图",
+  "Opening image of all three fighters"
+ ],
+ "poetry": [
+  "两人隔海对峙的首帧图",
+  "Opening image of both poets"
+ ],
+ "speed": [
+  "同一张图作首帧和参考",
+  "One image as the opening frame and reference"
+ ],
+ "serve": [
+  "只用文字",
+  "Text only"
+ ],
+ "last-moment": [
+  "屋顶扣篮的分镜脚本",
+  "Rooftop dunk shot plan"
+ ]
+};
+function prepFor(c){return prepByPage[c.page]?.[en?1:0]||(textIds.includes(c.id)?tr(textOnly):'')}
 function indexCards(list){
  for(const c of list){
   c.seconds=videoLength(c.time);
   const tags=textIds.includes(c.id)?'纯文生 纯文字 文生视频 不用图 只用文字 text only text-to-video':'';
-  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),c.tags,c.engKind,tags,c.first,...(c.parts||[])].join(' '));
+  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),...(prepByPage[c.page]||[]),c.tags,c.engKind,tags,c.first,...(c.parts||[])].join(' '));
   if(c.inline){wordRows.set(c.id,c.inline);delete c.inline}
  }
 }
@@ -677,8 +746,13 @@ function card(c,i){
  }
  const info=draw('div','info'),label=draw('div','label'),by=draw('div','by');
  if(c.post)by.append(link('@'+c.by,c.post));else by.append(document.createTextNode(tr(c.kind)));
- if(c.need)by.append(draw('span','',tr(c.need)));else if(c.badge)by.append(draw('span','',tr(c.badge)));
- label.append(buttonFor(c,'name',title(c)),by);info.append(label,copyBtn(c));article.append(info);
+ const prepared=prepFor(c);
+ if(prepared){
+  const hint=draw('span','setup-hint',prepared);hint.id='setup-'+c.id;by.append(hint)
+ }else if(c.need)by.append(draw('span','',tr(c.need)));else if(c.badge)by.append(draw('span','',tr(c.badge)));
+ label.append(buttonFor(c,'name',title(c)),by);const copy=copyBtn(c);
+ if(prepared)copy.setAttribute('aria-describedby','setup-'+c.id);
+ info.append(label,copy);article.append(info);
  if(!c.img){
   const p=draw('p','',wordRows.get(c.id)?.[0]||'');
   if(c.group===douyin){
@@ -724,11 +798,15 @@ async function detail(c,from){
  meta.replaceChildren();
  if(c.post)add(link('@'+c.by,c.post));
  if(c.source&&c.source!==c.post)add(link(tr(c.kind||'原帖'),c.source));else if(c.kind)add(tr(c.kind));
- if(c.ref)add(link(tr('首帧图'),c.ref));if(c.optional&&c.frameSource)add(link(tr(c.optional)+' ↗',c.frameSource));if(c.need)add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
+ if(c.ref)add(link(tr('首帧图'),c.ref));if(c.optional&&c.frameSource)add(link(tr(c.optional)+' ↗',c.frameSource));if(c.need&&(!prepFor(c)||c.frameSource))add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
  if(c.group!==douyin&&c.seconds)add((en?'Posted video · ':'成片 ')+tr(c.time));
  const first=draw('pre'),custom=c.slot?()=>first.textContent||wordRows.get(c.id)?.[0]||words(c).then(v=>v[0]):null;
  $('#tools').replaceChildren(shareBtn(c),copyBtn(c,0,custom));main.replaceChildren();
  const sample=c.img?makeSample(c):null;
+ if(prepFor(c)){
+  const prep=draw('span','setup-hint',prepFor(c));prep.id='reader-setup';add(prep);
+  $('#tools .copy')?.setAttribute('aria-describedby',prep.id)
+ }
  if(c.note)main.append(draw('p','input-note',tr(c.note)));
  if(shotNotes[c.id])main.append(draw('p','input-note',shotNotes[c.id][en?1:0]));
  if(c.group===douyin){

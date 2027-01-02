@@ -3,6 +3,7 @@
 const $=s=>document.querySelector(s);
 const payload=$('#db'), data=JSON.parse(payload.textContent);
 payload.remove();
+const prep=$('#setup');
 
 const draw=(tag,cls='',text='')=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
 const glyphs={copy:'M8 9h11v12H8zM5 16H3V3h11v3',done:'m4 12 5 5L20 6',play:'M6 3l14 9-14 9z',share:'M10.5 13.5a4.6 4.6 0 0 0 6.5 0l3-3a4.6 4.6 0 0 0-6.5-6.5l-1.7 1.7M13.5 10.5a4.6 4.6 0 0 0-6.5 0l-3 3A4.6 4.6 0 0 0 10.5 20l1.7-1.7'};
@@ -315,11 +316,16 @@ async function renderReader(){
  $('#star').title=en?'Star this repository on GitHub':'去 GitHub 收藏这个库';
  const meta=$('#meta'),add=node=>{if(meta.childNodes.length)meta.append(' · ');meta.append(node)};
  meta.replaceChildren();if(c.post)add(link('@'+c.by,c.post));if(c.source&&c.source!==c.post)add(link(tr(c.kind||'原帖'),c.source));else if(c.kind)add(tr(c.kind));
- if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need)add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
+ if(c.ref)add(link(tr('首帧图'),c.ref));if(c.need&&(!prep||c.frameSource))add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
  $('#note').textContent=tr(c.note);$('#note').hidden=!c.note;
  const head=draw('div');head.id='tools';const actions=()=>{head.replaceChildren(draw('strong','',tr(c.first||'提示词')),shareBtn(c),copyBtn(c))};
  actions();const busy=draw('p','input-note',tr('载入原词…'));busy.setAttribute('role','status');
  main.replaceChildren(head,busy);
+ if(prep){
+  prep.textContent=en?prep.dataset.en:prep.dataset.zh;
+  main.insertBefore(prep,busy);
+  head.querySelector('.copy')?.setAttribute('aria-describedby',prep.id)
+ }
  const frame=c.img?makeSample(c):null;
  if(frame&&c.m){schedule(frame,230);frame.update?.()}
  try{
