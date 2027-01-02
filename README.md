@@ -1,8 +1,8 @@
 <a href="https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/"><img src="./cover.svg" width="100%" alt="Kling 4.5 · 视频提示词 · 点击进入画廊，预览并复制 · Open gallery"></a>
 
-221 组作品 · [9 组官方示例](official.md#words)　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/)　·　[English ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?lang=en)
+221 组作品 · [9 组官方示例](official.md#words)　·　[打开画廊 ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/)　·　[English gallery ↗](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?lang=en)　·　[English shot guide](p/README.md)
 
-按成片时长找　[15 秒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=15)　·　[30 秒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=30)　·　[45 秒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=45)　·　[1 分钟以上](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=60plus)
+[9 秒跳发球](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/p/serve.html)　·　按成片时长找　[15 秒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=15)　·　[30 秒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=30)　·　[45 秒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=45)　·　[1 分钟以上](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?duration=60plus)
 
 [抖音原词与节选 · 7 组](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=douyin)　·　[方木的饼干盒](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=douyin#7719481639331466530)　·　[海港追逐的 19 组分镜](https://barryallen903.github.io/awesome-kling-4-5-preview-video-prompts/?group=douyin#7720297133156473754)
 
@@ -368,3 +368,5 @@
 <li><a href="comics.md#p-2133219945525727666">九十年代科幻</a>　<sub><a href="https://x.com/studio_oneroom/status/2133219945525727666">@studio_oneroom</a> · <a href="https://x.com/studio_oneroom/status/2133219945525727666">▶ 45 秒</a></sub></li>
 </ul>
 </details>
+
+[Astra 场景与特效](https://github.com/barryallen903/awesome-gpt-6.3-astra-video-prompts#readme)　·　[视频联动与观察](https://github.com/barryallen903/awesome-astra-video-workflows#readme)
