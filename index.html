@@ -122,6 +122,21 @@ html[lang=en] nav{gap:18px}
  @media(max-width:360px){footer{font-size:12px}#lang,header .gh{min-height:34px}}
  #tail:has(+ #wall){padding:14px 8px;margin:-10px 0 18px;border:1px solid var(--edge);border-radius:8px;color:var(--text)}
  #tail .again{min-height:42px;padding:8px 13px}
+#duration{display:block;flex:0 0 auto;max-width:98px;color:var(--muted);background:#1c1e20;border:1px solid #3a3e40;border-radius:7px;font:500 14px var(--sans);padding:0 6px 0 10px;min-height:40px;cursor:pointer}
+#duration:has(option:checked:not([value=""])){border-color:#7c904e;color:var(--hot)}
+#duration option{color:var(--text)}.words .info{flex-wrap:wrap;row-gap:8px}.words .label{min-width:min(145px,100%);flex:1}.words .name{white-space:normal}.words .by{white-space:normal;overflow:visible}.words p{overflow-wrap:anywhere}
+.words.draft{align-self:stretch}.words.draft p{cursor:pointer;margin-top:13px}
+.words.draft .info{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}
+.words.draft .label{display:contents}.words.draft .name{grid-area:1/1;text-wrap:balance;overflow-wrap:anywhere}
+.words.draft .copy{grid-area:1/2;min-height:38px}
+.words.draft .by{grid-area:2/1/3/-1;margin:0;font-size:12px;overflow-wrap:anywhere}
+.words.draft .by span{display:inline-block}
+#reel strong,#reel span,.head h2{text-wrap:balance}
+@media(max-width:380px){.head h2{grid-column:1/3;line-height:1.3}.head .by{grid-column:1/-1;grid-row:2}#tools{grid-column:1/-1;grid-row:3;justify-content:flex-start;gap:10px}#tools button{min-height:40px;flex:1;justify-content:center}.head .x{width:34px;height:34px}}
+@media(pointer:coarse){.words.draft .copy{min-height:44px}}
+@media(max-width:360px){.words.draft .name{font-size:15px}.words.draft .copy{font-size:12px;gap:4px;padding-inline:8px}}
+@media(min-width:661px) and (max-width:880px){#collections h1 small{display:none}.query{width:clamp(144px,22vw,220px)}header{gap:8px}#duration{font-size:13px;padding-inline:6px;min-width:64px}}
+@media(max-width:660px){.query{order:5;flex:1 1 0;min-width:0;margin-top:0;min-height:42px}#duration{order:6;min-height:42px;max-width:103px;font-size:16px;padding-inline:6px}header:after{content:"";height:0;flex-basis:100%;order:4}#reel img{height:auto}}
 #textHint{color:var(--muted);font-size:14px;margin:-9px 0 18px}
  
 #reel{display:flex;align-items:center;gap:14px;padding:9px 16px 9px 10px;border:1px solid #364030;background:#181d17;color:#e6ecde;border-radius:10px;margin:-5px 0 21px;line-height:1.55}
@@ -134,14 +149,17 @@ html[lang=en] nav{gap:18px}
 <body>
 <header>
 <details id="collections"><summary><h1><svg viewBox="0 0 34 30" fill="currentColor" aria-hidden="true"><path d="M0 5h6v20H0zM11 2l23 13-23 13z"/></svg>Kling 4.5 <small>视频提示词</small><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></h1></summary><div id="menuList"><a href="https://barryallen903.github.io/awesome-gpt-6.3-astra-video-prompts/">GPT-6.3 Astra<small>336</small></a><span class="here" aria-current="page">Kling 4.5<small>230</small></span><a href="https://barryallen903.github.io/awesome-astra-video-workflows/">Astra × Video<small>13</small></a></div></details>
-<span id="count" class="count">230</span>
+<span id="count" class="count" aria-live="polite">230</span>
 <label class="query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input aria-label="搜索画面、作者或提示词" type="search" placeholder="搜画面、作者、原词" autocomplete="off" maxlength="100"></label>
+<select id="duration" aria-label="按成片时长筛选">
+<option value="">时长</option><option value="10">10 秒</option><option value="15">15 秒</option><option value="30">30 秒</option><option value="45">45 秒</option><option value="60plus">≥ 1 分</option>
+</select>
 <button id="lang" type="button" aria-label="Switch to English" translate="no">EN</button>
 <a class="gh" aria-label="GitHub 仓库" href="https://github.com/barryallen903/awesome-kling-4-5-preview-video-prompts" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.18c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.19 1.79 1.19 1.03 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.74-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.26.45-2.3 1.19-3.11-.12-.3-.51-1.48.11-3.07 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.22-1.5 3.2-1.19 3.2-1.19.62 1.59.23 2.77.11 3.07.74.81 1.19 1.85 1.19 3.11 0 4.46-2.72 5.44-5.3 5.73.43.37.8 1.07.8 2.16v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg><span>Star</span></a>
 </header>
 <main>
 <nav aria-label="分类" id="filters"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">精选</button><button type="button" aria-pressed="false">只用文字</button><button type="button" aria-pressed="false">15 秒以内</button><button type="button" aria-pressed="false">水墨与手绘</button><button type="button" aria-pressed="false">动作与追逐</button><button type="button" aria-pressed="false">剧情与表演</button><button type="button" aria-pressed="false">产品与转场</button><button type="button" aria-pressed="false">三维与写实</button><button type="button" aria-pressed="false">奇幻与冒险</button><button type="button" aria-pressed="false">日常与运动</button><button type="button" aria-pressed="false">漫画与复古</button><button type="button" aria-pressed="false">官方提示词</button></nav>
-<a id="reel" href="studies/bamboo-chase/"><img src="studies/bamboo-chase/thumb.jpg" width="93" height="52" alt=""><div class="cn"><strong>《侠客行》竹林追车 · 逐帧拉片</strong><span>原片 Xshan-AIGC · 12 段切片 · 4 种复刻推断</span></div><div class="en"><strong>Frame study · Bamboo chase</strong><span>Film by Xshan-AIGC · 12 clips · 4 inferred prompt styles · Chinese</span></div><b class="cn">看片与复制 ↗</b><b class="en">Open study ↗</b></a>
+<a id="reel" href="studies/bamboo-chase/"><img src="studies/bamboo-chase/thumb.jpg" width="93" height="52" alt=""><div class="cn"><strong>《侠客行》竹林追车 · 逐帧拉片</strong><span>Xshan-AIGC 原片 · 12 段 · 复刻词为推断</span></div><div class="en"><strong>Frame study · Bamboo chase</strong><span>Film by Xshan-AIGC · 12 clips · 4 inferred prompt styles · Chinese</span></div><b class="cn">看片与复制 ↗</b><b class="en">Open study ↗</b></a>
 <p id="textHint" hidden></p>
 <section aria-label="提示词" id="wall"><article class="boot"><a class="frame" href="p/one-door.html"><span class="cover">开一次门，换一个世界</span></a><div class="info"><div class="label"><b class="name">开一次门，换一个世界</b><span class="by">@eattheethos</span></div></div></article><article class="boot"><a class="frame" href="p/song-landscape.html"><span class="cover">宋画里的山水动起来</span></a><div class="info"><div class="label"><b class="name">宋画里的山水动起来</b><span class="by">@vastxie</span></div></div></article><article class="boot"><a class="frame" href="p/comic-leak.html"><span class="cover">漫画格漏水</span></a><div class="info"><div class="label"><b class="name">漫画格漏水</b><span class="by">@chigua8888ai</span></div></div></article></section>
 <div id="tail" aria-live="polite"></div>
@@ -177,11 +195,83 @@ function tr(s){if(!s)return '';if(!en)return s;return data.dict[s]||s.replace(/(
 const title=c=>en?c.en:c.t;
 const norm=s=>String(s).normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
 const specs=new Map(),wordRows=new Map(),pending=new Map(),allCards=data.cards,filters=new Map();
-const textOnly='只用文字',textIds=["2133357152974844198","2134768782078091641","2131312225348723151","2131292990962549182","2132900304123494466","2133142088019566858","2133277732591264110","2135232979379290200","2133174882724978810","2133978196332933293","2133484432484888945","2133055684690186464","2134816208264253913","2132219829042258103","2133122085967024282","2132188893336183266","2133458685871759796","2135072892421361799","2132935891509493864","2134778157484105782"];
+const textOnly='只用文字',textIds=["2133357152974844198","2134768782078091641","2131312225348723151","2134860792038322576","2135022518264369295","2135766597512151057","2131292990962549182","2132900304123494466","2133142088019566858","2133277732591264110","2135232979379290200","2133174882724978810","2133978196332933293","2133484432484888945","2133055684690186464","2134816208264253913","2132219829042258103","2133122085967024282","2132188893336183266","2133458685871759796","2135072892421361799","2132935891509493864","2134778157484105782"];
 data.dict[textOnly]='Text only';
+// Match duration against the posted video's label, independent of prompt wording.
+function videoLength(label){
+ const pair=/^(\d+):([0-5]\d)$/.exec(label);
+ if(pair)return Number(pair[1])*60+Number(pair[2]);
+ return Number(/^(\d+)\s*秒$/.exec(label)?.[1])||0
+}
+function findTerms(raw){
+ const s=raw.normalize('NFKC').toLowerCase().trim();
+ const match=/(^|[\s,，\u3400-\u9fff])(?:(\d{1,3})\s*(?:秒钟?|(?:seconds?|secs?|s)(?![a-z]))|(\d{1,2}):([0-5]\d)(?!\d))\s*(以内|以下|以上|及以上|及以下)?/.exec(s);
+ const limit=match&&(match[2]?+match[2]:Number(match[3])*60+Number(match[4]));
+ const text=limit?s.replace(match[0],match[1]+' '):s;
+ return {terms:text.split(/\s+/).map(x=>x.replace(/^@/,'')).filter(Boolean),limit,op:match?.[5]?.endsWith('上')?'min':match?.[5]?'max':'eq'}
+}
+function matchDuration(seconds,query){
+ if(!query.limit)return true;
+ if(!seconds)return false;
+ return query.op==='max'?seconds<=query.limit:query.op==='min'?seconds>=query.limit:seconds===query.limit
+}
+const studyClips=[["P01","倒挂束发","Upside-down entrance","倒挂束发，抬手取笠 招手匹配"],["P02","三路追兵","Three pursuers","两匹马，三路追兵 铁球入画"],["P03","倒吊过车","Hanging under the carriage","白眼预警，倒吊过车 指向车顶"],["P04","飞叶引刀","The leaf and the blade","钩车踏链，飞叶引刀 叶遇刀锋"],["P05","竹梢反抽","Bamboo recoil","锤头擦脸，竹梢反抽 黑白反抽"],["P06","马前拦镰","A sword blocks the sickle","飞剑贴着马耳拦镰 剑镰相撞"],["P07","车顶混战","Rooftop melee","车脊上，一柄剑鞘撑起三个人的打戏 三色分格"],["P08","刀穿车顶","Through the roof","车厢里的一声招呼 刀尖穿板"],["P09","借竹飞踢","Bamboo kick","借竹飞踢，镰刃回身 一帧橙闪"],["P10","剑尖截镖","Deflecting the dart","剑尖救下车夫，缰绳却断了 挡镖余火"],["P11","飞身救人","Rescuing the drivers","救走两个车夫，第一束丝却断了 白丝脱手"],["P12","牵丝刹车","Silk thread brakes","两排竹子拉住一辆车 轮下推土"],["P07A","贴脊避镰","Duck under the sickle","贴脊避镰，单脚立鞘 躺平避镰"],["P07B","鞘上翻身","Flip on the scabbard","鞘上翻身，双刃交叉 三色分格"]];
+function showStudy(query,available=true){
+ const reel=$('#reel'),base='studies/bamboo-chase/';
+ const film='侠客行 侠客行竹林追车 竹林追车 武侠 动作与追逐 逐帧拉片 复刻提示词 推断 动漫 打戏 分镜表 xshan-aigc bamboo chase wuxia fight frame study shot breakdown';
+ const keys=query.terms.filter(t=>!film.includes(t));
+ const clip=keys.length?studyClips.find(c=>keys.every(t=>c.join(' ').toLowerCase().includes(t))):null;
+ reel.hidden=!available||!!query.limit||!!keys.length&&!clip;
+ if(reel.hidden)return false;
+ const path=base+(clip?'?clip='+clip[0]+'&format=B':'');
+ if(reel.getAttribute('href')!==path){
+  reel.setAttribute('href',path);
+  reel.querySelector('img').src=base+(clip?'frames/'+clip[0]+'.webp':'thumb.jpg');
+  reel.querySelector('.cn strong').textContent=clip?'《侠客行》'+clip[0]+' · '+clip[1]:'《侠客行》竹林追车 · 逐帧拉片';
+  reel.querySelector('.en strong').textContent=clip?'Bamboo chase · '+clip[0]+' '+clip[2]:'Frame study · Bamboo chase'
+ }
+ return true
+}
+
+
+const douyin='抖音原词',douyinCards=[{"id":"7719481639331466530","t":"嘘！把声音装进饼干盒","en":"Shh! Catch a Sound in a Biscuit Tin","by":"方木老师（缺棏版）","post":"https://www.douyin.com/video/7719481639331466530","time":"45 秒","slug":"quiet","kind":"画风与动作节选","engKind":"Style & motion excerpts","tags":"声音 变形 形变 动画 手绘 饼干盒","first":"美术","parts":["动作"],"enLabels":["Art direction","Motion"]},{"id":"7720297133156473754","t":"海港追逐 · 从一张脸拉到地球","en":"Harbor Chase, from a Face to the Earth","by":"Vibe在梦里","post":"https://www.douyin.com/video/7720297133156473754","time":"44 秒","slug":"harbor","kind":"总纲与 19 镜节选","engKind":"Outline & 19 shots","tags":"日式手绘动画测试 海港 动作 追逐 运镜 拉镜头 19 组分镜 storyboard","first":"总纲与画风","parts":["分镜 01–19 · 画面节选"],"enLabels":["Story and style","Shots 01–19 · excerpts"]},{"id":"7720540821031996710","t":"浮世绘 · 屋脊决斗","en":"A Rooftop Duel in Ukiyo-e","by":"太阳猫Solkatt","post":"https://www.douyin.com/video/7720540821031996710","time":"45 秒","slug":"print","kind":"前置原词","engKind":"Scene setup","tags":"空间方位 战斗 动作 武士"},{"id":"7721566146642133066","t":"如果春晚的羊交给我来做","en":"My Sheep for the Spring Festival Gala","by":"罗冠希AIGC","post":"https://www.douyin.com/video/7721566146642133066","time":"4:03","slug":"sheep","kind":"片尾 18 段节选","engKind":"18 excerpts","tags":"水墨 小羊 春晚 动画"},{"id":"7720120388043138899","t":"破天","en":"Breaking the Sky","by":"慌Oo","post":"https://www.douyin.com/video/7720120388043138899","time":"1:03","slug":"myth","kind":"画风节选 · 需首尾图","engKind":"Style · start & end images","tags":"中国神话 对打 首尾帧 二维 手绘"},{"id":"7719761522055236202","t":"抽筋","en":"Leg Cramp","by":"慌Oo","post":"https://www.douyin.com/video/7719761522055236202","time":"1:00","slug":"cramp","kind":"原词节选 · 需首尾图","engKind":"Excerpt · start & end images","tags":"荒诞喜剧 动画 首尾帧 手绘"},{"id":"7719536865757367615","t":"一句话手绘神话对打","en":"A Mythical Fight in One Line","by":"治愈君小剧场","post":"https://www.douyin.com/video/7719536865757367615","time":"20 秒","slug":"sketch","kind":"一句话原词","engKind":"One short prompt","tags":"神话 孙悟空 二郎神 战斗 动作 武打"}];
+const shotNotes={"2135766597512151057":["发布的视频长 1 分钟，原词写的是 45 秒。","The posted video runs 1 minute. The prompt specifies 45 seconds."],"2132274677225816255":["发布的视频长 1 分 51 秒。这段原词写了 45 秒，需要 4 段参考视频。","The posted video runs 1:51. This 45-second prompt calls for four reference videos."],"2135162726959956009":["预览长 10 秒。四段原词分别写了 5、5、10、5 秒，点下方各段可分别复制。","The preview runs 10 seconds. Copy the four prompts separately for shots of 5, 5, 10 and 5 seconds."]};
+data.dict[douyin]='Douyin';
+Object.assign(data.dict,{'复制美术':'Copy style','复制总纲':'Copy outline','复制节选':'Copy excerpt','原词节选':'Excerpt'});
+for(const c of douyinCards){
+ c.group=douyin;c.href='originals.md#'+c.slug;
+ data.dict[c.kind]=c.engKind;
+ if(c.parts){
+  data.dict[c.first]=c.enLabels[0];data.dict[c.parts[0]]=c.enLabels[1];
+  c.action=c.slug==='quiet'?'复制美术':'复制总纲'
+ }else if(c.slug!=='sketch')c.action='复制节选';
+ c.badge=c.kind
+}
+// Get the exact blocks from the same Markdown the GitHub reader sees, only on demand.
+let manuscript;
+function readOriginals(){
+ if(!manuscript)manuscript=(async()=>{
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14000);
+  try{
+   const r=await fetch('originals.md',{credentials:'omit',signal:controller.signal});
+   if(!r.ok)throw Error('originals');
+   const doc=(await r.text()).replace(/\r\n/g,'\n');
+   const pages=douyinCards.map(c=>{
+    const section=doc.split('<a id="'+c.slug+'"></a>')[1]?.split('<a id=')[0]||'';
+    const blocks=Array.from(section.matchAll(/^\x60{3}text\n([\s\S]*?)\n\x60{3}[ \t]*$/gm),m=>m[1]);
+    if(!section.includes(c.post)||!rowOk(c,blocks))throw Error('missing original');
+    return [c.id,blocks]
+   });
+   for(const [id,blocks] of pages)wordRows.set(id,blocks)
+  }finally{clearTimeout(timer)}
+ })().catch(e=>{manuscript=null;throw e});
+ return manuscript
+}
+
+
 function routeCategory(u){
  const slug=u.searchParams.get('group');
- return slug==='text'?textOnly:data.groups[data.routes.indexOf(slug)]||''
+ return slug==='text'?textOnly:slug==='douyin'?douyin:data.groups[data.routes.indexOf(slug)]||''
 }
 let trimTextTimer,category='',opened=null,trigger=null,toastUntil,previousY=0,ready=false,catalogTask,allTextTask,loadedAll=false,epoch=0,results=[],built=0,entryEpoch=0;
 const seedCount=allCards.length,recents=new Set();
@@ -203,6 +293,10 @@ function setLanguage(){
  $('h1 small').textContent=tr('视频提示词');
  $('#lang').textContent=en?'中文':'EN';$('#lang').setAttribute('aria-label',en?'切换到中文':'Switch to English');
 
+ duration.setAttribute('aria-label',en?'Filter by posted video length':'按成片时长筛选');
+ duration.title=duration.getAttribute('aria-label');
+ const times=en?['Duration','10s','15s','30s','45s','≥ 1 min']:['时长','10 秒','15 秒','30 秒','45 秒','≥ 1 分'];
+ Array.from(duration.options).forEach((opt,i)=>opt.textContent=times[i]);
  $('#close').setAttribute('aria-label',tr('关闭'));$('.gh').title=en?'Star this repository on GitHub':'去 GitHub 收藏这个库';$('.gh').setAttribute('aria-label',$('.gh').title);
  $('#blank span').textContent=tr('没找到匹配的提示词');$('#reset').textContent=tr('看全部');
  const privacy=$('#pg-privacy');if(privacy){privacy.textContent=en?'Privacy':'统计设置';privacy.href='privacy.html'+(en?'?lang=en':'')}
@@ -217,7 +311,9 @@ function notice(str){
 }
 function indexCards(list){
  for(const c of list){
-  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),...(c.parts||[])].join(' '));
+  c.seconds=videoLength(c.time);
+  const tags=textIds.includes(c.id)?'纯文生 纯文字 文生视频 不用图 只用文字 text only text-to-video':'';
+  specs.set(c.id,c);c.search=norm([c.t,c.en,c.by,c.group,trEn(c.group),c.kind,c.need,trEn(c.need),c.tags,c.engKind,tags,c.first,...(c.parts||[])].join(' '));
   if(c.inline){wordRows.set(c.id,c.inline);delete c.inline}
  }
 }
@@ -300,6 +396,7 @@ async function fetchRow(c,partial){
 }
 function words(c){
  if(wordRows.has(c.id))return Promise.resolve(wordRows.get(c.id));
+ if(c.group===douyin)return readOriginals().then(()=>wordRows.get(c.id));
  if(pending.has(c.id))return pending.get(c.id);
  const promise=(async()=>{
    // A slow whole-library search must never block a single prompt.
@@ -372,7 +469,7 @@ function shareBtn(c){
  const paint=state=>b.replaceChildren(icon(state),draw('span','',en?'Share':'分享'));
  paint('share');b.title=en?'Share this prompt':'分享这条提示词';b.setAttribute('aria-label',b.title);
  b.onclick=async()=>{
-  const u=new URL(c.page?'p/'+c.page+'.html':'',data.home);if(en)u.searchParams.set('lang','en');if(!c.page)u.hash=c.id;
+  const u=new URL(c.page?'p/'+c.page+'.html':'',data.home);if(en)u.searchParams.set('lang','en');if(c.group===douyin)u.searchParams.set('group','douyin');if(!c.page)u.hash=c.id;
   if(navigator.share&&matchMedia('(pointer:coarse)').matches){
    try{await navigator.share({title:title(c)+' · '+data.title,text:title(c)+' · '+data.title+' '+tr('视频提示词'),url:u.href});return}
    catch(e){if(e.name==='AbortError')return}
@@ -569,9 +666,10 @@ function card(c,i){
  if(c.img){
   const media=draw('div','media'),thumb=buttonFor(c,'frame');
   thumb.append(draw('span','cover',title(c)));media.append(thumb);attach(thumb,c,i<4);
-  if(c.m){
+  if(c.m||c.seconds){
    const play=draw('span','play');play.setAttribute('aria-hidden','true');
-   play.append(icon('play'),document.createTextNode(tr(c.manual?'按需播放':!c.time||c.time==='原片'||c.time==='模板'?'预览':c.time)));
+   if(c.m)play.append(icon('play'));
+   play.append(document.createTextNode(tr(c.seconds?c.time:c.manual?'按需播放':'预览')));
    thumb.append(play)
   }
   article.append(media)
@@ -580,7 +678,14 @@ function card(c,i){
  if(c.post)by.append(link('@'+c.by,c.post));else by.append(document.createTextNode(tr(c.kind)));
  if(c.need)by.append(draw('span','',tr(c.need)));else if(c.badge)by.append(draw('span','',tr(c.badge)));
  label.append(buttonFor(c,'name',title(c)),by);info.append(label,copyBtn(c));article.append(info);
- if(!c.img)article.append(draw('p','',wordRows.get(c.id)?.[0]||''));
+ if(!c.img){
+  const p=draw('p','',wordRows.get(c.id)?.[0]||'');
+  if(c.group===douyin){
+   article.classList.add('draft');p.onclick=()=>detail(c,label.querySelector('.name'));
+   by.append(draw('span','',tr(c.time)))
+  }
+  article.append(p)
+ }
  return article
 }
 
@@ -612,17 +717,25 @@ async function detail(c,from){
  if(!dlg.open){previousY=window.scrollY;trigger=from||null}
  opened=c;
  const anchor='#'+encodeURIComponent(c.id);
- if(location.hash!==anchor){if(from&&!location.hash)history.pushState({gallery:c.id},'',anchor);else history.replaceState(null,'',anchor)}
+ if(location.hash!==anchor){if(from&&!location.hash)history.pushState({gallery:c.id,query:search.value},'',anchor);else history.replaceState({query:search.value},'',anchor)}
  $('#title').textContent=title(c);
  const meta=$('#meta'),add=(node)=>{if(meta.childNodes.length)meta.append(' · ');meta.append(node)};
  meta.replaceChildren();
  if(c.post)add(link('@'+c.by,c.post));
  if(c.source&&c.source!==c.post)add(link(tr(c.kind||'原帖'),c.source));else if(c.kind)add(tr(c.kind));
  if(c.ref)add(link(tr('首帧图'),c.ref));if(c.optional&&c.frameSource)add(link(tr(c.optional)+' ↗',c.frameSource));if(c.need)add(c.frameSource?link(c.page==='comic-leak'?(en?'View first-frame composition ↗':'查看首帧构图参考 ↗'):tr(c.need)+' ↗',c.frameSource):tr(c.need));if(c.license)add(link(tr(c.license[0]),c.license[1]));
+ if(c.group!==douyin&&c.seconds)add((en?'Posted video · ':'成片 ')+tr(c.time));
  const first=draw('pre'),custom=c.slot?()=>first.textContent||wordRows.get(c.id)?.[0]||words(c).then(v=>v[0]):null;
  $('#tools').replaceChildren(shareBtn(c),copyBtn(c,0,custom));main.replaceChildren();
  const sample=c.img?makeSample(c):null;
  if(c.note)main.append(draw('p','input-note',tr(c.note)));
+ if(shotNotes[c.id])main.append(draw('p','input-note',shotNotes[c.id][en?1:0]));
+ if(c.group===douyin){
+  const origin=link((en?'Watch on Douyin · ':'抖音原片 · ')+tr(c.time)+' ↗',c.post);
+  const line=draw('p','input-note');line.append(origin);
+  if(c.slug==='harbor')line.append(en?' · The author’s brief is for 45 seconds.':' · 原稿按 45 秒写，片尾 00:36 起可对照。');
+  main.append(line)
+ }
  if(c.parts?.length&&c.first)main.append(draw('p','input-note',tr(c.first)));
  const busy=draw('p','input-note',tr('载入原词…'));busy.setAttribute('role','status');main.append(busy);
  if(!dlg.open){dlg.showModal();$('#close').focus({preventScroll:true})}
@@ -662,10 +775,10 @@ function clearReader(fromRoute){
  if(!opened||dlg.open)return;
  const activeId=opened?.id;
  ++entryEpoch;opened=null;stopPreview();releaseSample();main.replaceChildren();$('#tools').replaceChildren();
- const toast=$('#toast');toast.textContent='';document.body.append(toast);
+ const toast=$('#toast');if(!toast.querySelector('.save'))toast.textContent='';document.body.append(toast);
  if(!fromRoute&&location.hash==='#'+encodeURIComponent(activeId)){
   if(history.state?.gallery===activeId)history.back();
-  else history.replaceState(null,'',location.pathname+location.search)
+  else history.replaceState({query:search.value},'',location.pathname+location.search)
  }
  if(trigger?.isConnected)trigger.focus({preventScroll:true});
  else if(trigger)search.focus({preventScroll:true});
@@ -681,23 +794,46 @@ function alignNav(){
  const x=b.getBoundingClientRect().left-nav.getBoundingClientRect().left+nav.scrollLeft;
  nav.scrollLeft=Math.max(0,x-(nav.offsetWidth-b.offsetWidth)/2)
 }
-function routeGroup(k){
- const u=new URL(location.href),slug=k===textOnly?'text':data.routes[data.groups.indexOf(k)],prev=u.searchParams.get('group');
+const duration=$('#duration');
+function readDuration(u){
+ const v=u.searchParams.get('duration');
+ return ['10','15','30','45','60plus'].includes(v)?v:''
+}
+function galleryQuery(){
+ const q=findTerms(search.value);
+ if(!q.limit&&duration.value){
+  q.limit=parseInt(duration.value,10);
+  if(duration.value==='60plus')q.op='min'
+ }
+ return q
+}
+function routeGroup(k,replace=false){
+ const u=new URL(location.href),slug=k===textOnly?'text':k===douyin?'douyin':data.routes[data.groups.indexOf(k)];
  if(slug)u.searchParams.set('group',slug);else u.searchParams.delete('group');
- if(u.href===location.href)return;
- if(prev==='text'||slug==='text')history.pushState(null,'',u.href);
- else history.replaceState(null,'',u.href)
+ if(duration.value)u.searchParams.set('duration',duration.value);else u.searchParams.delete('duration');
+ const state={query:search.value};
+ if(replace||u.href===location.href)history.replaceState(state,'',u.href);
+ else history.pushState(state,'',u.href)
 }
 function releaseLink(){
  if(!dlg.open&&location.hash){
-  history.replaceState(null,'',location.pathname+location.search);updateLink()
+  history.replaceState({query:search.value},'',location.pathname+location.search);updateLink()
  }
 }
-function select(key){
- releaseLink();category=key;search.value='';render();
- routeGroup(key);alignNav()
+function select(key,clear=false){
+ releaseLink();category=key;
+ if(clear){search.value='';duration.value=''}
+ if(key===data.groups[data.routes.indexOf('short')]&&parseInt(duration.value,10)>15)duration.value='';
+ routeGroup(key);render();alignNav()
 }
-nav.replaceChildren();for(const n of ['',data.groups[0],textOnly,...data.groups.slice(1)]){
+duration.addEventListener('change',()=>{
+ releaseLink();
+ if(findTerms(search.value).limit)search.value=findTerms(search.value).terms.join(' ');
+ if(parseInt(duration.value,10)>15&&category===data.groups[data.routes.indexOf('short')])category='';
+ routeGroup(category);render();alignNav()
+});
+
+nav.replaceChildren();for(const n of ['',data.groups[0],textOnly,douyin,...data.groups.slice(1)]){
  const b=draw('button');b.type='button';b.addEventListener('click',()=>select(n));nav.append(b);filters.set(n,b)
 }
 function releaseWall(){
@@ -733,7 +869,7 @@ function updateLink(){
   if(!ready){
    const retry=draw('button','again',tr('重试'));retry.onclick=()=>startCatalog();tail.append(retry)
   }
-  const cancel=draw('button','again',tr('看全部'));cancel.onclick=()=>select('');tail.append(cancel)
+  const cancel=draw('button','again',tr('看全部'));cancel.onclick=()=>select('',true);tail.append(cancel)
  }
  return true
 }
@@ -746,21 +882,25 @@ function setTail(){
   const b=draw('button','again',tr('重试'));b.onclick=()=>{if(catalogError)startCatalog();else render()};
   tail.append(draw('span','',tr('未能加载提示词')),b,link(tr('去 GitHub 看原词 ↗'),data.repo+'#readme'))
  }else if(!ready||busySearch)tail.textContent=tr('载入更多…');
- blank.hidden=!!results.length||!ready||busySearch||searchError
+ blank.hidden=!!results.length||!$('#reel').hidden||!ready||busySearch||searchError
 }
-function listHits(terms){
- const pool=category===textOnly?textIds.map(id=>specs.get(id)).filter(Boolean):
-  category?allCards.filter(c=>c.group===category):allCards;
- if(!terms.length)return pool.slice();
+function listHits(query){
+ const {terms}=query;
+ let pool=category===textOnly?textIds.map(id=>specs.get(id)).filter(Boolean):
+  category===douyin?douyinCards:category?allCards.filter(c=>c.group===category):allCards;
+ if(!category&&terms.length)pool=pool.concat(douyinCards);
  return pool.filter(c=>{
+  if(!matchDuration(c.seconds,query))return false;
+  if(!terms.length)return true;
   const missing=terms.filter(t=>!c.search.includes(t));if(!missing.length)return true;
   const row=wordRows.get(c.id);if(!row)return false;
   const inside=norm(row.join(' '));return missing.every(t=>inside.includes(t))
  })
 }
-function updateGrid(terms,reset){
- let next=listHits(terms);
- // Keep the DOM node under a finger or a keyboard cursor when more matches arrive.
+function updateGrid(query,reset){
+ const {terms}=query;
+ let next=listHits(query);
+ // Preserve a focused card when a second batch arrives.
  if(!reset&&terms.length&&built){
   const keep=new Set(results.slice(0,built)),hits=new Set(next);
   if([...keep].every(c=>hits.has(c)))next=[...keep,...next.filter(c=>!keep.has(c))]
@@ -768,29 +908,47 @@ function updateGrid(terms,reset){
  const extending=!reset&&next.length>=built&&results.slice(0,built).every((c,i)=>c===next[i]);
  if(!extending)releaseWall();
  results=next;
- $('#count').textContent=!category&&!terms.length?data.count:results.length;
+ const total=!category&&!terms.length&&!query.limit?data.count:results.length;
+ $('#count').textContent=total===0&&!$('#reel').hidden?(en?'1 study':'1 专题'):String(total);
  for(const [k,b] of filters)b.setAttribute('aria-pressed',String(k===category));
  if(built<Math.min(results.length,12))appendBatch(12-built);else setTail()
 }
 function render(reset=true){
- const reel=$('#reel');if(reel)reel.hidden=Boolean(search.value.trim()||(category&&category!=='battle'));
- const scoped=category===textOnly,hint=$('#textHint'),n=textIds.length;
- hint.hidden=!scoped;
- if(scoped)hint.textContent=en?'Try these '+n+' prompts without uploading images or videos.':'这 '+n+' 组原词不要求上传图片或视频。';
- search.placeholder=scoped?(en?'Search these '+n+' prompts':'搜这 '+n+' 组提示词'):tr('搜画面、作者、原词');
- search.setAttribute('aria-label',scoped?search.placeholder:tr('搜索画面、作者或提示词'));
- const current=++epoch,terms=norm(search.value).split(' ').map(x=>x.replace(/^@/,'')).filter(Boolean);
+ const query=galleryQuery(),{terms}=query;
+ const study=showStudy(query,!category||data.routes[data.groups.indexOf(category)]==='battle');
+ const scoped=category===textOnly,papers=category===douyin,hint=$('#textHint'),n=textIds.length;
+ const tips=[];
+ if(scoped)tips.push(en?'These '+n+' prompts need no reference images or videos.':'这 '+n+' 组原词不要求上传图片或视频。');
+ if(papers)tips.push(en?'7 Douyin posts. Excerpts are marked. Tap a title to copy individual sections.':'7 组抖音原词与节选。点片名可以分段复制。');
+ if(query.limit)tips.push(en?'Duration refers to the posted video. A prompt may cover a shorter shot.':'按发布视频的时长筛选。部分原词只写了其中一个镜头。');
+ hint.hidden=!tips.length;hint.textContent=tips.join(' ');
+ search.placeholder=scoped?(en?'Search '+n+' prompts':'搜这 '+n+' 组提示词'):papers?(en?'Search Douyin':'搜抖音原词、作者'):(en?'Title, author, 15s…':'搜画面、作者、原词');
+ search.setAttribute('aria-label',en?'Search this category by scene, creator, prompt or video length':'在当前分类搜画面、作者、原词或时长');
+ const current=++epoch;
  clearTimeout(queryJob);maybeDiscard();searchError=false;
- const q=norm(search.value);
- const exact=q.startsWith('@')||allCards.some(c=>q===norm(c.t)||q===norm(c.en)||c.by&&q===norm(c.by));
- busySearch=ready&&!!terms.length&&!loadedAll&&!exact;
- updateGrid(terms,reset);
+ const q=terms.join(' ');
+ const exact=search.value.trim().startsWith('@')||[...allCards,...douyinCards].some(c=>q===norm(c.t)||q===norm(c.en)||c.by&&q===norm(c.by));
+ const studyOnly=study&&(/^(p\d\d[ab]?|侠客行|竹林追车|xshan-aigc|bamboo chase)$/i.test(q)||studyClips.some(c=>c[1]===q));
+ const full=ready&&terms.length&&!papers&&!loadedAll&&!exact&&!studyOnly;
+ const scripts=(papers||!category&&terms.length&&!studyOnly&&(!exact||douyinCards.some(c=>terms.every(t=>c.search.includes(t)))))&&!wordRows.has(douyinCards[0].id);
+ busySearch=!!(full||scripts);
+ updateGrid(query,reset);
  if(!busySearch)return;
  queryJob=setTimeout(async()=>{
-  try{await allWords()}catch{if(epoch===current)searchError=true}
-  if(epoch===current){busySearch=false;updateGrid(terms,false)}
- },330)
+  const requests=[];
+  if(full)requests.push(allWords());
+  if(scripts)requests.push(readOriginals());
+  const status=await Promise.allSettled(requests);
+  if(epoch!==current)return;
+  busySearch=false;searchError=status.some(x=>x.status==='rejected');
+  updateGrid(query,false);
+  for(const node of wall.querySelectorAll('article.words[data-key] p')){
+   const text=wordRows.get(node.closest('article').dataset.key)?.[0];
+   if(text&&!node.textContent)node.textContent=text
+  }
+ },papers?0:330)
 }
+
 function fromHash(){
  const id=readKey();if(tail.nextElementSibling===wall||id&&!specs.has(id))setTail();
  const c=specs.get(id);
@@ -802,28 +960,34 @@ async function startCatalog(){
  const ok=await loadCatalog();catalogError=!ok;
  if(ok){render(false);fromHash()}else setTail()
 }
-search.addEventListener('input',e=>{
+function searchChanged(){
  releaseLink();
- if(category!==textOnly){if(category)routeGroup('');category='';nav.scrollLeft=0}
- if(!e.isComposing)render()
-});
-search.addEventListener('compositionend',()=>render());
-$('#reset').addEventListener('click',()=>{select('');search.focus()});
+ if(duration.value&&findTerms(search.value).limit)duration.value='';
+ try{routeGroup(category,true)}catch{}
+ render()
+}
+search.addEventListener('input',e=>{if(!e.isComposing)searchChanged()});
+search.addEventListener('compositionend',searchChanged);
+$('#reset').addEventListener('click',()=>{select('',true);search.focus()});
 $('#lang').addEventListener('click',()=>{
- en=!en;const next=new URL(location.href);next.searchParams.set('lang',en?'en':'zh');history.replaceState(null,'',next.href);
+ en=!en;const next=new URL(location.href);next.searchParams.set('lang',en?'en':'zh');history.replaceState(history.state,'',next.href);
  setLanguage();render();alignNav()
 });
+function storedQuery(){
+ return typeof history.state?.query==='string'?history.state.query.slice(0,100):''
+}
 function restoreRoute(){
- const u=new URL(location.href),next=routeCategory(u),english=u.searchParams.get('lang')==='en';
- if(next!==category||english!==en){
+ const u=new URL(location.href),next=routeCategory(u),english=u.searchParams.get('lang')==='en',q=storedQuery(),d=readDuration(u);
+ if(next!==category||english!==en||search.value!==q||duration.value!==d){
   if(dlg.open)closeReader(true);
   if(english!==en){en=english;setLanguage()}
-  category=next;search.value='';render();alignNav()
+  category=next;search.value=q;duration.value=d;render();alignNav()
  }
  fromHash()
 }
-category=routeCategory(url);
-indexCards(allCards);setLanguage();render();if(category)alignNav();fromHash();window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',restoreRoute);
+category=routeCategory(url);search.value=storedQuery();duration.value=readDuration(url);
+indexCards(allCards);indexCards(douyinCards);setLanguage();render();if(category)alignNav();fromHash();
+window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',restoreRoute);
 if(!ready)startCatalog();
 
 </script>

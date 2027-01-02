@@ -18,7 +18,7 @@
 
 ## 署名与使用
 
-视频、图像、提示词和参考素材归各自的创作者或权利人。本库只链接外部预览和作品，不保存原片。W 的原创分类和说明按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，本站调整了分类、排序和中文标题，参见其[数据说明](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/DATA_LICENSE.md)。该许可不覆盖第三方作品。将文字与参考素材用于新项目之前，请检查作者的使用说明。
+视频、图像、提示词和参考素材归各自的创作者或权利人。画廊的常规预览来自外部链接。[《侠客行》专题](studies/bamboo-chase/SOURCES.md)另存了静音切片和关键帧，原片及画面归 Xshan-AIGC，复刻提示词由我对照画面推断。W 的原创分类和说明按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，本站调整了分类、排序和中文标题，参见其[数据说明](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/DATA_LICENSE.md)。该许可不覆盖第三方作品。将文字与参考素材用于新项目之前，请检查作者的使用说明。
 
 <a id="kling-mit"></a>
 
